@@ -1,0 +1,23 @@
+# Settings of the EBeM atlas. It has no repository of its own: it lives in
+# the folder ebem/ of this conference atlas, and its page is docs/ebem/
+# (build: ATLAS_SUB=ebem). Made by tools/import_workshops.py.
+id: ebem
+short: "EBeM"
+name: "Workshop on AI Evaluation Beyond Metrics"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/IJCAI_atlas
+site: https://atlas-science.github.io/IJCAI_atlas/ebem/
+intro: >-
+  Every circle is a person who took part in EBeM (Workshop on AI Evaluation Beyond Metrics).
+  It is about how to find out what a program really can do, not only its marks in a test.
+  It was held together with IJCAI, the International Joint Conference on Artificial Intelligence (2022), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

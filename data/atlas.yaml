@@ -1,0 +1,27 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: ijcai                      # short id, lower case; ids of papers start with it ("ijcai2025:004")
+short: IJCAI
+name: "International Joint Conference on Artificial Intelligence (IJCAI)"
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/IJCAI_atlas
+site: https://atlas-science.github.io/IJCAI_atlas/
+intro: >-
+  Every circle is a person who took part in IJCAI (the International Joint Conference on Artificial Intelligence), the oldest
+  large conference on artificial intelligence: how to make a computer do what people need their mind for. For example, play
+  chess, prove a theorem, or understand a sentence. The first one met in 1969.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at IJCAI.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles; the sections of the
+  proceedings come from ijcai.org, the invited talks, panels and tutorials from the web sites of the conferences.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Missing: the sections of 1971, 1979, 2003, 2005, 2007 and 2016, the session chairs of all years except 2026, the invited talks of
+  1969-1975, 1979, 1983, 1985, 1989, 2003 and 2005, the tutorials before 1997 and of 2003-2007, 2011, 2019 and 2020. Many workshops
+  printed no open book; their papers are not here.
+talks_note: >-
+  Demonstrations, videos, papers of the doctoral consortium, journal papers, invited talks, panels and tutorials are shown with a label and
+  counted apart from the papers; choose what to see in the list “Show”.

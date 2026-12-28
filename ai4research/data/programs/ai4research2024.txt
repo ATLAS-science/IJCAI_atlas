@@ -1,0 +1,8 @@
+# AI4Research 2024, held with IJCAI 2024
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Educational Research Trends of the Use of Gaze Learning Data Through Topic Modeling and Scientometric Analysis | Jungmin Lee {Jungmin Lee Dblpdaxbjfiyb}; Huigon Shin {Huigon Shin Dblpdjhxeiff}; Young Joon Yoo {Young Joon Yoo Dblpbegxeadb}; Jongwon Choi {Jongwon Choi Dblpbcgxaghfyc}; Mi Song Kim {Mi Song Kim Dblpdjxbagac}
+Scientific Opinion Summarization: Paper Meta-review Generation Dataset, Methods, and Evaluation | Qi Zeng {Qi Zeng Dblpdjxhjjcyb}; Mankeerat Sidhu {Mankeerat Sidhu Dblpdeixfieg}; Ansel Blume {Ansel Blume Dblpcfbxbhdc}; Hou Pong Chan {Hou Pong Chan Dblpbhixdgjb}; Lu Wang {Lu Wang Dblpejxdiaayi}; Heng Ji {Heng Ji Dblpgbxceaiyb}
+Curriculum Reinforcement Learning for Tokamak Control | Samy Kerboua-Benlarbi {Samy Kerboua-Benlarbi Dblpcfgxadgj}; Rémy Nouailletas {Rémy Nouailletas Dblpejxhbed}; Blaise Faugeras {Blaise Faugeras Dblpbixibda}; Philippe Moreau {Philippe Moreau Dblpbixdgih}
+AutoEncoder-Based Anomaly Detection for CMS Data Quality Monitoring | Alkis Papanastassiou {Alkis Papanastassiou Dblpdjhxgdbe}; Valentina Gori {Valentina Gori Dblpdbbxdhie}; Piergiulio Lenzi {Piergiulio Lenzi Dblpdjhxfjaj}
+@session Organizers |
+@talk Organizing committee | Wenpeng Yin {Wenpeng Yin Dblpbbhxhdbayb} [organizer]; Jihyun Janice Ahn {Jihyun Janice Ahn Dblpdhexifhf} [organizer]; Rui Zhang {Rui Zhang Dblpgaxcfdgydh} [organizer]; Lifu Huang {Lifu Huang Dblpbchxaahc} [organizer]

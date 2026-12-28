@@ -1,0 +1,10 @@
+# AI4Function 2020, held with IJCAI 2020
+# source: https://ceur-ws.org/Vol-2760 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Variability in General Health Status Post Liver Transplantation | Lisiane Pruinelli {Lisiane Pruinelli Dblpbeixbgjb}; Alana Schmiesing {Alana Schmiesing Dblpcibxcjih}; Michelle James {Michelle James Dblpcibxdabj}; Michelle Mathianson-Moore {Michelle Mathianson-Moore Dblpcibxcjie}; Jesse Schold {Jesse Schold Dblpcibxdbfi}; György J. Simon {György J. Simon Dblpdjxejhd}
+Conversational Agent for Daily Living Assessment Coaching | Aditya Gaydhani {Aditya Gaydhani Dblpcchxdafg}; Raymond L. Finzel {Raymond L. Finzel Dblpcdjxbfdd}; Sheena Dufresne {Sheena Dufresne Dblpcibxdbif}; Maria L. Gini {Maria L. Gini Dblpgxmarialgini}; Serguei Pakhomov {Serguei Pakhomov Dblpffxbhad}
+Person-Independent Multimodal Emotion Detection for Children with High-Functioning Autism | Annanda Sousa {Annanda Sousa Dblpcggxajhc}; Mathieu d'Aquin {Mathieu d'Aquin Dblpffxehhg}; Manel Zarrouk {Manel Zarrouk Dblpbbgxciei}; Jennifer Holloway {Jennifer Holloway Dblpcibxdacc}
+Assistive Mobile Application for the Blind | Ismail Sahak {Ismail Sahak Dblpcibxdbdb}; Huey Fang Ong {Huey Fang Ong Dblpcixjefa}; Syuhada Abdul Rahman {Syuhada Abdul Rahman Dblpcibxdbda}
+Privacy-Preserving Monitoring System with Ultra Low-Resolution Infrared Sensor | Miyuki Ogata {Miyuki Ogata Dblpcibxdbad}; Shogo Murakami {Shogo Murakami Dblpcfhxhcac}; Takumi Mikura {Takumi Mikura Dblpcibxdadg}; Ikuko Eguchi Yairi {Ikuko Eguchi Yairi Dblpfcxedch}
+@session Organizers |
+@talk Organizing committee | Denis Newman-Griffis {Denis Newman-Griffis Dblpcaaxiiaa} [organizer]; Serguei V. S. Pakhomov {Serguei Pakhomov Dblpffxbhad} [organizer]; Suzanne Tamang {Suzanne Tamang Dblpacxcchi} [organizer]; Ayah Zirikly {Ayah Zirikly Dblpbdaxgebj} [organizer]; Bart Desmet {Bart Desmet Dblpaaxibfg} [organizer]; Hongfang Liu {Hongfang Liu Dblpjcxceah} [organizer]; Junichi Tsujii {Junichi Tsujii Dblptxjunichitsujii} [organizer]

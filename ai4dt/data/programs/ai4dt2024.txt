@@ -1,0 +1,9 @@
+# AI4DT&CP 2024, held with IJCAI 2024
+# source: https://ceur-ws.org/Vol-3807 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Towards Digital Twin-based Operation and Maintenance: A Virtual Assistant Framework for Creating Guidelines According to Managers' Requirements | Sheng Bao {Sheng Bao Dblpjcxdaej}; Hangdong Bu {Hangdong Bu Dblpdijxfdad}
+Digital Twin Orchestration: Framework and Smart City Applications | Do-Van Nguyen {Do-Van Nguyen Dblpbdgxidib}; Minh-Son Dao {Minh-Son Dao Dblpbcxgdca}; Koji Zettsu {Koji Zettsu Dblpegxbie}
+On-Edge Implemented Machine-Learning Based Synthetic Flame Detector For Gas Turbine Operation (short paper) | Valentina Gori {Valentina Gori Dblpdbbxdhie}; Kanika Goyal {Kanika Goyal Dblpdbjxcjbb}; Tiziano Roma {Tiziano Roma Dblpdijxfdac}; Gianni Bagni {Gianni Bagni Dblpdbxeiee}; Riccardo Carta {Riccardo Carta Dblpbfhxhgbe}; Bruno Giunta {Bruno Giunta Dblpdijxfdaa}; Giovanni Tonno {Giovanni Tonno Dblpdijxfcjc}
+Knowledge representation for neuro-symbolic digital building twin querying | Stéphane Reynaud {Stéphane Reynaud Dblpahxiaeg}; Anthony Dumas {Anthony Dumas Dblpdhbxhahf}; Ana Roxin {Ana Roxin Dblpfcxjjic}
+@session Organizers |
+@talk Organizing committee | Gianfranco Lombardo {Gianfranco Lombardo Dblpcbfxidfg} [organizer]; Felix Theusch {Felix Theusch Dblpdffxcbbh} [organizer]; Marco Picone {Marco Picone Dblpgcxhefhyb} [organizer]; Diego Reforgiato Recupero {Diego Reforgiato Recupero Dblprxdiegoreforgiatorecupero} [organizer]; Giuseppe Vizzari {Giuseppe Vizzari Dblpbjxbgfa} [organizer]

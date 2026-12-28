@@ -1,0 +1,35 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alessandro-ronca-dblpbggxbedd, dblp: "166/1433"}
+  - {id: name:alexander-g-gray-dblpifxbba, dblp: "85/110"}
+  - {id: name:ankur-mali-dblpddbxbahc, dblp: "331/1072"}
+  - {id: name:brandon-curtis-colelough-dblpdhcxgahb, dblp: "372/6071"}
+  - {id: name:c-lee-giles-dblpgxcleegiles, dblp: "g/CLeeGiles"}
+  - {id: name:cosmo-de-bonis-campbell-dblpdiixcbag, dblp: "388/2106"}
+  - {id: name:daniel-kifer-dblpiexbbe, dblp: "84/114"}
+  - {id: name:elena-botoeva-dblpjhxieca, dblp: "97/8420"}
+  - {id: name:gianluca-cima-dblpcaaxihgb, dblp: "200/8761"}
+  - {id: name:liyew-woletemaryam-abitew-dblpdjbxcbdj, dblp: "391/2139"}
+  - {id: name:marco-console-dblpbbgxbecf, dblp: "116/1425"}
+  - {id: name:maurizio-lenzerini-dblplxmlenzerini, dblp: "l/MLenzerini"}
+  - {id: name:mintaek-lim-dblpdejxeihf, dblp: "349/4875"}
+  - {id: name:nadezda-a-knorozova-dblpddexeefh, dblp: "334/4457"}
+  - {id: name:neisarg-dave-dblpccaxdhbh, dblp: "220/3717"}
+  - {id: name:panagiotis-kouvaros-dblpbcfxcbji, dblp: "125/2198"}
+  - {id: name:parikshit-ram-dblpjjxidbe, dblp: "99/8314"}
+  - {id: name:pascal-hitzler-dblphxpascalhitzler, dblp: "h/PascalHitzler"}
+  - {id: name:seokki-lee-dblpbiaxiefe, dblp: "180/8454"}
+  - {id: name:sundong-kim-dblpbgexbebb, dblp: "164/1411"}
+  - {id: name:tim-klinger-dblpdfxgccd, dblp: "35/6223"}
+  - {id: name:victor-gutierrez-basulto-dblpdgxieig, dblp: "36/8486"}
+  - {id: name:william-regli-dblpbjixgchi, dblp: "198/6278"}

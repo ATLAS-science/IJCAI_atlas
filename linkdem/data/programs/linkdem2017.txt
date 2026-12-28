@@ -1,0 +1,15 @@
+# Linked Democracy 2017, held with IJCAI 2017
+# source: https://ceur-ws.org/Vol-1897 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Open Rights or Secret Risk Assessments? New Challenges for Public Law in an Age of Artificial Intelligence and the Law | Patrick Keyzer {Patrick Keyzer Dblpcafxbjce}
+Towards a Linked Information Architecture for Integrated Law Enforcement | Wolfgang Mayer {Wolfgang Mayer Dblpfaxfdbf}; Markus Stumptner {Markus Stumptner Dblpsxmarkusstumptner}; Pompeu Casanovas {Pompeu Casanovas Dblpddxbfje}; Louis de Koker {Louis de Koker Dblpcafxbjhc}
+Bounded-Monitor Placement in Normative Environments | Guilherme Krzisch {Guilherme Krzisch Dblpcafxbjii}; Nir Oren {Nir Oren Dblpjdxcjdd}; Felipe Meneguzzi {Felipe Meneguzzi Dblpbaxjif}
+The Perils of Classifying Political Orientation From Text | Hao Yan {Hao Yan Dblphhxgdba}; Allen Lavoie {Allen Lavoie Dblpfgxidjh}; Sanmay Das {Sanmay Das Dblpdaxcchh}
+Democracy Models and Civic Technologies: Tensions, Trilemmas, and Trade-offs | Marta Poblet {Marta Poblet Dblpdixhie}; Enric Plaza {Enric Plaza Dblppxenricplaza}
+The Economics of Crypto-democracy | Darcy Allen {Darcy Allen Dblpcafxbjed}; Chris Berg {Chris Berg Dblpcbxhgbe}; Aaron Lane {Aaron Lane Dblpcafxbjcb}; Jason Potts {Jason Potts Dblpbbfxiidi}
+Promoting Public Deliberation in Low Trust Environments: Australian Use Cases | Liam Lander {Liam Lander Dblpcafxbjeb}; Nichola Cooper {Nichola Cooper Dblpcafxbjgf}
+Intelligent Warning Systems: 'Nudges' as a Form of User Control for Internet of Things Data Collection and Use | Rachelle Bosua {Rachelle Bosua Dblpgexbba}; Karin Clark {Karin Clark Dblpcafxbjef}; Megan Richardson {Megan Richardson Dblphjxgddgyb}; Jeb Webb {Jeb Webb Dblpbehxeeic}
+Linked Democracy 3.0: Global Machine Translated Legislation in the Age of AI | Sean Golz {Sean Golz Dblpcafxbjff}
+Equal Access to Online Legal Information through Democratisation of Technology: A Myth? | Sue Ann Yap {Sue Ann Yap Dblpcafxbjgi}
+@session Organizers |
+@talk Organizing committee | Marta Poblet {Marta Poblet Dblpdixhie} [organizer]; Pompeu Casanovas {Pompeu Casanovas Dblpddxbfje} [organizer]; Enric Plaza {Enric Plaza Dblppxenricplaza} [organizer]

@@ -1,0 +1,5 @@
+# BAI 2015, held with IJCAI 2015
+# source: https://ijcai-15.org (read 2026-12-28)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Abdoulaye Baniré Diallo {Abdoulaye Baniré Diallo Dblpbbxbehi} [organizer]; Engelbert Mephu Nguifo {Engelbert Mephu Nguifo Dblpbaxdidc} [organizer]; Rabie Saidi {Rabie Saidi Dblphfxida} [organizer]; Mohammed J. Zaki {Mohammed J. Zaki Dblpzxmohammedjaveedzaki} [organizer]

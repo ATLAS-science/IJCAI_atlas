@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,1993,paper,An Introduction to Executable Modal and Temporal Logics,Michael Fisher; Richard Owens,,,execlogic1993.txt
+1,1993,paper,Temporal Logic Programming with Metric and Past Operators,Christoph Brzoska,,,execlogic1993.txt
+1,1993,paper,A Combination of Clausal and Non Clausal Temporal Logic Programs,Shinji Kono,,,execlogic1993.txt
+1,1993,paper,Temporal Logic and Annotated Constraint Logic Programming,Thom W. Frühwirth,,,execlogic1993.txt
+1,1993,paper,Efficiently Executable Temporal Logic Programs,Stephan Merz,,,execlogic1993.txt
+1,1993,paper,Towards a Semantics for Concurrent METATEM,Michael Fisher,,,execlogic1993.txt
+1,1993,paper,Constraint Deduction in an Interval-based Temporal Logic,Jana Koehler; Ralf Treinen,,,execlogic1993.txt
+1,1993,paper,Towards First-Order Concurrent METATEM,Mark Reynolds,,,execlogic1993.txt
+1,1993,paper,"Solving Air-Traffic Problems with ""Possible Worlds""",Marcos Cavalcanti,,,execlogic1993.txt
+1,1993,paper,Investigations into the Applications of Deontic Logic,Nienke den Haan,,,execlogic1993.txt
+1,1993,session,Organizers,,,,execlogic1993.txt
+1,1993,talk,Organizing committee,Michael Fisher (organizer); Richard Owens (organizer),Organizers,,execlogic1993.txt

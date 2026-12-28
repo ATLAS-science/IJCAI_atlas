@@ -1,0 +1,69 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Probabilistic Argumentation Frameworks,Hengfei Li; Nir Oren; Timothy J. Norman,,,tafa2011.txt
+1,2011,paper,Splitting Argumentation Frameworks: An Empirical Evaluation,Ringo Baumann; Gerhard Brewka; Renata Wong,,,tafa2011.txt
+1,2011,paper,On the Complexity of Computing the Justification Status of an Argument,Wolfgang Dvorák,,,tafa2011.txt
+1,2011,paper,Arguments over Co-operative Plans,Rolando Medellin-Gasque; Katie Atkinson; Peter McBurney; Trevor J. M. Bench-Capon,,,tafa2011.txt
+1,2011,paper,An Implemented Dialogue System for Inquiry and Persuasion,Luke Riley; Katie Atkinson; Terry R. Payne; Elizabeth Black,,,tafa2011.txt
+1,2011,paper,An Argumentation Framework for Qualitative Multi-criteria Preferences,Wietske Visser; Koen V. Hindriks; Catholijn M. Jonker,,,tafa2011.txt
+1,2011,paper,Modeling and Solving AFs with a Constraint-Based Tool: ConArg,Stefano Bistarelli; Francesco Santini,,,tafa2011.txt
+1,2011,paper,Resource Boundedness and Argumentation,Nicolás D. Rotstein; Nir Oren; Timothy J. Norman,,,tafa2011.txt
+1,2011,paper,An Empirical Study of a Deliberation Dialogue System,Elizabeth Black; Katie Bentley,,,tafa2011.txt
+1,2011,paper,Selective Revision by Deductive Argumentation,Patrick Krümpelmann; Matthias Thimm; Marcelo A. Falappa; Alejandro Javier García; Gabriele Kern-Isberner; Guillermo Ricardo Simari,,,tafa2011.txt
+1,2011,paper,A Three-Layer Argumentation Framework,Paulo Maio; Nuno Silva,,,tafa2011.txt
+1,2011,paper,Stable Extensions in Timed Argumentation Frameworks,Maria Laura Cobo; Diego C. Martínez; Guillermo Ricardo Simari,,,tafa2011.txt
+1,2011,paper,Computing with Infinite Argumentation Frameworks: The Case of AFRAs,Pietro Baroni; Federico Cerutti; Paul E. Dunne; Massimiliano Giacomin,,,tafa2011.txt
+1,2011,paper,Multi-sorted Argumentation,Tjitze Rienstra; Alan Perotti; Serena Villata; Dov M. Gabbay; Leendert W. N. van der Torre,,,tafa2011.txt
+1,2011,paper,Conditional Labelling for Abstract Argumentation,Guido Boella; Dov M. Gabbay; Alan Perotti; Leendert W. N. van der Torre; Serena Villata,,,tafa2011.txt
+1,2011,paper,Bottom-Up Argumentation,Francesca Toni; Paolo Torroni,,,tafa2011.txt
+1,2011,paper,A First Step towards Argumentation Dialogues for Discovery,Xiuyi Fan; Francesca Toni,,,tafa2011.txt
+1,2011,session,Organizers,,,,tafa2011.txt
+1,2011,talk,Organizing committee,Sanjay Modgil (organizer); Nir Oren (organizer); Francesca Toni (organizer),Organizers,,tafa2011.txt
+2,2013,paper,Revisiting Abstract Argumentation Frameworks,Sanjay Modgil,,,tafa2013.txt
+2,2013,paper,Extending Social Abstract Argumentation with Votes on Attacks,Sinan Egilmez; João G. Martins; João Leite,,,tafa2013.txt
+2,2013,paper,A Normal Form for Argumentation Frameworks,Cosmina Croitoru; Timo Kötzing,,,tafa2013.txt
+2,2013,paper,Graph-Based Dispute Derivations in Assumption-Based Argumentation,Robert Craven; Francesca Toni; Matthew Williams,,,tafa2013.txt
+2,2013,paper,Argument Schemes for Normative Practical Reasoning,Nir Oren,,,tafa2013.txt
+2,2013,paper,Argumentation Accelerated Reinforcement Learning for RoboCup Keepaway-Takeaway,Yang Gao; Francesca Toni,,,tafa2013.txt
+2,2013,paper,Towards Agent Dialogue as a Tool for Capturing Software Design Discussions,Elizabeth Black; Peter McBurney; Steffen Zschaler,,,tafa2013.txt
+2,2013,paper,On the Maximal and Average Numbers of Stable Extensions,Ringo Baumann; Hannes Strass,,,tafa2013.txt
+2,2013,paper,Decision Making with Assumption-Based Argumentation,Xiuyi Fan; Francesca Toni,,,tafa2013.txt
+2,2013,paper,Justifying Underlying Desires for Argument-Based Reconciliation,Hiroyuki Kido; Yukio Ohsawa,,,tafa2013.txt
+2,2013,paper,"The Complexity of Repairing, Adjusting, and Aggregating of Extensions in Abstract Argumentation",Eun Jung Kim; Sebastian Ordyniak; Stefan Szeider,,,tafa2013.txt
+2,2013,paper,Computing Preferred Extensions in Abstract Argumentation: A SAT-Based Approach,Federico Cerutti; Paul E. Dunne; Massimiliano Giacomin; Mauro Vallati,,,tafa2013.txt
+2,2013,paper,Computing Preferred Labellings by Exploiting SCCs and Most Sceptically Rejected Arguments,Beishui Liao; Liyun Lei; Jianhua Dai,,,tafa2013.txt
+2,2013,session,Organizers,,,,tafa2013.txt
+2,2013,talk,Organizing committee,Elizabeth Black (organizer); Sanjay Modgil (organizer); Nir Oren (organizer),Organizers,,tafa2013.txt
+3,2015,paper,Comparing and Integrating Argumentation-Based with Matrix-Based Decision Support in Arg&Dec,Marco Aurisicchio; Pietro Baroni; Dario Pellegrini; Francesca Toni,,,tafa2015.txt
+3,2015,paper,Reasons and Options for Updating an Opponent Model in Persuasion Dialogues,Elizabeth Black; Anthony Hunter,,,tafa2015.txt
+3,2015,paper,Abstract Solvers for Dung's Argumentation Frameworks,Rémi Brochenin; Thomas Linsbichler; Marco Maratea; Johannes Peter Wallner; Stefan Woltran,,,tafa2015.txt
+3,2015,paper,A Discussion Game for Grounded Semantics,Martin Caminada,,,tafa2015.txt
+3,2015,paper,An Axiomatic Approach to Support in Argumentation,Claudette Cayrol; Marie-Christine Lagasquie-Schiex,,,tafa2015.txt
+3,2015,paper,Non-Monotonic Inference Properties for Assumption-Based Argumentation,Kristijonas Cyras; Francesca Toni,,,tafa2015.txt
+3,2015,paper,On Explanations for Non-Acceptable Arguments,Xiuyi Fan; Francesca Toni,,,tafa2015.txt
+3,2015,paper,Building Support-Based Opponent Models in Persuasion Dialogues,Christos Hadjinikolis; Sanjay Modgil; Elizabeth Black,,,tafa2015.txt
+3,2015,paper,The Hidden Power of Abstract Argumentation Semantics,Thomas Linsbichler; Christof Spanring; Stefan Woltran,,,tafa2015.txt
+3,2015,paper,Argument Mining: A Machine Learning Perspective,Marco Lippi; Paolo Torroni,,,tafa2015.txt
+3,2015,paper,Arguing from Similar Positions: An Empirical Analysis,Josh Murphy; Elizabeth Black; Michael Luck,,,tafa2015.txt
+3,2015,paper,ArgP2P: An Argumentative Approach for Intelligent Query Routing in P2P Networks,Ana Lucía Nicolini; Ana Gabriela Maguitman; Carlos Iván Chesñevar,,,tafa2015.txt
+3,2015,paper,Persistence and Monotony Properties of Argumentation Semantics,Tjitze Rienstra; Chiaki Sakama; Leendert W. N. van der Torre,,,tafa2015.txt
+3,2015,paper,Argumentation-based Normative Practical Reasoning,Zohreh Shams; Marina De Vos; Nir Oren; Julian A. Padget; Ken Satoh,,,tafa2015.txt
+3,2015,paper,The Matrix Approach for Abstract Argumentation Frameworks,Yuming Xu; Claudette Cayrol,,,tafa2015.txt
+3,2015,session,Organizers,,,,tafa2015.txt
+3,2015,talk,Organizing committee,Elizabeth Black (organizer); Sanjay Modgil (organizer); Nir Oren (organizer),Organizers,,tafa2015.txt
+4,2017,paper,An Investigation of Argumentation Framework Characteristics,Josh Murphy; Isabel Sassoon; Michael Luck; Elizabeth Black,,,tafa2017.txt
+4,2017,paper,Hypersequent-Based Argumentation: An Instantiation in the Relevance Logic RM,Annemarie Borg; Ofer Arieli; Christian Straßer,,,tafa2017.txt
+4,2017,paper,On the Interaction Between Logic and Preference in Structured Argumentation,Anthony P. Young; Sanjay Modgil; Odinaldo Rodrigues,,,tafa2017.txt
+4,2017,paper,ASPIC-END: Structured Argumentation with Explanations and Natural Deduction,Jérémie Dauphin; Marcos Cramer,,,tafa2017.txt
+4,2017,paper,On the Links Between Argumentation-Based Reasoning and Nonmonotonic Reasoning,Zimi Li; Nir Oren; Simon Parsons,,,tafa2017.txt
+4,2017,paper,Extended Explanatory Argumentation Frameworks,Jérémie Dauphin; Marcos Cramer,,,tafa2017.txt
+4,2017,paper,Probabilities on Extensions in Abstract Argumentation,Matthias Thimm; Pietro Baroni; Massimiliano Giacomin; Paolo Vicig,,,tafa2017.txt
+4,2017,paper,A Forward Propagation Algorithm for the Computation of the Semantics of Argumentation Frameworks,Odinaldo Rodrigues,,,tafa2017.txt
+4,2017,paper,The Formal Argumentation Libraries of Tweety,Matthias Thimm,,,tafa2017.txt
+4,2017,paper,Heureka: A General Heuristic Backtracking Solver for Abstract Argumentation,Nils Geilen; Matthias Thimm,,,tafa2017.txt
+4,2017,paper,EqArgSolver - System Description,Odinaldo Rodrigues,,,tafa2017.txt
+4,2017,paper,Team Persuasion,David Kohan Marzagão; Josh Murphy; Anthony P. Young; Marcelo Matheus Gauy; Michael Luck; Peter McBurney; Elizabeth Black,,,tafa2017.txt
+4,2017,paper,Towards a General Framework for Dialogues That Accommodate Reasoning About Preferences,Sanjay Modgil,,,tafa2017.txt
+4,2017,paper,Enumerating Preferred Extensions: A Case Study of Human Reasoning,Alice Toniolo; Timothy J. Norman; Nir Oren,,,tafa2017.txt
+4,2017,paper,A Dynamic Model of Trust in Dialogues,Gideon Ogunniye; Alice Toniolo; Nir Oren,,,tafa2017.txt
+4,2017,session,Organizers,,,,tafa2017.txt
+4,2017,talk,Organizing committee,Elizabeth Black (organizer); Sanjay Modgil (organizer); Nir Oren (organizer),Organizers,,tafa2017.txt

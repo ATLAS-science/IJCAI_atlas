@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:agnese-augello-dblpacxfjig, dblp: "02/5986"}
+  - {id: name:andrea-di-ferdinando-dblphcxbdba, dblp: "72/1310"}
+  - {id: name:angelo-rega-dblpbaxejhd, dblp: "10/4973"}
+  - {id: name:antonio-lieto-dblpjaxbabag, dblp: "90/10106"}
+  - {id: name:christoph-holscher-dblpjdxfbbj, dblp: "93/5119"}
+  - {id: name:davide-marocco-dblpijxhhj, dblp: "89/779"}
+  - {id: name:edward-j-golob-dblpbfhxfhae, dblp: "157/5704"}
+  - {id: name:filippo-vella-dblpdaxghga, dblp: "30/6760"}
+  - {id: name:giovanni-pilato-dblpefxeeji, dblp: "45/4498"}
+  - {id: name:hangxin-lu-dblpcbjxgfdg, dblp: "219/6536"}
+  - {id: name:hidetaka-nambo-dblpgfxfafb, dblp: "65/5051"}
+  - {id: name:ignazio-infantino-dblphcxgcg, dblp: "72/626"}
+  - {id: name:imam-tahyudin-dblpbcfxcdeh, dblp: "125/2347"}
+  - {id: name:jaelle-scheuerman-dblpcaexdabe, dblp: "204/3014"}
+  - {id: name:jean-daniel-dessimoz-dblpjfxfgec, dblp: "95/5642"}
+  - {id: name:johannes-muller-dblpifxgdig, dblp: "85/6386"}
+  - {id: name:k-brent-venable-dblpvxkristenbrentvenable, dblp: "v/KristenBrentVenable"}
+  - {id: name:ken-fukuda-dblpidxfaaj, dblp: "83/5009"}
+  - {id: name:maxwell-t-anderson-dblpcaexgcbh, dblp: "204/6217"}
+  - {id: name:mehul-bhatt-dblpdixgicj, dblp: "38/6829"}
+  - {id: name:michela-ponticorvo-dblpddxchch, dblp: "33/2727"}
+  - {id: name:mubbasir-kapadia-dblpaixejed, dblp: "08/4943"}
+  - {id: name:orazio-miglino-dblpajxgfdi, dblp: "09/6538"}
+  - {id: name:rohit-kumar-dubey-dblpcbjxgdgj, dblp: "219/6369"}
+  - {id: name:satoshi-nishimura-dblpjixfidi, dblp: "98/5838"}
+  - {id: name:takuichi-nishimura-dblpdjxdfh, dblp: "39/357"}
+  - {id: name:tyler-thrash-dblpbedxjfbi, dblp: "143/9518"}
+  - {id: name:umberto-maniscalco-dblpjbxbgch, dblp: "91/1627"}
+  - {id: name:victor-r-schinazi-dblpgjxbbebi, dblp: "69/11418"}

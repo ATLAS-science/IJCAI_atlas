@@ -1,0 +1,5 @@
+# DemocrAI 2023, held with IJCAI 2023
+# source: https://ijcai-23.org/workshops-symposia/ (read 2026-12-28)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Rafik Hadfi {Rafik Hadfi Dblpbbgxjdei} [organizer]; Takayuki Ito {Takayuki Ito Dblpcexbfdfyb} [organizer]; Susumu Ohnuma {Susumu Ohnuma Dblpciixhgcb} [organizer]; Shun Shiramatsu {Shun Shiramatsu Dblpedxgddg} [organizer]

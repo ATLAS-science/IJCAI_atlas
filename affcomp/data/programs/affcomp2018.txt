@@ -1,0 +1,10 @@
+# AffComp 2018, held with IJCAI 2018
+# source: http://proceedings.mlr.press/v86/ (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Learning via Social Awareness: Improving a Deep Generative Sketching Model with Facial Feedback | Natasha Jaques {Natasha Jaques Dblpbefxhhdc}; Jennifer McCleary {Jennifer McCleary Dblpcgixhbfb}; Jesse H. Engel {Jesse H. Engel Dblpbhdxfcji}; David Ha {David Ha Dblpbigxiahj}; Fred Bertsch {Fred Bertsch Dblpcagxhcih}; Douglas Eck {Douglas Eck Dblphjxegeg}; Rosalind W. Picard {Rosalind W. Picard Dblppxrwpicard}
+Facial Expression and Peripheral Physiology Fusion to Decode Individualized Affective Experience | Yu Yin {Yu Yin Dblpidxeaibyb}; Mohsen Nabian {Mohsen Nabian Dblpbgexigdf}; Sarah Ostadabbas {Sarah Ostadabbas Dblpcixbdej}
+A Study on Affect Model Validity: Nominal vs Ordinal Labels | David Melhart {David Melhart Dblpcdgxecch}; Konstantinos Sfikas {Konstantinos Sfikas Dblpjbxjbbf}; Giorgos A. Giannakakis {Giorgos A. Giannakakis Dblpbjxceaj}; Georgios N. Yannakakis {Georgios N. Yannakakis Dblpafxcfhg}; Antonios Liapis {Antonios Liapis Dblpafxbaijb}
+Binary Classification of Arousal in Built Environments using Machine Learning | Heath Yates {Heath Yates Dblpcbdxihcf}; Brent C. Chamberlain {Brent C. Chamberlain Dblpbebxbaaf}; William H. Hsu {William H. Hsu Dblpcbxbade}
+Deep Ensembles for Inter-Domain Arousal Recognition | Martin Gjoreski {Martin Gjoreski Dblpbfhxejcj}; Hristijan Gjoreski {Hristijan Gjoreski Dblpeixjjcd}; Mitja Lustrek {Mitja Lustrek Dblplxmitjalustrek}; Matjaz Gams {Matjaz Gams Dblpedxbdbc}
+@session Organizers |
+@talk Organizing committee | William H. Hsu {William H. Hsu Dblpcbxbade} [organizer]; Heath Yates {Heath Yates Dblpcbdxihcf} [organizer]

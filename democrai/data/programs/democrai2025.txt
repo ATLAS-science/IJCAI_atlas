@@ -1,0 +1,9 @@
+# DemocrAI 2025, held with IJCAI 2025
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Deep Learning Based Multimodal Human Activity Recognition in Smart Homes Using SDHAR-HOME | Nowayer Alrashidi {Nowayer Alrashidi Dblpddfxcjcb}; Shichao Liu {Shichao Liu Dblpbdexfggbyb}; Takayuki Ito {Takayuki Ito Dblpcexbfdfyb}; Jawad Ahmad Haqbeen {Jawad Ahmad Haqbeen Dblpcbjxdhic}; Alan Ruth {Alan Ruth Dblpeebxcebf}
+Finding Our Moral Values: Guidelines for Value System Aggregation | Víctor Abia Alonso {Víctor Abia Alonso Dblpdgaxejih}; Marc Serramia {Marc Serramia Dblpbifxeiic}; Eduardo Alonso {Eduardo Alonso Dblpfgxhaah}
+Democracy as a Scaled Collective Intelligence Process: Points of Vulnerability and Augmentation | Marc-Antoine Parent {Marc-Antoine Parent Dblphixfeej}
+LLMs in Court: Risks and Governance of LLMs in Judicial Decision-Making | Djallel Bouneffouf {Djallel Bouneffouf Dblpefxbbceayb}; Sara Migliorini {Sara Migliorini Dblpdbfxajjfyc}
+The Effects of an AI Participant on Online Group Deliberation: Evidence from a Controlled Study with Afghan Youth | Takayuki Ito {Takayuki Ito Dblpcexbfdfyb}; Jawad Ahmad Haqbeen {Jawad Ahmad Haqbeen Dblpcbjxdhic}
+@session Organizers |
+@talk Organizing committee | Jawad Ahmad Haqbeen {Jawad Ahmad Haqbeen Dblpcbjxdhic} [organizer]; Rafik Hadfi {Rafik Hadfi Dblpbbgxjdei} [organizer]; Takayuki Ito {Takayuki Ito Dblpcexbfdfyb} [organizer]; Anastasija Nikiforova {Anastasija Nikiforova Dblpccgxbdib} [organizer]

@@ -1,0 +1,526 @@
+# year	kind	title	people. From the web sites of the conferences (listed in tools/import_dblp.py, read 2026-12-28).
+1997	invited	The New Millennium Remote Agent: To Boldly Go Where No AI System Has Gone Before	Nicola Muscettola#22/5493;P. Pandurang Nayak#57/2360;Barney Pell#53/1240;Brian C. Williams#33/2153-1
+1997	invited	Reinforcement Learning: Lessons for AI	Richard S. Sutton#48/6070
+1997	tutorial	Cooperative Information Systems: Agents Meet Databases	Munindar P. Singh#s/MunindarPSingh;Michael N. Huhns#h/MichaelNHuhns
+1997	tutorial	Modeling with Defaults: Causal and Temporal Reasoning	Hector Geffner#g/HectorGeffner
+1997	tutorial	Constraint Satisfaction Problems and Objects	Pierre Roy#56/2284;Francois Pachet#48/124
+1997	tutorial	Logic and Learning	Nada Lavrac#l/NadaLavrac;Luc De Raedt#r/LucDeRaedt
+1997	tutorial	Intelligent Multimedia Interface Agents	Wolfgang Wahlster#w/WolfgangWahlster;Elisabeth André#a/EAndre
+1997	tutorial	Resource-Bounded Reasoning	Shlomo Zilberstein#z/ShlomoZilberstein
+1997	tutorial	The CommonKADS Methodology	Andre Valente#72/1099;John Kingston#k/JohnKingston
+1997	tutorial	Robot Learning	Sebastian Thrun#t/SebastianThrun
+1997	tutorial	Practical Planning Systems	Steve Chien#c/SteveChien;Brian Drabble#56/4771
+1997	tutorial	Qualitative Spatial Reasoning	Anthony G. Cohn#c/AnthonyGCohn
+1997	tutorial	Genetic Programming	John R. Koza#01/2656;David Andre#62/2522
+1997	tutorial	Machine Learning and Information Filtering on the Internet	Michael J. Pazzani#p/MJPazzani
+1997	tutorial	Economically Founded Multiagent System	Tuomas Sandholm#s/TuomasSandholm
+1997	tutorial	Data Mining and Knowledge Discovery in Databases	Usama M. Fayyad#f/UsamaMFayyad;Evangelos Simoudis#74/3862
+1997	tutorial	Pragmatics of Default Reasoning and Theory Change	Grigoris Antoniou#a/GrigorisAntoniou;Abhaya C. Nayak#n/AbhayaCNayak;Aditya K. Ghose#g/AdityaKGhose
+1997	tutorial	Neural Networks for Structured Knowledge	Franz J. Kurfess#59/1150;Alessandro Sperduti#s/ASperduti
+1997	tutorial	Case-Based Reasoning	David B. Leake#61/6475;Ralph Barletta#20/5001
+1999	invited	Natural Intelligence	Neil Gershenfeld#g/NeilGershenfeld
+1999	invited	From Teaching to Learning: The Role of AI in an Educational Paradigm Shift	Stig B. Hagström#
+1999	invited	Learning Bayesian Networks	David Heckerman#h/DavidHeckerman
+1999	invited	Unifying Optimization and Constraint Satisfaction	John N. Hooker#h/JohnNHooker
+1999	invited	Non-Metric Dynamic Vision: A Paradigm for Representing Motion in Perception Space	Radu Horaud#59/2097
+1999	invited	Computational Approaches to Drug Design	Lydia E. Kavraki#k/LydiaEKavraki
+1999	tutorial	Agents and Multiagents in the Internet and Intranets	Michael N. Huhns#h/MichaelNHuhns;Munindar P. Singh#s/MunindarPSingh
+1999	tutorial	Ontological Engineering	Asunción Gómez-Pérez#83/5312
+1999	tutorial	Robotic Soccer: The Research Challenges and the Concrete Simulation and Real Robot Platform	Peter Stone#s/PeterStone;Manuela M. Veloso#v/ManuelaMVeloso
+1999	tutorial	Intelligent Multimedia Interface Agents	Wolfgang Wahlster#w/WolfgangWahlster;Elisabeth André#a/EAndre
+1999	tutorial	Practical Planning Systems	Steve Chien#c/SteveChien;Brian Drabble#56/4771
+1999	tutorial	Knowledge-based Scheduling	Steve Chien#c/SteveChien;Stephen F. Smith#s/StephenFSmith
+1999	tutorial	Neural Networks for Data Structures: Principles and Applications	Paolo Frasconi#73/32;Alessandro Sperduti#s/ASperduti
+1999	tutorial	Probabilistic Argumentation Systems	Jürg Kohlas#00/5785;Rolf Haenni#41/1008
+1999	tutorial	Evaluating Machine Learning and Knowledge Discovery	Foster J. Provost#p/FosterJProvost;David D. Jensen#38/828
+1999	tutorial	Practical Text Mining	Ronen Feldman#f/RonenFeldman
+1999	tutorial	Collaborative Multiagent Systems	Barbara J. Grosz#g/BarbaraJGrosz;Charles L. Ortiz Jr.#45/3143
+1999	tutorial	Principles of Agents and Multiagent Systems: Social, Ethical, and Legal Abstractions and Reasoning	Michael N. Huhns#h/MichaelNHuhns;Munindar P. Singh#s/MunindarPSingh
+1999	tutorial	Behavior-based Robotics	Maja J. Mataric#37/5216;Ronald C. Arkin#a/RonaldCArkin
+1999	tutorial	User-Adaptive Systems: An Integrative Overview	Anthony Jameson#j/AnthonyJameson
+1999	tutorial	Recent Advances in AI Planning: A Unified View	Subbarao Kambhampati#k/SKambhampati
+1999	tutorial	Economically Founded Multiagent Systems	Tuomas Sandholm#s/TuomasSandholm
+1999	tutorial	Learning Bayesian Networks from Data	Nir Friedman#86/249;Moisés Goldszmidt#37/1288
+1999	tutorial	Solving AI Problems with Satisfiability	Ian P. Gent#30/3076;Toby Walsh#86/2576
+1999	tutorial	Automatic Text Summarization: Methods, Systems and Evaluation	Udo Hahn#h/UdoHahn;Inderjeet Mani#78/1330
+1999	tutorial	Introduction to Information Extraction Technology	Douglas E. Appelt#71/3672;David J. Israel#i/DavidJIsrael
+2001	invited	The Challenges and Advances in Teams of Autonomous Agents in Adversarial Environments	Manuela M. Veloso#v/ManuelaMVeloso
+2001	tutorial	AI Techniques for Knowledge Management	Stefan Decker#d/StefanDecker;Steffen Staab#s/SteffenStaab
+2001	tutorial	Agent Communication in Knowledge Based Electronic Markets	Benjamin N. Grosof#g/BenjaminNGrosof;Yannis Labrou#23/5133
+2001	tutorial	Search Algorithms for Quantum Computers	Tad Hogg#11/4299
+2001	tutorial	Ant Algorithms and Swarm Intelligence	Marco Dorigo#d/MarcoDorigo
+2001	tutorial	Economically Founded Multiagent Systems	Tuomas Sandholm#s/TuomasSandholm
+2001	tutorial	Computer Games	Michael van Lent#58/3588;John E. Laird#l/JohnELaird
+2001	tutorial	Distributed Knowledge-Based Search	Jörg Denzinger#d/JDenzinger
+2001	tutorial	Integration of Operations Research and AI Constraint-Based Techniques for Combinatorial Optimization	Michela Milano#m/MichelaMilano
+2001	tutorial	Neural Networks for Pattern Recognition: The Impact of Architecture	Miroslav Kubat#88/2105
+2001	tutorial	Philosophical Foundations: Some Key Questions	Aaron Sloman#23/5327;Matthias Scheutz#00/2197
+2001	tutorial	Empirical Methods in CS and AI	Paul R. Cohen#59/840;Ian P. Gent#30/3076;Toby Walsh#86/2576
+2001	tutorial	Knowledge Markup and Resource Semantics	Harold Boley#08/422;Stefan Decker#d/StefanDecker;Michael Sintek#25/89
+2001	tutorial	Phase Transitions and Structure in Combinatorial Problems	Carla P. Gomes#g/CarlaPGomes;Tad Hogg#11/4299;Toby Walsh#86/2576;Weixiong Zhang#51/2284
+2001	tutorial	Stochastic Search Algorithms	Holger H. Hoos#h/HolgerHHoos;Thomas Stützle#61/6836
+2001	tutorial	Integrating Lisp with the World	Vladimir A. Kulyukin#80/2776
+2001	tutorial	Practical Machine Learning for Software	Tim Menzies#m/TimMenzies
+2001	tutorial	Question Answering	Dan I. Moldovan#m/DanIMoldovan;Sanda M. Harabagiu#51/3845
+2001	tutorial	Systems that Adapt to their Users	Anthony Jameson#j/AnthonyJameson
+2001	tutorial	Machine Learning for Categorization of Text Documents and Web Pages	Fabrizio Sebastiani#s/FabrizioSebastiani;Alessandro Sperduti#s/ASperduti
+2001	tutorial	Tractability in Qualitative Spatial and Temporal Reasoning	Frank D. Anger#92/6495;Hans W. Guesgen#91/5160;Gerard Ligozat#l/GerardLigozat
+2007	keynote	The AI Challenges in Developing Economies	Raj Reddy#r/RajReddy
+2007	invited	Unmanned Aerial Vehicle Research: Challenges and Prospects	Patrick Doherty#81/3618
+2007	invited	The e-Scientist Is the Semantic Web's Friend (or a Friend of a Friend)	Carole A. Goble#g/CaroleAGoble
+2007	invited	Human Nature: Art with Robots, Automation, and Networks	Ken Goldberg#g/KennethYGoldberg
+2007	invited	Cyber-Assisting Real World with Ambient Intelligence and Semantic Computing	Hideyuki Nakashima#61/5575
+2007	invited	Intelligent Assistive Technology: The Present and the Future	Martha E. Pollack#p/MEPollack
+2007	invited	Events, Patterns and Analysis: Forecasting Conflict in the 21st Century	Devika Subramanian#99/5507
+2009	keynote	Computer Mediated Transactions	Hal R. Varian#45/1733
+2009	panel	AAAI Study on Long-Term AI Futures	Eric Horvitz [moderator]#h/EricHorvitz;Bart Selman [moderator]#s/BartSelman;Thomas G. Dietterich#d/TGDietterich;Tom M. Mitchell#81/1460;David C. Parkes#p/DavidCParkes;Edwina L. Rissland#r/EdwinaLRissland;Milind Tambe#67/2667;David L. Waltz#w/DavidLWaltz
+2009	tutorial	Combinatorial Optimization for Graphical Models	Rina Dechter#d/RDechter;Simon de Givry#18/1193;Radu Marinescu#m/RaduMarinescu2;Thomas Schiex#87/6848
+2009	tutorial	High-Level Robot Programming with Tekkotsu	David S. Touretzky#45/4246;Ethan J. Tira-Thompson#64/4390
+2009	tutorial	Intelligent User Interfaces: An Introduction	Mark T. Maybury#19/242
+2009	tutorial	Introduction to Computational Advertising	Evgeniy Gabrilovich#84/1449;Vanja Josifovski#67/3556;Bo Pang#16/6344
+2009	tutorial	An Introduction to Formal Argumentation	Martin Caminada#89/299
+2009	tutorial	Distributed Search by Constrained Agents	Amnon Meisels#m/AmnonMeisels;Roie Zivan#38/2041
+2009	tutorial	New Trends in General Game Playing	Michael Thielscher#t/MichaelThielscher
+2009	tutorial	Real-Time Planning in Dynamic and Partially-Known Domains	Maxim Likhachev#33/1426;Sven Koenig#k/SvenKoenig
+2009	tutorial	Text Mining and Link Analysis for Web and Semantic Web	Marko Grobelnik#36/6757;Dunja Mladenić#m/DunjaMladenic
+2009	tutorial	Automated Mechanism Design: Methods and Applications	Yevgeniy Vorobeychik#70/2217;Vincent Conitzer#c/VincentConitzer
+2009	tutorial	Logical and Relational Learning	Luc De Raedt#r/LucDeRaedt
+2009	tutorial	Preferences: Modeling Frameworks, Reasoning Tools, and Multi-Agent Scenarios	Francesca Rossi#r/FrancescaRossi;Toby Walsh#86/2576;Kristen Brent Venable#v/KristenBrentVenable
+2009	tutorial	SAT, SMT & QBF and Their Applications in AI	Jussi Rintanen#65/3601
+2009	tutorial	Semantic Web Modeling Languages	Pascal Hitzler#h/PascalHitzler;Markus Krötzsch#85/782;Sebastian Rudolph#79/6633
+2009	tutorial	Algorithmic Decision Theory combining Decision Analysis and Artificial Intelligence: Theoretical Framework and Practical Applications	Alexis Tsoukiàs#37/5889
+2009	tutorial	Computing Explanations in Problem Solving: A Review of Formal Approaches	Barry O'Sullivan#o/BarryOSullivan;Ulrich Junker#07/1887
+2009	tutorial	Decision-Theoretic Planning for Multi-Agent Systems: New Directions and Opportunities	Matthijs T. J. Spaan#27/6431;Shlomo Zilberstein#z/ShlomoZilberstein;Christopher Amato#10/3254
+2009	tutorial	Intelligent Information Gathering and Submodular Function Optimization	Andreas Krause#87/1831-1;Carlos Guestrin#38/769
+2009	tutorial	Video Games and Artificial Intelligence	Adi Botea#73/3430;Ralf Herbrich#h/RalfHerbrich;Thore Graepel#g/ThoreGraepel
+2011	keynote	Towards a Smarter Web	Wendy Hall#h/WendyHall
+2011	keynote	Designing Online Advertising Markets	Susan Athey#59/6032
+2011	invited	Rich Probabilistic Models for Image Understanding	Daphne Koller#k/DaphneKoller
+2011	invited	Homo Heuristicus: Why Biased Minds Make Better Inferences	Gerd Gigerenzer#35/8266
+2011	invited	The Games People Play Revisited	Jonathan Schaeffer#s/JonathanSchaeffer
+2011	invited	Sun, Surf and Automation: A Decade of Field Robotics in Australia	Hugh F. Durrant-Whyte#13/6852
+2011	invited	Adventures in Scheduling: Some Trends in Operations Research	Michael A. Trick#t/MichaelATrick
+2013	invited	Logics for multi-agent systems: a critical overview	Andreas Herzig#h/AndreasHerzig
+2013	invited	R-calculus: A Logical Framework for Scientific Discovery	Wei Li#64/6025-15
+2013	invited	Computing for conservation	Steven J. Phillips#23/1127
+2013	invited	Symbiotic AI: an approach to artificial intelligence through first-person sensing	Thad Starner#s/ThadStarner
+2013	invited	Learning as program induction	Joshua B. Tenenbaum#t/JoshuaBTenenbaum
+2013	invited	Computational Disaster Management	Pascal Van Hentenryck#h/PVHentenryck
+2013	tutorial	Knowledge representation for game theory	Michael J. Wooldridge#w/MichaelWooldridge
+2013	tutorial	AI-Driven Analytics In Traffic Management	Biplav Srivastava#33/4411;Akshat Kumar#73/193
+2013	tutorial	Formal Concept Analysis and Beyond	Sergei O. Kuznetsov#51/2300;Amedeo Napoli#n/AmedeoNapoli
+2013	tutorial	Belief Revision: From 1985 to 2013	Eduardo L. Fermé#f/ELFerme
+2013	tutorial	SAT in AI: high performance search methods with applications	Jussi Rintanen#65/3601
+2013	tutorial	Human-Machine-Nature Symbiosis	Hai Zhuge#z/HaiZhuge
+2013	tutorial	Endowing Machines with WebSense	Loizos Michael#21/6730
+2013	tutorial	Advances in Algorithm Selection and Configuration for Constraint Solving and Satisfiability	Lars Kotthoff#42/7865;Yuri Malitsky#59/2173;Barry O'Sullivan#o/BarryOSullivan
+2013	tutorial	Behavior Informatics: Modeling, Analysis and Mining of Complex Behaviors	Longbing Cao#14/2589;Philip S. Yu#y/PhilipSYu;Can Wang#71/4716-4
+2013	tutorial	Answer Set Solving in Practice	Martin Gebser#64/2589;Torsten Schaub#s/TorstenSchaub
+2013	tutorial	Computational Social Choice	Lirong Xia#73/4036
+2013	tutorial	Programming by Optimization: A Practical Paradigm for Computer-Aided Algorithm Design	Holger H. Hoos#h/HolgerHHoos;Frank Hutter#89/5383;Kevin Leyton-Brown#81/1149
+2013	tutorial	Transfer Learning with Applications	Sinno Jialin Pan#80/5412;Qiang Yang#82/6362-1;Wei Fan#54/3488-1
+2013	tutorial	Recommender Systems	Dietmar Jannach#j/DietmarJannach;Gerhard Friedrich#47/1985
+2013	tutorial	Constraint processing and Probabilistic reasoning from a Graphical Models Perspective	Rina Dechter#d/RDechter
+2013	tutorial	Bayesian networks with imprecise probabilities: theory and applications to knowledge-based systems and classification	Alessandro Antonucci#68/3031;Giorgio Corani#31/4395;Denis Deratani Mauá#53/10263
+2013	tutorial	Large-scale Non-linear Classification: Algorithms and Evaluations	Zhuang Wang#04/6982
+2013	tutorial	Structural Decomposition Methods and Islands of Tractability for NP-hard Problems	Georg Gottlob#g/GeorgGottlob;Gianluigi Greco#17/1770;Francesco Scarcello#71/3711
+2013	tutorial	Topics in Computational Sustainability	Carla P. Gomes#g/CarlaPGomes
+2013	tutorial	An Introduction on Evolutionary Optimization: Recent Theoretical and Practical Advances	Yang Yu#46/2181-1;Ke Tang#50/3146-1;Xin Yao#26/3646;Zhi-Hua Zhou#z/ZhiHuaZhou
+2013	tutorial	A Tutorial on Optimal Algorithms for Learning Bayesian Networks	James Cussens#97/1440;Brandon M. Malone#28/7214;Changhe Yuan#49/3154
+2013	tutorial	AI Planning: Reasoning with Transition Systems	Jussi Rintanen#65/3601
+2013	tutorial	Sentiment Mining from User Generated Content	Ronen Feldman#f/RonenFeldman
+2015	invited	Towards General Artificial Intelligence	Julien Cornebise#99/7600
+2015	invited	In Knowledge We Trust	Evgeniy Gabrilovich#84/1449
+2015	invited	Consciousness in Biological and Artificial Brains	Christof Koch#71/4603
+2015	invited	Programming agents via rewards	Michael L. Littman#l/MLLittman
+2015	invited	Art is a System	Jon McCormack#98/3899
+2015	invited	AI and Robotics: Tales from Kiva Systems	Peter R. Wurman#79/5768
+2015	invited	The Economic Implications of Machine Intelligence: Lessons from the Second Machine Age	Erik Brynjolfsson#b/EBrynjolfsson
+2015	invited	Killer robots, the end of humanity, and all that: What should a good AI researcher do?	Stuart Russell#r/SJRussell
+2015	invited	A One Hundred Year Study on AI: Reflection and Discussion	Barbara J. Grosz#g/BarbaraJGrosz
+2015	invited	AI and Economics for a Healthier, Safer, and Fairer World	Ariel D. Procaccia#p/ArielDProcaccia
+2015	panel	Who Speaks for AI?	Michael J. Wooldridge [moderator]#w/MichaelWooldridge;Maria L. Gini#g/MariaLGini;Barbara J. Grosz#g/BarbaraJGrosz;Francesca Rossi#r/FrancescaRossi;Stuart Russell#r/SJRussell;Manuela M. Veloso#v/ManuelaMVeloso
+2015	tutorial	AI for Smart City Innovations with Open Data	Biplav Srivastava#33/4411
+2015	tutorial	Argumentation in Artificial Intelligence: 20 Years after Dung's Work	Federico Cerutti#97/18
+2015	tutorial	Termination Analysis of Logic Programs	Sergio Greco#g/SergioGreco;Cristian Molinaro#06/6866
+2015	tutorial	Probabilistic Programming	Luc De Raedt#r/LucDeRaedt;Angelika Kimmig#17/3881
+2015	tutorial	Automatic Synthesis & Composition of Agent Behaviors	Giuseppe De Giacomo#g/GDGiacomo;Fabio Patrizi#79/782;Sebastian Sardiña#09/129
+2015	tutorial	Multi-Agent Oriented Programming	Olivier Boissier#44/5374;Rafael H. Bordini#b/RafaelHBordini;Jomi Fred Hübner#h/JomiFredHubner;Alessandro Ricci#26/6718;Jaime Simão Sichman#s/JSSichman
+2015	tutorial	Advances in Combinatorial Optimization for Graphical Models	Rina Dechter#d/RDechter;Radu Marinescu#m/RaduMarinescu2;Alexander T. Ihler#39/1313;Lars Otten#32/2145
+2015	tutorial	Lifelong Machine Learning in the Big Data Era	Zhiyuan Chen#c/ZhiyuanChen;Bing Liu#l/BingLiu1
+2015	tutorial	Constraint (Logic) Programming	Roman Barták#04/5344
+2015	tutorial	Foundations of Web Personalization and Recommender Systems	Jill Freyne#96/4484;Shlomo Berkovsky#35/5995
+2015	tutorial	Crowd Computing: From Human Computation to Collective Intelligence	Mark Klein#74/2158-1;Ana Cristina Bicharra Garcia#45/6671
+2015	tutorial	Evolutionary Semantics for Language Grounding in Robots	Luc Steels#55/5357;Michael Spranger#31/5836
+2015	tutorial	Multi-Objective Decision Making	Shimon Whiteson#42/2548
+2015	tutorial	Musical Metacreation	Philippe Pasquier#87/3187;Arne Eigenfeldt#88/2997;Oliver Bown#46/5375
+2015	tutorial	The Evolution of Natural Language Understanding and Prediction Technologies: from Formal Grammars to Large Scale Machine Learning	Nicolae Duta#28/605
+2015	tutorial	Answer Set Solving in Practice: Advanced techniques	Martin Gebser#64/2589;Roland Kaminski#09/1205;Javier Romero#149/1314;Torsten Schaub#s/TorstenSchaub
+2015	tutorial	Diffusion in Social Networks	Paulo Shakarian#73/8292
+2015	tutorial	The Internet of Things and Multiagent Systems	Munindar P. Singh#s/MunindarPSingh;Amit K. Chopra#37/6104
+2015	tutorial	Context-Awareness	Juan Carlos Augusto#a/JuanCarlosAugusto
+2015	tutorial	Sensitivity Analysis in Graphical Models with Imprecise Probabilities: Applications to Robust Data Mining and Decision Support Systems	Cassio P. de Campos#05/2010;Alessandro Antonucci#68/3031;Giorgio Corani#31/4395
+2015	tutorial	Formal Concept Analysis for Knowledge Processing	Sergei O. Kuznetsov#51/2300;Amedeo Napoli#n/AmedeoNapoli
+2015	tutorial	Implementing KR Approaches with Tweety	Matthias Thimm#07/1317
+2015	tutorial	Visual Text Analytics	Evangelos E. Milios#m/EvangelosEMilios;Axel J. Soto#31/2673
+2015	tutorial	Logic-based Merging	Ramón Pino Pérez#96/1310
+2015	tutorial	Representation of Collaborative Knowledge: from Knowledge Engineering to Knowledge Management	Nada Matta#239/2536;Jason Dai#50/4369;François Rauscher#152/5654
+2015	tutorial	A new look at the system, algorithm, and theory foundations of scalable machine learning	Eric P. Xing#36/3855;Qirong Ho#13/7590
+2016	invited	Do as I say and as I do: The future of automated programming	Sheila A. McIlraith#66/3221
+2016	invited	Probabilistic Techniques for Robot Navigation	Wolfram Burgard#b/WolframBurgard
+2016	invited	AI's Final Frontier? Building machines that understand and shape human emotion	Jonathan Gratch#71/3911
+2016	invited	Knowledge Representation in the Era of Deep Learning, Watson and the Semantic Web	James A. Hendler#h/JamesAHendler
+2016	invited	Heuristic Search: Something Old and Something New	Robert C. Holte#h/RobertHolte
+2016	invited	Incentive Auctions and Spectrum Repacking: A Case Study for "Deep Optimization"	Kevin Leyton-Brown#81/1149
+2016	invited	Mastering the Game of Go with Deep Neural Networks and Tree Search	David Silver#34/3601
+2016	invited	Award talk (Barbara J. Grosz)	Barbara J. Grosz#g/BarbaraJGrosz
+2016	invited	Award talk (Percy Liang)	Percy Liang#04/1701
+2016	invited	Award talk (Moshe Tennenholtz)	Moshe Tennenholtz#t/MosheTennenholtz
+2016	invited	Award talk (Michael I. Jordan)	Michael I. Jordan#j/MichaelIJordan
+2016	panel	Human-Aware AI: Challenges & Opportunities	Guruduth Banavar#24/5095;Kenneth D. Forbus#f/KDForbus;Barbara J. Grosz#g/BarbaraJGrosz;Björn W. Schuller#54/4934;Manuela M. Veloso#v/ManuelaMVeloso;Eric Horvitz#h/EricHorvitz
+2016	panel	Reviewing Best Practices	Mausam#30/6391;Thomas Eiter#e/TEiter;Hwee Tou Ng#97/3037;Sven Seuken#56/5151;Andrey Kolobov#95/3462;Qiang Yang#82/6362-1;Michael P. Wellman#w/MichaelPWellman
+2016	panel	White House OSTP Workshops on Preparing for the Future of Artificial Intelligence	Kate Crawford#;Milind Tambe#67/2667;William L. Scherlis#s/WilliamLScherlis;Meredith Whittaker#308/8284
+2016	tutorial	Bitcoin: a Basic Tutorial on Decentralized Digital Currencies	Aviv Zohar#92/4269
+2016	tutorial	The Internet of Things and Multiagent Systems	Munindar P. Singh#s/MunindarPSingh;Amit K. Chopra#37/6104
+2016	tutorial	Organ Exchanges: A Success Story of AI in Healthcare	John P. Dickerson#75/8479;Tuomas Sandholm#s/TuomasSandholm
+2016	tutorial	Information-theoretic Ideas in Machine Learning	Greg Ver Steeg#82/9058;Aram Galstyan#16/3411
+2016	tutorial	Statistical Relational AI: Logic, Probability, Computation	Luc De Raedt#r/LucDeRaedt;David Poole#p/DavidPoole;Kristian Kersting#40/3793;Sriraam Natarajan#19/1038
+2016	tutorial	Belief functions for the working scientist	Fabio Cuzzolin#60/2919
+2016	tutorial	Reasoning with Description Logics	Ivan Varzinczak#56/1139
+2016	tutorial	Optimality in Robot Motion and Action	Jean-Paul Laumond#39/6941;Nicolas Mansard#90/5900
+2016	tutorial	How Computers Read the Web	Estevam R. Hruschka Jr.#294/1598
+2016	tutorial	Deep Learning and Continuous Representations for NLP	Wen-tau Yih#07/7129;Xiaodong He#03/3923-1;Jianfeng Gao#92/5339
+2016	tutorial	Multidimensional Text Clustering for Hierarchical Topic Detection	Nevin L. Zhang#z/NevinLianwenZhang;Leonard K. M. Poon#86/8411
+2016	tutorial	Affect Detection from Spoken and Written Text - Computational Models for Affect and Sentiment Analysis	Maite Taboada#78/554;Alexandra Balahur#88/5929;Björn W. Schuller#54/4934
+2016	tutorial	Eliciting high quality information	Boi Faltings#f/BoiFaltings;Goran Radanovic#133/1771
+2016	tutorial	Argument and Cognition	Antonis C. Kakas#k/AntonisCKakas;Loizos Michael#21/6730
+2016	tutorial	Generating Synthetic Populations for Social Modeling	Samarth Swarup#21/4106;Madhav V. Marathe#52/991
+2016	tutorial	If Turing had lived longer: how might he have investigated what AI and Philosophy can learn from evolved information processing systems?	Aaron Sloman#23/5327
+2016	tutorial	Lifted Probabilistic Inference in Relational Models	Guy Van den Broeck#96/7521;Dan Suciu#s/DanSuciu
+2016	tutorial	New Advances in Combinatorial Optimization for Graphical Models	Rina Dechter#d/RDechter;Radu Marinescu#m/RaduMarinescu2;Alexander T. Ihler#39/1313;Lars Otten#32/2145
+2016	tutorial	Rulelog: Rule-based Knowledge Representation and Reasoning	Benjamin N. Grosof#g/BenjaminNGrosof;Michael Kifer#k/MichaelKifer;Paul Fodor#70/1143
+2016	tutorial	AI for Smarter Cities	Pascal Hitzler#h/PascalHitzler;Freddy Lécué#02/3657;Raghava Mutharaju#63/7446;Jeff Z. Pan#59/6490;Jiewen Wu#98/819
+2016	tutorial	Symbolic and structural models for image understanding	Jamal Atif#98/6766;Isabelle Bloch#33/1668;Céline Hudelot#61/4842
+2016	tutorial	Spatio-Temporal Stream Reasoning for Safe Autonomous Systems	Fredrik Heintz#86/6319
+2016	tutorial	Programming by Optimization: A Practical Paradigm for Computer-Aided Algorithm Design	Holger H. Hoos#h/HolgerHHoos;Frank Hutter#89/5383;Kevin Leyton-Brown#81/1149
+2016	tutorial	Scalable Big Data Programming Models for AI	John Yen#66/3108
+2016	tutorial	Argument Mining	Serena Villata#84/5009;Katarzyna Budzynska#89/6999
+2016	tutorial	The Soar Cognitive Architecture	Nate Derbinsky#35/7150;John E. Laird#l/JohnELaird
+2016	tutorial	Pattern Recognition on Random Graphs	Li Chen#c/LiChen9
+2016	tutorial	Low-Rank and Sparse Modeling for Data Analytics	Sheng Li#23/3439-1;Yun Fu#00/5815-1
+2016	tutorial	Integrating Learning and Search for Structured Prediction	Alan Fern#49/6764;Liang Huang#;Janardhan Rao Doppa#33/8355
+2016	tutorial	Methodologies for Ontology Based Data Access Applications	Giuseppe De Giacomo#g/GDGiacomo;Domenico Lembo#91/2168;Antonella Poggi#03/4524;Valerio Santarelli#127/6417;Domenico Fabio Savo#09/4413
+2016	tutorial	Solving (Problems with) Quantified Boolean Formulas: Recent Trends and Challenges	Florian Lonsing#85/828
+2016	tutorial	Scalable Probabilistic Logics	William Yang Wang#08/9282;William W. Cohen#c/WWCohen
+2016	tutorial	Introduction to Planning Models and Methods	Hector Geffner#g/HectorGeffner;Blai Bonet#b/BBonet
+2016	tutorial	Deliberative Planning and Acting	Malik Ghallab#23/7017;Dana S. Nau#n/DanaSNau;Paolo Traverso#07/4999
+2016	tutorial	Coreference Resolution: Recent Successes and Future Directions	Vincent Ng#67/3142
+2016	tutorial	Research Challenges in Computational Sustainability	Stefano Ermon#47/8135;Bistra Dilkina#30/5718
+2016	tutorial	Towards a Unified Framework for Transfer Learning: Exploiting Correlations and Symmetries	Sridhar Mahadevan#97/3847
+2017	invited	Provably beneficial AI	Stuart Russell#r/SJRussell
+2017	invited	As We Train the AI, so the AI Can Train Us	Marti A. Hearst#h/MartiAHearst
+2017	invited	Improving health-care: challenges and opportunities for reinforcement learning	Joelle Pineau#p/JoellePineau
+2017	tutorial	Argumentation in Artificial Intelligence: From Theory to Practice	Federico Cerutti#97/18;Mauro Vallati#13/7563
+2017	tutorial	IoT Big Data Stream Mining	João Gama#g/JGama;Gianmarco De Francisci Morales#53/7323;Latifur Khan#k/LatifurKhan;Wei Fan#54/3488-1;Albert Bifet#48/1070
+2017	tutorial	Interactive Machine Learning: From Classifiers to Robotics	Ece Kamar#36/3834;Bradley Hayes#126/9674;Matthew E. Taylor#46/4287
+2017	tutorial	Acquisition, Representation and Usage of Conceptual Hierarchies	Marius Pasca#31/3168
+2017	tutorial	Computational Models for Social Influence and Diffusion	Yang Yang#48/450-9;Jie Tang#t/JieTang
+2017	tutorial	Energy-based machine learning	Takayuki Osogami#95/5631;Sakyasingha Dasgupta#123/6417
+2017	tutorial	Declarative Spatial Reasoning: Theory, Methods, and Applications	Carl Schultz#53/6626;Przemysław Andrzej Wałęga#152/3424;Mehul Bhatt#38/6829
+2017	tutorial	Data Mining and Machine Learning using Constraint Programming Languages	Siegfried Nijssen#71/709;Tias Guns#41/3130;Ian Davidson#81/2360
+2017	tutorial	Markov Logic Networks: Recent Advances and Practical Applications	Deepak Venugopal#16/2321;Vincent Ng#67/3142;Vibhav Gogate#14/4229
+2017	tutorial	Machine learning for dynamic social network analysis	Manuel Gomez Rodriguez#73/8260
+2017	tutorial	Learning and Decision-Making from Rank Data	Lirong Xia#73/4036
+2017	tutorial	Theory and practice of revenue optimal mechanism design	Pingzhong Tang#96/3886;Zihe Wang#137/7822-1
+2017	tutorial	Multiwinner Elections: Applications, Axioms, and Algorithms	Piotr Faliszewski#58/2379;Piotr Skowron#133/1905
+2017	tutorial	Deep Reinforcement Learning	Igor Mordatch#21/17
+2017	tutorial	Programming by Optimization: A Practical Paradigm for Computer-Aided Algorithm Design	Holger H. Hoos#h/HolgerHHoos;Frank Hutter#89/5383
+2017	tutorial	Multiagent Learning: Foundations and Recent Trends	Stefano V. Albrecht#118/3975;Peter Stone#s/PeterStone
+2017	tutorial	Unifying Logic, Dynamics and Probability: Foundations, Algorithms and Challenges	Vaishak Belle#52/570
+2017	tutorial	Theoretical Analysis of Policy Iteration	Shivaram Kalyanakrishnan#16/4410
+2017	tutorial	First-Order Multi-agent Logics in Action	Vaishak Belle#52/570
+2017	tutorial	Heterogeneous Learning: Recent Advance and Future Studies	Jingrui He#34/2685
+2017	tutorial	Strategic Voting and AI	Reshef Meir#24/5865
+2017	tutorial	Strategic Voting and Strategic Candidacy in Multi-Agent Systems	Maria Polukarov#17/1211;Svetlana Obraztsova#12/9925;Zinovi Rabinovich#93/4009
+2018	invited	The Moral Machine Experiment	Jean-François Bonnefon#77/4327
+2018	invited	Maximizing the Social Good: Markets without Money	Nicole Immorlica#43/3631
+2018	invited	Learning World Models: the Next Step Towards AI	Yann LeCun#l/YannLeCun
+2018	invited	Intelligible Intelligence & Beneficial Intelligence	Max Tegmark#25/6578
+2018	invited	Building Machines that Learn and Think Like People	Joshua B. Tenenbaum#t/JoshuaBTenenbaum
+2018	panel	The Future of AI in Europe	Khalil Rouhana#;Peter Eriksson#40/854;Bazmi Hussein#;Morten Irgens#58/2160;Barry O'Sullivan#o/BarryOSullivan;Francesca Rossi#r/FrancescaRossi;Max Tegmark#25/6578
+2018	panel	The AI Strategy for Europe	Cécile Huet#54/10666;Barry O'Sullivan#o/BarryOSullivan;Laure Le Bars#262/0374;Bernd Liepert#190/8576
+2018	tutorial	Adversarial Machine Learning	Battista Biggio#29/1830;Fabio Roli#28/896
+2018	tutorial	"AI for Social Good" Design Hackathon Using Google-AIY Kits	Tara Chklovski#126/9810;Yolanda Gil#88/2686
+2018	tutorial	Algorithmic Social Intervention	Bryan Wilder#164/1648;Yevgeniy Vorobeychik#70/2217
+2018	tutorial	Artificial Intelligence and the Law	Adam Z. Wyner#73/3639
+2018	tutorial	Boosting Optimization via Machine Learning	Michele Lombardi#l/MicheleLombardi;Michela Milano#m/MichelaMilano
+2018	tutorial	Computational Social Choice and Moral Artificial Intelligence	Vincent Conitzer#c/VincentConitzer
+2018	tutorial	Deep Generative Models	Aditya Grover#162/5052;Stefano Ermon#47/8135
+2018	tutorial	Deep Learning for AI	Yoshua Bengio#56/953
+2018	tutorial	Defeasible Description Logics	Ivan Varzinczak#56/1139
+2018	tutorial	Imagination Machines	Sridhar Mahadevan#97/3847
+2018	tutorial	Multiwinner Elections: Applications, Axioms, Algorithms, and Generalizations	Piotr Faliszewski#58/2379;Piotr Skowron#133/1905;Nimrod Talmon#53/11268
+2018	tutorial	Musical Metacreation: AI for Generative Music	Philippe Pasquier#87/3187
+2018	tutorial	Neural-symbolic Learning and Reasoning with Constraints	Luís C. Lamb#l/LCLamb;Marco Gori#g/MarcoGori;Artur S. d'Avila Garcez#26/4820;Luciano Serafini#s/LucianoSerafini;Michael Spranger#31/5836
+2018	tutorial	Ontology-based Data Access: Theory and Practice	Roman Kontchakov#09/3547;Guohui Xiao#55/3586
+2018	tutorial	Predicting Human Decision-Making: From Prediction to Action	Ariel Rosenfeld#161/0073;Sarit Kraus#k/SaritKraus
+2018	tutorial	Recent Advances in Knowledge Compilation	Adnan Darwiche#p/ADarwiche;Pierre Marquis#37/6177
+2018	tutorial	Recent Directions in Heuristic Search	Ariel Felner#43/5063;Daniel Harabor#83/8778;Sven Koenig#k/SvenKoenig;Nathan R. Sturtevant#18/991
+2018	tutorial	Scaling Discrete Integration and Sampling: Foundations and Challenges	Supratik Chakraborty#34/4525;Kuldeep S. Meel#129/1623
+2018	tutorial	The Role of Wikipedia in Text Analysis and Retrieval	Marius Pasca#31/3168
+2018	tutorial	Toward Interpretable Deep Learning via Fuzzy Logic	Lixin Fan#36/3111;Chee Seng Chan#51/655;Fei-Yue Wang#14/374-1
+2018	tutorial	Verifying Agent-Based Autonomous Systems	Louise A. Dennis#58/1750;Michael Fisher#f/MichaelFisher
+2018	tutorial	Argumentation Meets Computational Social Choice: A Tutorial	Dorothea Baumeister#77/1721;Daniel Neugebauer#167/3102;Jörg Rothe#r/JorgRothe
+2018	tutorial	Constraint Learning	Luc De Raedt#r/LucDeRaedt;Andrea Passerini#00/6186;Stefano Teso#78/8359
+2018	tutorial	Declarative Spatial Reasoning: Theory, Methods, Applications	Mehul Bhatt#38/6829;Carl Schultz#53/6626
+2018	tutorial	Diffusion Mechanism Design in Social Networks	Dengji Zhao#54/7566
+2018	tutorial	Epistemic Reasoning in AI	François Schwarzentruber#35/485
+2018	tutorial	Game Theory and Machine Learning for Security	Fei Fang#57/2878-1
+2018	tutorial	Game Theory to Data Science: Eliciting Truthful Information	Boi Faltings#f/BoiFaltings;Goran Radanovic#133/1771
+2018	tutorial	Machines that Know Right and Can Not Do Wrong: The Theory and Practice of Machine Ethics	Louise A. Dennis#58/1750;Marija Slavkovik#40/2794
+2019	invited	Queryable Self-Deliberating Dynamic Systems	Giuseppe De Giacomo#g/GDGiacomo
+2019	invited	Doing for our robots what evolution did for us	Leslie Pack Kaelbling#k/LesliePackKaelbling
+2019	invited	Deep Learning: Why deep and is it only doable for neural networks?	Zhi-Hua Zhou#z/ZhiHuaZhou
+2019	invited	Reasoning About The Behavior of AI Systems	Adnan Darwiche#p/ADarwiche
+2019	invited	Formal Synthesis for Robots	Hadas Kress-Gazit#36/4385
+2019	invited	Creating the Engine for Scientific Discovery: Nobel Turing Challenge as a grand challenge project in AI and Systems Biology	Hiroaki Kitano#71/1622
+2019	invited	Empirical Model Learning: merging knowledge-based and data-driven decision models through machine learning	Michela Milano#m/MichelaMilano
+2019	panel	Diversity in AI: Today and Tomorrow	Marie desJardins [moderator]#97/1893
+2019	panel	IJCAI at 50: is AI pivoting or refactoring?	C. Raymond Perrault [moderator]#41/4114;Rina Dechter#d/RDechter;Marie desJardins#97/1893;Bart Selman#s/BartSelman;Yoav Shoham#s/YoavShoham;Wolfgang Wahlster#w/WolfgangWahlster;Toby Walsh#86/2576
+2019	panel	AI in China	Qiang Yang [moderator]#82/6362-1
+2019	panel	Highly refereed AI conferences	Carles Sierra [moderator]#s/CarlesSierra
+2019	panel	AI and User Privacy	Qiang Yang [moderator]#82/6362-1
+2020	invited	Socially Interactive Artificial Intelligence: Challenges and Perspectives	Elisabeth André#a/EAndre
+2020	invited	On User Utility and Social Welfare in Recommender Ecosystems	Craig Boutilier#10/3411
+2020	invited	Studies on avatars and our future society	Hiroshi Ishiguro#92/3644
+2020	invited	Automated Decision Making for Safety Critical Applications	Mykel J. Kochenderfer#34/2029
+2020	invited	A Mathematics View of Deep Neural Networks	Stéphane Mallat#61/3978
+2020	invited	Does Predictive Coding Provide a Unified Theory of Artificial Intelligence?	Yukie Nagai#02/6465
+2020	invited	Ad Hoc Autonomous Agent Teams: Collaboration without Pre-Coordination	Peter Stone#s/PeterStone
+2020	invited	The Quest for the Perfect Image Representation	Tinne Tuytelaars#79/2382
+2020	panel	AI Futures: Report from the One Hundred Year Study on Artificial Intelligence (AI100)	Peter Stone [moderator]#s/PeterStone;Mary L. Gray [moderator]#78/8833
+2020	panel	AI in FinTech: Challenges and future	Longbing Cao [moderator]#14/2589;Usama M. Fayyad#f/UsamaMFayyad;Amy Shi-Nash#;Michael P. Wellman#w/MichaelPWellman;Qiang Yang#82/6362-1
+2020	panel	Diversity in AI	Neil Yorke-Smith [moderator]#95/5096;Franziska Klügl [moderator]#k/FranziskaKlugl;Bo An#42/6178-1;Tanuja Ganu#31/11538;Xin Geng#61/6904-1
+2020	panel	Computational Sustainability and Human Well-being	Michela Milano [moderator]#m/MichelaMilano;Sabine Storandt [moderator]#74/9877;Carla P. Gomes#g/CarlaPGomes;Pascal Van Hentenryck#h/PVHentenryck;Barry O'Sullivan#o/BarryOSullivan
+2020	panel	AI approaches for Covid-19	Amulya Yadav [moderator]#121/3511;Eric Horvitz#h/EricHorvitz;Oren Etzioni#e/OEtzioni;Milind Tambe#67/2667;Roni Rosenfeld#r/RonaldRosenfeld;Maimuna S. Majumder#195/5883
+2021	invited	System 2 Deep Learning: Higher-Level Cognition, Agency, Out-of-Distribution Generalization and Causality	Yoshua Bengio#56/953
+2021	invited	Invited talk (Edith Elkind)	Edith Elkind#31/2621
+2021	invited	AI x Robotics for activating and augmenting human abilities / capabilities	Masahiro Fujita#56/1768
+2021	invited	Semantic Robot Programming and the Irresistibility of Seed Corn	Odest Chadwicke Jenkins#99/4449
+2021	invited	From Seeing to Doing: Understanding and Interacting with the Real World	Li Fei-Fei#79/2528
+2021	invited	Invited talk (Sameena Shah)	Sameena Shah#78/3078
+2021	invited	Knowledge Representation for Systems with General Intelligence	Michael Thielscher#t/MichaelThielscher
+2021	invited	On Presuppositions of Machine Learning: A Best-fitting Theory	Zongben Xu#25/3264
+2021	panel	AI and COVID-19	Maimuna S. Majumder [moderator]#195/5883;Galit Alter#162/4363;Tina D. Purnat#298/1498;Qi (Rose) Yu#164/7314;Viola Priesemann#155/2207;Lele Rangaka#
+2021	panel	AI Ethics and Governance	Eunika Mercier-Laurent [moderator]#10/4546;Amal El Fallah Seghrouchni#f/AEFallahSeghrouchni;Anthony Wong#81/9040;Michael Zeldich#;David-Raphael Bravo-Marcial#
+2021	panel	AI in Sustainability and Human Well-being	Michela Milano [moderator]#m/MichelaMilano;Ieva Martinkenaite#;Jean-Christophe Pazzaglia#;Milan Petkovic#54/4069;Fabio De Pasquale#
+2021	panel	AI for FinTech	Qiang Yang [moderator]#82/6362-1;Wenyuan Dai#24/6075;Charles Elkan#e/CharlesElkan;Xuchun Li#18/6630;Manuela M. Veloso#v/ManuelaMVeloso;Yanqing Yang#96/555
+2021	panel	Women in CS: where are we? what to do next?	Maria L. Gini [moderator]#g/MariaLGini;Maja J. Mataric#37/5216;Lexing Xie#59/4002;Min Zhang#;Ece Kamar#36/3834;Sarit Kraus#k/SaritKraus
+2021	tutorial	Advances in Debating Technologies: Building AI That Can Debate Humans	Roy Bar-Haim#99/5426;Liat Ein-Dor#78/3923;Matan Orbach#118/5290;Elad Venezian#206/6812;Noam Slonim#62/7001
+2021	tutorial	AI Planning: Theory and Practice	Shirin Sohrabi#51/410;Michael Katz#75/1295-1;Octavian Udrea#39/4681
+2021	tutorial	Bayesian Inference for Deep Learning	Simone Rossi#86/5740-1;Maurizio Filippone#35/5597
+2021	tutorial	Cognitive Vision: On Deep Semantics for Explainable Visuospatial Computing	Mehul Bhatt#38/6829;Jakob Suchan#120/2899
+2021	tutorial	Communication Efficient Distributed Learning	Xiaorui Liu#172/0995;Yao Li#96/13-39;Ming Yan#51/5332-8;Jiliang Tang#64/10812
+2021	tutorial	Complex Event Processing: Languages, Recognition and Forecasting	Elias Alevizos#144/6631;Alexander Artikis#a/AArtikis
+2021	tutorial	Deep Learning for Human Mobility: data, models, and challenges	Luca Pappalardo#125/4098;Gianni Barlacchi#127/1249;Massimiliano Luca#262/9453;Bruno Lepri#99/6489
+2021	tutorial	Deep Learning for Recommendations: Fundamentals and Advances	Wenqi Fan#218/7410;Xiangyu Zhao#08/890-1;Dawei Yin#91/4572-1;Jiliang Tang#64/10812
+2021	tutorial	Deep Learning on Graphs for Natural Language Processing	Lingfei Wu#27/9060-1;Yu Chen#87/1254-22;Heng Ji#447/3745;Yunyao Li#60/2319;Bang Liu#38/700-3
+2021	tutorial	From Statistical Relational to Neural Symbolic Artificial Intelligence	Luc De Raedt#r/LucDeRaedt;Sebastijan Dumancic#182/1967;Robin Manhaeve#220/5460;Giuseppe Marra#150/7452
+2021	tutorial	Incentivized exploration	Aleksandrs Slivkins#91/4014
+2021	tutorial	KR&R Meets Cyber-Physical Systems: Formalization, Behavior, Trustworthiness	Marcello Balduccini#74/3410;Matthew Bundas#285/2436;Edward R. Griffor#98/466;Tran Cao Son#s/TranCaoSon
+2021	tutorial	Learning with noisy supervision	Masashi Sugiyama#35/1228;Tongliang Liu#150/6667;Bo Han#241/0472-3;Quanming Yao#158/1014;Gang Niu#26/3367-1
+2021	tutorial	Mechanism Design without Money: Matching, Facility Location, and Beyond	Haris Aziz#67/2967;Hau Chan#48/9282;Hadi Hosseini#10/8187;Chenhao Wang#05/7626-1
+2021	tutorial	Modern Aspects of Big Time Series Forecasting	Jan Gasthaus#11/5155;Tim Januschowski#54/8909;Yuyang Wang#43/8355
+2021	tutorial	Neural Machine Reasoning	Truyen Tran#55/2269;Vuong Le#09/7547;Hung Le#45/466-2;Thao Minh Le#244/9447
+2021	tutorial	Quantum Neural Networks for Speech and Natural Language Processing	Pin-Yu Chen#39/8969;Samuel Yen-Chi Chen#244/2264;Jun Qi#133/4051-2;Chao-Han Huck Yang#230/4012
+2021	tutorial	Towards Robust Deep Learning Models: Verification, Falsification, and Rectification	Wenjie Ruan#153/5200;Elena Botoeva#97/8420;Xinping Yi#95/10043;Xiaowei Huang#60/5414-1
+2021	tutorial	Towards Automated Recommender System	Quanming Yao#158/1014;Yong Li#93/2334-8;Chen Gao#76/5013-1;Huan Zhao#15/3548-3;Yongqi Zhang#220/3961
+2021	tutorial	From Standard Summarization to New Tasks and Beyond: Tasks and Methods of Summarization with Manifold Information	Shen Gao#85/7967;Rui Yan#19/2405-1
+2021	tutorial	Artificial Intelligence Approaches for COVID-19 and Future Pandemics	Amulya Yadav#121/3511
+2021	tutorial	Continual Learning Dialogue Systems - Learning on the Job after Model Deployment	Sahisnu Mazumder#126/2223;Bing Liu#l/BingLiu1
+2021	tutorial	Conversational Recommender Systems	Dietmar Jannach#j/DietmarJannach;Li Chen#c/LiChen9
+2021	tutorial	Machine reading comprehension	Zhuosheng Zhang#06/9708;Hai Zhao#25/1145-1
+2021	tutorial	Neural Text to Speech Synthesis	Xu Tan#;Tao Qin#
+2021	tutorial	NS4NLP: Neural-Symbolic Modeling for Natural Language Processing	Maria Leonor Pacheco#167/4911;Dan Goldwasser#38/3382
+2021	tutorial	Recent Advances in Reinforcement Learning for Human-AI Collaboration	Sebastian Tschiatschek#33/10810;Adish Singla#58/657
+2021	tutorial	Reinforcement Learning for Education: Opportunities and Challenges	Adish Singla#58/657;Goran Radanovic#133/1771
+2021	tutorial	Theoretically Unifying Conceptual Explanation and Generalization of DNNs	Quanshi Zhang#46/7793
+2022	invited	AI & Music: On the Role of AI in Studying a Human Art Form	Gerhard Widmer#w/GerhardWidmer
+2022	invited	Are the inmates still running the asylum? Explainable AI is dead, long live Explainable AI!	Tim Miller#64/2748-1
+2022	invited	Training the world's best Gran Turismo racer	Peter R. Wurman#79/5768
+2022	invited	From AI to social choice	Jérôme Lang#55/5701
+2022	invited	AI-assisted Programming	Sumit Gulwani#g/SumitGulwani
+2022	invited	What is Causal Inference and Where is Data Science Going?	Judea Pearl#p/JudeaPearl
+2022	invited	Panning for insights in medicine and beyond: New frontiers in machine learning interpretability	Mihaela van der Schaar#s/MihaelavanderSchaar
+2022	invited	Engineering sociality and collaboration in AI systems	Ana Paiva#92/5819
+2022	tutorial	Domain Generalization	Jindong Wang#19/2969-1;Haoliang Li#121/0867;Sinno Jialin Pan#80/5412
+2022	tutorial	Pure Exploration in Multi-Armed Bandits	Zixin Zhong#228/6822;Vincent Y. F. Tan#60/2327
+2022	tutorial	Distortion in Social Choice & Beyond	Nisarg Shah#95/9508-1;Dominik Peters#134/6408
+2022	tutorial	Adversarial Sequential Decision-Making	Goran Radanovic#133/1771;Adish Singla#58/657;Wen Sun#69/1010-2;Xiaojin Zhu#z/XiaojinZhu
+2022	tutorial	Deep Learning Methods for Query Auto Completion	Manish Gupta#g/ManishGupta1;Puneet Agrawal#182/1992
+2022	tutorial	Constraints in Fair Division	Ayumi Igarashi#129/8971-1;Warut Suksompong#151/8696
+2022	tutorial	Tensor Computation for Data Processing	Yipeng Liu#
+2022	tutorial	Spoken Language Understanding: Recent Advances and New Frontiers	Libo Qin#213/9481;Wanxiang Che#98/4640;Zhou Yu#83/3205-5
+2022	tutorial	Science communication for AI researchers	Lucy Smith#175/7223
+2022	tutorial	Opinion Formation in Social Networks: Models and Computational Problems	Aristides Gionis#g/AristidesGionis;Stefan Neumann#19/3695-3;Bruno Ordozgoiti#168/2223
+2022	tutorial	Recent Advances in Retrieval-Augmented Text Generation	Deng Cai#c/DCai;Yan Wang#59/2227-60;Lemao Liu#41/10887;Shuming Shi#s/ShumingShi-1
+2022	tutorial	Automated Synthesis: Towards the Holy Grail of AI	Kuldeep S. Meel#129/1623;Supratik Chakraborty#34/4525;S. Akshay#28/6534;Priyanka Golia#265/6125;Subhajit Roy#95/621
+2022	tutorial	When Multiple Agents Care About More than One Objective	Diederik M. Roijers#116/9425;Roxana Radulescu#180/3142
+2022	tutorial	Mechanism Design without Money: Matching, Facility Locations, and Beyond	Haris Aziz#67/2967;Hau Chan#48/9282;Hadi Hosseini#10/8187;Chenhao Wang#05/7626-1
+2022	tutorial	Graph Neural Networks: Foundation, Frontiers and Applications	Lingfei Wu#27/9060-1;Peng Cui#31/891-1;Jian Pei#p/JianPei;Liang Zhao#63/5422-2;Xiaojie Guo#43/8066-2
+2022	tutorial	Hybrid Probabilistic Inference with Algebraic and Logical Constraints	Paolo Morettin#172/6368;Pedro Zuidberg Dos Martires#223/4292;Samuel Kolb#205/4781;Andrea Passerini#00/6186
+2022	tutorial	Tableau methods for linear-time temporal logics	Luca Geatti#227/3078;Nicola Gigante#158/8442;Angelo Montanari#68/27
+2022	tutorial	Automated Verification of Multi-Agent Systems: Why, What, and Especially: How?	Wojciech Jamroga#09/966;Wojciech Penczek#58/2583;Catalin Dima#14/3467
+2022	tutorial	Evidential Reasoning and Learning	Federico Cerutti#97/18;Lance M. Kaplan#47/4107
+2022	tutorial	Using constraint solvers as an oracle, with CPMpy	Tias Guns#41/3130;Emilio Gamba#252/8789;Ignace Bleukx#322/0978
+2022	tutorial	Designing Agents' Preferences, Beliefs, and Identities	Vincent Conitzer#c/VincentConitzer
+2022	tutorial	Representing learning for acting and planning: A top-down approach	Blai Bonet#b/BBonet;Hector Geffner#g/HectorGeffner
+2022	tutorial	Conversational Recommender Systems	Dietmar Jannach#j/DietmarJannach;Markus Zanker#90/3147
+2022	tutorial	Decision Focussed Learning	Kai Wang#78/2022-40;Andrew Perrault#151/3622;Brandon Amos#133/4801
+2023	invited	Refugees.AI: Improving Refugee Resettlement and Humanitarian Parole	Alexander Teytelboym#122/4486
+2023	invited	Safer Generative ConvAI	Pascale Fung#29/4187
+2023	invited	Toward Foundational Robot Manipulation Skills	Dieter Fox#f/DieterFox
+2023	invited	Enhancing Human Creativity Through the Synergy of Cognitive and Connectionist Models	Mary Lou Maher#m/MaryLouMaher
+2023	invited	CICERO: Human-Level Performance in the Game of Diplomacy by Combining Language Models with Strategic Reasoning	Noam Brown#149/1329
+2023	invited	Mirror, Mirror, on the Wall, Who's the Fairest of Them All?	Alice Xiang#248/9220
+2023	invited	Human-agent collaboration: facing the challenges of super-intelligent agents	Sarit Kraus#k/SaritKraus
+2023	invited	An Eye for AI: Towards Scientific Approaches for Evaluating and Improving Robustness and Safety of Foundation Models	Pin-Yu Chen#39/8969
+2023	invited	AI for augmenting clinical teams: opportunity, technical hurdles, promising results, and open problems	Suchi Saria#72/2433
+2024	invited	Normative Infrastructure for AI Alignment	Gillian K. Hadfield#218/5466
+2024	invited	AI in Open Worlds: A Progress Report	Thomas G. Dietterich#d/TGDietterich
+2024	invited	From Algorithmic and RL-based to LLM-powered Agents	Bo An#42/6178-1
+2024	invited	Democratic Foundations of Fair AI via Social Choice	Nisarg Shah#95/9508-1
+2024	invited	Beyond Roll Call: Inferring Politics from Text	David M. Blei#86/1910
+2024	invited	Arguing with Machines: Bridging Explainable AI and Contestability	Francesca Toni#t/FrancescaToni
+2024	panel	The Importance of Public Engagement as an AI Researcher	Michael J. Wooldridge#w/MichaelWooldridge;Toby Walsh#86/2576;Peter Stone#s/PeterStone
+2024	panel	Reviewing and Large AI Conferences	Kate Larson#27/3591;Zhi-Hua Zhou#z/ZhiHuaZhou;James T. Kwok#k/JamesTinYauKwok;Christian Bessiere#b/ChristianBessiere
+2024	tutorial	Brain Encoding and Decoding with Deep Neural Networks: Methods, Applications, and Future Directions	Jingyuan Sun#27/7733;Weihao Xia#;Jixing Li#88/3600;Shaonan Wang#29/8236;Jiajun Zhang#71/6950-1;A. Cengiz Öztireli#19/4066;Marie-Francine Moens#m/MarieFrancineMoens
+2024	tutorial	Systems for Scalable Graph Analytics and Machine Learning: Trends and Methods	Da Yan#81/9436-1;Lyuheng Yuan#323/2694;Akhlaque Ahmad#131/0617;Chenguang Zheng#48/8490;Hongzhi Chen#42/7395;James Cheng#06/4171
+2024	tutorial	Enhancing Graph Representation Learning through Subgraph Strategies	Haoteng Yin#206/6804;Beatrice Bevilacqua#275/2364;Bruno Ribeiro#15/606;Pan Li#72/2643-5
+2024	tutorial	Continual Learning on Graphs: Challenges, Solutions, and Opportunities	Dacheng Tao#46/3391;Dongjin Song#41/3281;Xikun Zhang#38/326-2
+2024	tutorial	Graph Machine Learning under Distribution Shifts: Adaptation, Generalization and Extension to LLM	Xin Wang#10/5630-19;Haoyang Li#118/0004-1;Zeyang Zhang#236/0242-1;Wenwu Zhu#97/6308-1
+2024	tutorial	All You Ever Need to Know About Counterfactual Explanations: Fundamentals, Methods, & User Studies for XAI	André Artelt#246/5077;Ulrike Kuhl#254/7626;Mark T. Keane#k/MarkTKeane
+2024	tutorial	Knowledge Editing for Large Language Models	Ningyu Zhang#139/4181-1;Jia-Chen Gu#93/3604;Yunzhi Yao#295/9476;Mengru Wang#59/8499;Xiang Chen#64/3062-16;Shumin Deng#213/1853
+2024	tutorial	Beyond Human Creativity: A Tutorial on Advancements in AI Generated Content	Bang Liu#38/700-3;Yu Chen#87/1254-22;Manling Li#178/3620;Heng Ji#447/3745;Lingfei Wu#27/9060-1
+2024	tutorial	AI and Multi-Agent Techniques for Decentralised Energy Systems	Sarah Keren#132/0317;Valentin Robu#40/5122
+2024	tutorial	AI for Financial Markets - Agent based models applied to Bond Markets: Can we build a better market using ABM's?	Alicia Vidler#377/2636;Toby Walsh#86/2576
+2024	tutorial	Mechanism Design without Money: Facility Location Problems	Hau Chan#48/9282;Minming Li#78/6881
+2024	tutorial	Machine Learning for Streaming Data	Albert Bifet#48/1070;Bernhard Pfahringer#10/140;Heitor Murilo Gomes#139/3051;Nuwan Gunasekara#75/8728
+2024	tutorial	Deep Variational Learning	Xuhui Fan#117/4874;Zhangkai Wu#254/2052;Hui Chen#12/417-26;Feng Zhou#21/6430-11;Christopher J. Quinn#50/8822;Longbing Cao#14/2589
+2024	tutorial	Visually-Rich Document Understanding and Intelligence: Recent Advances and Benchmarks	Soyeon Caren Han#24/10567;Yihao Ding#321/1682;Josiah Poon#25/2453;Seong-Bae Park#10/1464;Prasenjit Mitra#19/3308
+2024	tutorial	Recommender Systems in the Era of Large Language Models (LLMs)	Wenqi Fan#218/7410;Yujuan Ding#234/6177;Shijie Wang#07/6102-2;Liangbo Ning#311/2186;Qiaoyu Tan#197/5465;Qing Li#181/2689-1
+2024	tutorial	Private Information Retrieval for Personalization Tutorial	Muqun Li#20/10122;Riyaaz Shaik#316/9851;Fabian Boemer#212/4787;Karl Tarbe#353/2055;Haris Mughees#230/7745;Yuantao Peng#29/5490;Pranav Prashant Thombre#438/0310;Wei Xu#;Sudhanshu Mohan#;Rahul Nim#116/7046;Rehan Rishi#285/6076;Noyan Tokgozoglu#317/0044;Kranthi Chalasani#;Chandru Venkataraman#317/0320
+2024	tutorial	Machine ethics. A tutorial for prospective researchers	Kevin Baum#132/8396;Louise A. Dennis#58/1750;Marija Slavkovik#40/2794
+2024	tutorial	Automated Reasoning for Social Choice Theory	Ulle Endriss#e/UlrichEndriss
+2024	tutorial	Tournaments in Computational Social Choice	Warut Suksompong#151/8696
+2024	tutorial	Generative AI for Education (GAIED): Advances, Opportunities, and Challenges	Adish Singla#58/657
+2024	tutorial	Trustworthy Machine Learning under Imperfect Data	Jiangchao Yao#166/5900;Feng Liu#77/1318-3;Bo Han#241/0472-3
+2024	tutorial	Strategic ML: How to Learn With Data That 'Behaves'	Nir Rosenfeld#145/9800
+2024	tutorial	AI Meets Values: History, Essence, and Recent Advances of Big Model's Value Alignment	Xiaoyuan Yi#179/2248;Jieyu Zhao#59/2379-2;Xing Xie#08/6809-1
+2024	tutorial	Demystifying RL for Large Language Models: A training paradigm shift?	Florian Strub#177/9007;Olivier Pietquin#58/6269
+2024	tutorial	Advances in Fairness-aware Reinforcement Learning: Theory and Applications	Pratik Gajane#164/7305;Mykola Pechenizkiy#37/4649;Yingqian Zhang#78/1261
+2024	tutorial	Toward Mitigating Misinformation and Social Media Manipulation in Foundation Model Era	Yizhou Zhang#120/2740;Yan Liu#l/YanLiu2;Lun Du#213/3199;Karishma Sharma#222/7902
+2024	tutorial	A Copyright War: Authentication for Large Language Models	Qiongkai Xu#127/0174;Xuanli He#182/1859
+2024	tutorial	Towards Causal Reinforcement Learning: Empowering Agents with Causality	Zhihong Deng#161/4814;Jing Jiang#68/1974-2;Chengqi Zhang#71/964
+2024	tutorial	Safe Reinforcement Learning: Algorithms, Theory and Applications	Ming Jin#34/3870-5;Shangding Gu#268/8183
+2024	tutorial	Probing Machine Learning Models in Angluin's Style	Ana Ozaki#149/1363
+2024	tutorial	Curriculum Learning: Theories, Approaches, Applications, Tools, and Future Directions in the Era of Large Language Models	Xin Wang#10/5630-19;Yuwei Zhou#124/2955;Hong Chen#52/4150-11;Wenwu Zhu#97/6308-1
+2025	invited	From ML for science to causal digital twins	Bernhard Schölkopf#97/119
+2025	invited	Interpretable Machine Learning and AI, John McCarthy and I	Cynthia Rudin#62/6936
+2025	invited	Science-Inspired AI	Heng Ji#447/3745
+2025	invited	Neurosymbolic AI: combining Data and Knowledge	Luc De Raedt#r/LucDeRaedt
+2025	invited	Generative AI for Scientific Superintelligence: A Bittersweet Perspective	Aditya Grover#162/5052
+2025	invited	Avoiding catastrophic risks from uncontrolled AI agency	Yoshua Bengio#56/953
+2025	invited	Graphical Models Meet Heuristic Search: A Personal Journey into Automated Reasoning	Rina Dechter#d/RDechter
+2025	invited	Road blocks towards AGI: computational creativity	Toby Walsh#86/2576
+2025	invited	Exploring the Low Altitude Airspace: From Natural Resource to Economic Engine	Harry Shum#s/HarryShum
+2025	invited	Physically Grounded AI for Scientific Discovery: From Prediction to Generative Design	Yew-Soon Ong#64/4136
+2025	invited	Advancing Artificial Intelligence through Modern Mathematical Theories	Shing-Tung Yau#16/896
+2025	invited	When Evolutionary Computation Meets Trustworthy Artificial Intelligence	Xin Yao#26/3646
+2025	panel	How far are we from Artificial General Intelligence - and what might follow as Artificial Superintelligence?	Yoshua Bengio#56/953;Anthony G. Cohn#c/AnthonyGCohn;Rina Dechter#d/RDechter;Heng Ji#447/3745
+2026	invited	The Past, Present and Future of Agentic AI	Nicholas R. Jennings#j/NicholasRJennings
+2026	invited	Neuro-Symbolic AI and Logic Tensor Networks	Luciano Serafini#s/LucianoSerafini
+2026	invited	The Myth of Ground Truth: What Human Disagreement Teaches Us About AI	Barbara Plank#46/521
+2026	invited	The EU AI Act - Help shape the future of safe AI	Jeroen Delfos#333/8161
+2026	invited	From Intelligent Agents to Agent Societies	David C. Parkes#p/DavidCParkes
+2026	invited	Good visual representations: easier said than done	Tinne Tuytelaars#79/2382
+2026	invited	Building Visual and Physical Intelligence Through Code	Jiajun Wu#117/4768
+2026	invited	Inductive Biases for Robot Reinforcement Learning	Jan Peters#p/JanPeters1
+2026	invited	IJCAI in the World	Georgina Curto#325/1693
+2023	tutorial	Advances in Optimal Transport-based Machine Learning	Hongteng Xu#38/10816
+2023	tutorial	Deep Reinforcement Learning for Quantitative Trading	Bo An#42/6178-1
+2023	tutorial	Moving Beyond Traditional Anomaly Detection	Ye Zhu#80/3703-2;Guansong Pang#07/11150;Sutharshan Rajasegarar#86/3207;Xuyun Zhang#54/8558;Gang Li#62/2655-9
+2023	tutorial	Integrated Task and Motion Planning	Sarah Keren#132/0317;Naman Shah#194/7474-2;Siddharth Srivastava#64/3431-1
+2023	tutorial	Meaning Representations for Natural Languages: Design, Models and Applications	Nianwen Xue#01/2933;Julia Bonn#146/4148;Jeffrey Flanigan#75/9768;Timothy O’Gorman#165/0778;Jan Hajic#40/1286;Ishan Jindal#159/1866;Yunyao Li#60/2319
+2023	tutorial	Towards Out-of-Distribution Generalization on Graphs	Xin Wang#10/5630-19;Haoyang Li#118/0004-1;Wenwu Zhu#97/6308-1
+2023	tutorial	Trustworthy Recommender Systems: Foundations and Frontiers	Wenqi Fan#218/7410;Xiangyu Zhao#08/890-1;Shijie Wang#07/6102-2;Xiao Chen#05/3054-16;Jingtong Gao#329/6049;Qidong Liu#254/1779-1;Lin Wang#17/6729-4
+2023	tutorial	Data-Centric AI: Foundation, Frontiers and Applications in the quest for robust and reliable AI systems	Mihaela van der Schaar#s/MihaelavanderSchaar;Nabeel Seedat#227/8368
+2023	tutorial	Knowledge-aware Zero-shot Learning (K-ZSL): Concepts, Methods and Resources	Yuxia Geng#205/4292;Zhuo Chen#29/6497-7;Jiaoyan Chen#56/8110-1;Wen Zhang#43/2368-15;Jeff Z. Pan#59/6490
+2023	tutorial	Continual Learning and Its Extension to Pre-trained Models	Ying Wei#14/4899-1;Da-Wei Zhou#120/6109;Han-Jia Ye#165/3014
+2023	tutorial	Open-Environment Knowledge Graph Construction and Reasoning: Challenges, Approaches, and Opportunities	Ningyu Zhang#139/4181-1;Meng Wang#93/6765-9;Tianxing Wu#152/2473-1;Shumin Deng#213/1853
+2023	tutorial	Experiments in Computational Social Choice Using Maps of Elections	Piotr Faliszewski#58/2379;Stanisław Szufa#223/0147;Tomasz Wąs#218/7298
+2023	tutorial	Deep Non-IID Learning	Zhilin Zhao#189/1602;Longbing Cao#14/2589
+2023	tutorial	Sentiment Analysis and Beyond in the Era of Enlarged Language Models	Wenxuan Zhang#85/1177-1;Rui Mao#324/1909;Lidong Bing#53/6625;Erik Cambria#80/7421;Bing Liu#l/BingLiu1
+2023	tutorial	Auditing Bias of Machine Learning Algorithms: Tools and Overview	Bishwamittra Ghosh#230/0441;Debabrota Basu#126/2209
+2023	tutorial	Deep Learning Methods for Unsupervised Time Series Anomaly Detection	Narges Armanfard#53/8569;Hadi Hojjati#294/8883;Thi Kieu Khanh Ho#237/1471
+2023	tutorial	Reproducible and Efficient Multi-modal Open Retrieval Question Answering	Avirup Sil#07/10489;Bhavani Iyer#11/2055;Revanth Reddy Gangi Reddy#;Jaydeep Sen#129/8181;Wenhu Chen#136/0957;Christopher Potts#13/2617
+2023	tutorial	The State-of-the-Art and Challenges of Data Stream Clustering Algorithms in Practice	Jacob Montiel#213/1611;Hoang-Anh Ngo#326/4399;Minh-Huong Le-Nguyen#224/6827;Albert Bifet#48/1070
+2023	tutorial	Deep Learning in Mathematical Reasoning: Recent Advances and Beyond	Zhenwen Liang#226/6083;Pan Lu#73/10595;Sean Welleck#209/4949;Ashwin Kalyan#222/3348
+2023	tutorial	Graphical Event Models	Debarun Bhattacharjya#98/5604;Tian Gao#96/10026;Søren W Mogensen#;Xiao Shou#258/5036
+2023	tutorial	A Hands-on Tutorial for Learning with Noisy Labels	Yang Liu#51/3710-18;Zhaowei Zhu#202/1712;Jiaheng Wei#270/8936;Hao Cheng#
+2023	tutorial	Combinatorial Solving with Provably Correct Results	Bart Bogaerts#06/7505-1;Jakob Nordström#88/3143;Ciaran McCreesh#119/4841
+2023	tutorial	Learning from Non-IID Data: Centralized vs. Federated Learning	Jun Wu#20/3894-19;Wenxuan Bao#261/9071;Jingrui He#34/2685
+2023	tutorial	Empathetic Conversational Artificial Intelligence Systems: Recent Advances and New Frontiers	Priyanshu Priya#321/1747;Mauajama Firdaus#223/8272;Kshitij Mishra#254/5221;Asif Ekbal#11/3590
+2023	tutorial	Joint Modeling in Recommendations: Foundations and Frontiers	Xiangyu Zhao#08/890-1;Yichao Wang#79/10448-2;Bo Chen#89/5615-23;Pengyue Jia#313/9275;Yuhao Wang#54/518-6;Jingtong Gao#329/6049;Huifeng Guo#152/3785;Ruiming Tang#24/10003
+2023	tutorial	Sparse Training for Supervised, Unsupervised, Continual, and Deep Reinforcement Learning with Deep Neural Networks	Elena Mocanu#08/1121;Zahra Atashgahi#268/5733;Ghada Sokar#244/7833;Boqian Wu#201/6658;Qiao Xiao#182/7575;Bram Grooten#317/1215;Shiwei Liu#234/8697-3;Decebal Constantin Mocanu#133/7764
+2023	tutorial	Deep Neural Networks and Brain Alignment: Brain Encoding and Decoding	Subba Reddy Oota#190/1709;Manish Gupta#g/ManishGupta1;Raju Surampudi Bapi#50/1424;Mariya Toneva#160/4677
+2025	tutorial	Scaling LLM Training: Efficient Pre-training & Fine-tuning on AI Accelerators	Youngsuk Park#88/11095;Tao Yu#67/1014;Leonard Lausen#194/3584;Rajarshi Saha#232/9641;Jiaji Huang#117/9147;Saleh Soltan#130/9813;Yida Wang#17/1701-3;Mingyi Hong#57/8053;George Karypis#k/GeorgeKarypis
+2025	tutorial	Evaluating LLM-based Agents: Foundations, Best Practices and Open Challenges	Roy Bar-Haim#99/5426;Arman Cohan#160/1727;Lilach Eden#264/4901;Michal Shmueli-Scheuer#s/MShmueliS;Asaf Yehudai#301/9362
+2025	tutorial	Beyond Text: Advanced Retrieval Augmented Generation for Complex and Multimodal Data	Liang Zhao#;Chao Huang#
+2025	tutorial	Neuroevolution of Intelligent Agents	Risto Miikkulainen#m/RistoMiikkulainen
+2025	tutorial	AI Meets Algebra: Foundations and Frontiers	Yuka Hashimoto#220/5306;Eren Mehmet Kiral#342/2728;Yivan Zhang#250/9557;Chao Li#
+2025	tutorial	Principles of Self-supervised Learning in the Foundation Model Era	Yisen Wang#172/1346-1;Yifei Wang#00/555
+2025	tutorial	Advances in Time-Series Anomaly Detection	Qinghua Liu#64/2594;Paul Boniol#266/6112;Themis Palpanas#p/ThemisPalpanas;John Paparrizos#163/0545
+2025	tutorial	Federated Compositional and Bilevel Optimization	Hongchang Gao#166/5141;Xinwen Zhang#14/3612
+2025	tutorial	Deep Learning for Graph Anomaly Detection	Hezhe Qiao#300/2321;Hanghang Tong#58/1757;Bo An#42/6178-1;Irwin King#k/IrwinKing;Charu Aggarwal#a/CharuCAggarwal;Guansong Pang#07/11150
+2025	tutorial	Supervised Algorithmic Fairness in Distribution Shifts	Dong Li#47/4826-34;Chen Zhao#81/3-10;Xintao Wu#w/XintaoWu
+2025	tutorial	Fairness in Large Language Models: A Tutorial	Zichong Wang#340/4036;Avash Palikhe#410/6319;Zhipeng Yin#368/0078;Jiale Zhang#218/2216;Wenbin Zhang#35/4073-2
+2025	tutorial	Human-Centric and Multimodal Evaluation for Explainable AI: Moving Beyond Benchmarks	Kang Hao Cheong#67/10841;Shiyu Hu#80/11472;Jie Zhao#23/3168-19;Yongbao Wu#205/6295
+2025	tutorial	Computational Pathology Foundation Models: Datasets, Adaptation Strategies, and Evaluations	Dong Li#47/4826-34;Guihong Wan#245/3380;Chen Zhao#81/3-10;Xintao Wu#w/XintaoWu;Yevgeniy Semenov#
+2025	tutorial	LLM-based Role-Playing from the Perspective of Hallucinations	Yan Wang#59/2227-60;Jiaan Wang#296/2112;Leyang Cui#247/6181;Xinting Huang#240/7147;Hongqiu Wu#195/2044;Nuo Chen#135/5622;Deng Cai#c/DCai;Shuming Shi#s/ShumingShi-1
+2025	tutorial	Empowering LLMs with Logical Reasoning: Challenges, Solutions, and Opportunities	Haoxuan Li#145/4965-1;Fengxiang Cheng#400/6883;Fenrong Liu#19/5949;Robert van Rooij#51/303;Kun Zhang#96/3115-1;Zhouchen Lin#l/ZhouchenLin
+2025	tutorial	Large Language Models for Recommendation	Zhi Zheng#30/679-8;Likang Wu#251/8944;Xian Wu#03/5595-1;Hui Xiong#262/1686-1
+2025	tutorial	Multimodal Large Language Model for Visually Rich Document Understanding	Yihao Ding#321/1682;Feiqi Cao#318/3086;Siqu Long#212/2413;Siwen Luo#138/8147;Yifan Peng#150/7295-2
+2025	tutorial	Gradient-Based Multi-Objective Deep Learning	Weiyu Chen#73/6153;Xiaoyuan Zhang#12/2965;Baijiong Lin#279/2950;Xi Lin#43/489-1;Han Zhao#03/3520-2
+2025	tutorial	GUI Agents with Foundation Models: Data Resource, Framework and Application	Shuai Wang#42/1503-20;Kaiwen Zhou#215/4936-1;Rui Shao#182/4717;Gongwei Chen#237/9231;Yuqi Zhou#177/6742-1
+2025	tutorial	Multi-Modal Generative AI in Dynamic and Open Environment	Xin Wang#10/5630-19;Hong Chen#52/4150-11;Yuwei Zhou#124/2955;Wenwu Zhu#97/6308-1
+2025	tutorial	A Tutorial on Bandit Learning in Matching Markets	Shuai Li#;Zilong Wang#
+2025	tutorial	Towards Low-Distortion Graph Representation Learning	Ziwei Zhang#183/9955-1;Qingyun Sun#182/2041;Xingcheng Fu#236/7003;Jianxin Li#l/JianxinLi-2
+2025	tutorial	Beyond Graph Distribution Shifts: LLMs, Adaptation, and Generalizati	Xin Wang#10/5630-19;Haoyang Li#118/0004-1;Zeyang Zhang#236/0242-1;Wenwu Zhu#97/6308-1
+2026	tutorial	Artificial Intelligence at the Deutsches Museum: Historical Research and Science Communication	Michael Decker#39/3450;Rudolf Seising#75/6544;Dinah Pfau#357/4484;Helen Piel#281/2208;Susanne Grube#
+2026	tutorial	Safety and Security of LLMs, Agents and Robots	Mark Maybury#19/242
+2026	tutorial	Scalable Intelligence under Limited Supervision: Principles, Structures, and Adaptive Agents	Quanming Yao#158/1014;Zixing Song#87/10242;Yaqing Wang#147/1393-2
+2026	tutorial	Uncertainty in machine learning: from aleatoric to epistemic	Willem Waegeman#02/2445;Eyke Hüllermeier#h/EykeHullermeier
+2026	tutorial	Responsible Mechanism Design	Pavel Naumov#84/281
+2026	tutorial	Data Centric AI: Addressing Missing Data Imputation in Image and Tabular Contexts	Joana Cristo Santos#283/4864;Ricardo Cardoso Pereira#235/2107;Pedro Henriques Abreu#66/6482
+2026	tutorial	Beyond Graph Distribution Shifts: LLMs, Adaptation, and Generalization	Xin Wang#10/5630-19;Haoyang Li#118/0004-1;Haibo Chen#31/6601-6;Wenwu Zhu#97/6308-1
+2026	tutorial	Out-of-distribution Generalized Generative AI	Xin Wang#10/5630-19;Zirui Pan#331/1564;Yuwei Zhou#124/2955;Wenwu Zhu#97/6308-1
+2026	tutorial	Neural Networks and Differential Equations: From Infinite Layers to Continuous Modelling	Cecília Coelho#86/4855-2;Luís Ferrás#;Andrzej Dulny#306/1681
+2026	tutorial	Automated Machine Learning	Jovita Lukasik#255/4833;Marius Lindauer#28/9142;Marcel Wever#202/9010
+2026	tutorial	AI for Visual Analytics	Pranava Madhyastha#151/8501;Maeve Hutchinson#374/8387
+2026	tutorial	LLMs for Optimization: From Automated Modeling to Algorithmic Discovery	Connor Lawless#296/3755;Fei Liu#;Hanzhang Qin#174/9322;Ellen Vitercik#160/8900
+2026	tutorial	Deep Reinforcement Learning for Combinatorial Optimization	Zaharah Bukhsh#346/0206;Yaoxin Wu#192/4964;Yingqian Zhang#78/1261;Jesse van Remmerden#380/2849;Yue Yu#
+2026	tutorial	Learning General Representations to Act and Plan: Models and Policies	Blai Bonet#b/BBonet;Hector Geffner#g/HectorGeffner
+2026	tutorial	Strategic Behavior in Stable Matching Markets: from Preferences to Capacities	Hadi Hosseini#10/8187;Shivika Narang#234/8638;Shraddha Pathak#325/4734;Rohit Vaish#155/1879
+2026	tutorial	Brain Information Computing and Decoding for Advanced BCIs: From Basic to Frontiers	Yu Qi#26/5083;Yang Yang#
+2026	tutorial	Deep Parameterized Logics as A Foundation for Neurosymbolic AI	Luc De Raedt#r/LucDeRaedt;Giuseppe Marra#150/7452;Robin Manhaeve#220/5460;Vincent Derkinderen#273/9798
+2026	tutorial	A Tutorial on Recent Advances in Generative Conversational Recommender Systems	Ahmadou Wagne#362/4922;Thomas E. Kolb#300/5426;Julia Neidhardt#88/11253;Yashar Deldjoo#167/2847
+2026	tutorial	The State-Of-the-Art in Explanation Methods for Two-Dimensional Embeddings of Data	Edith Heiter#210/1060;Fuyin Lai#340/1156;Jefrey Lijffijt#62/8320
+2026	tutorial	Compression vs. Accuracy: Compact Models for Efficiency and Interpretation	Malte Luttermann#338/9586;Jan Speller#405/7550;Marcel Gehrke#220/9776;Tanya Braun#185/3615
+2026	tutorial	Hands-On Cognitive Robotics: Knowledge-Driven Action Execution using a Virtual Research Environment	Michael Beetz#b/MichaelBeetz;Michaela Kümpel#277/2636;Vanessa Hassouna#307/1772
+2026	tutorial	A Tutorial on Unified Multimodal Models	Jindong Wang#19/2969-1;Yinyi Luo#293/4797;Haoyue Bai#150/3371-2
+2026	tutorial	Dynamical causal modelling: a Bayesian computational framework for multi-scale hypothesis-testing	Ulrich Stoof#;Richard Rosch#198/0035;Klaus Krause#
+2026	tutorial	Human-AI Co-Creativity	Adish Singla#58/657
+2026	tutorial	Neuroevolution of Intelligent Agents	Yujin Tang#190/1177;Sebastian Risi#81/7183;David Ha#186/8079;Risto Miikkulainen#m/RistoMiikkulainen
+2026	tutorial	LLMs for Constraint Modeling	Tias Guns#41/3130;Serdar Kadioglu#35/5878;Dimos Tsouros#208/6771
+2026	tutorial	Current Advances in Reasoning with Large Language Models	Akhil Arora#118/3715;Vishrav Chaudhary#236/4253;Julia Kreutzer#182/2180;Nearchos Potamitis#377/9755;Lars Klein#371/9844;Nouha Dziri#220/2036;Niket Tandon#29/9923

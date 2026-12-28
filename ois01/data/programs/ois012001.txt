@@ -1,0 +1,26 @@
+# Ontologies & Information Sharing 2001, held with IJCAI 2001
+# source: https://ceur-ws.org/Vol-47 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Ontologies and the Knowledge Acquisition Bottleneck | Mihai Boicu {Mihai Boicu Dblphcxecdc}; Gheorghe Tecuci {Gheorghe Tecuci Dblpacxdbji}; Bogdan Stanescu {Bogdan Stanescu Dblpcbxbebd}; Catalin Balan {Catalin Balan Dblpfixcchd}; Elena Popovici {Elena Popovici Dblpecxebcf}
+Solving Integration Problems of e-commerce standards and initiatives through ontological mappings | Óscar Corcho {Óscar Corcho Dblpfaxdbdi}; Asunción Gómez-Pérez {Asunción Gómez-Pérez Dblpidxfdbc}
+Issues in Ontology-based Information Integration | Zhan Cui {Zhan Cui Dblpgexccij}; Dean M. Jones {Dean M. Jones Dblpjgxiae}; Paul O'Brien {Paul O'Brien Dblpcdexeeff}
+Extending RDF(S) with Contextual and Definitional Knowledge | Alexandre Delteil {Alexandre Delteil Dblpgixddgd}; Catherine Faron-Zucker {Catherine Faron-Zucker Dblpfxcatherinefaronzucker}
+Towards a principled approach to semantic interoperability | Jérôme Euzenat {Jérôme Euzenat Dblpifxbjc}
+Enterprise-Standard Ontology Environments for intelligent e-business | Alan Flett {Alan Flett Dblpiaxbgae}; Mike Brown {Mike Brown Dblpbhxfebf}
+Experience in Ontology Engineering for a Multi-Agents Corporate Memory System | Fabien Gandon {Fabien Gandon Dblpgxfabienlgandon}
+Understanding top-level ontological distinctions | Aldo Gangemi {Aldo Gangemi Dblpcixgfae}; Nicola Guarino {Nicola Guarino Dblpgfxghhi}; Claudio Masolo {Claudio Masolo Dblpghxdgbe}; Alessandro Oltramari {Alessandro Oltramari Dblpcdxcdfa}
+Building and Exploiting Ontologies for an Automobile Project Memory | Joanna Golebiowska {Joanna Golebiowska Dblpaaxghfb}; Rose Dieng-Kuntz {Rose Dieng-Kuntz Dblpdxrosedieng}; Olivier Corby {Olivier Corby Dblpcxoliviercorby}; Didier Mousseau {Didier Mousseau Dblpjgxcide}
+Building Business Applications By Integrating Heterogeneous Repositories Based on Ontologies | Noriaki Izumi {Noriaki Izumi Dblpeaxecca}; Takahira Yamaguchi {Takahira Yamaguchi Dblpdfxcadf}
+myPlanet: an ontology-driven Web-based personalized news service | Yannis Kalfoglou {Yannis Kalfoglou Dblpdexgeah}; John Domingue {John Domingue Dblpdxjohndomingue}; Enrico Motta {Enrico Motta Dblpmxenricomotta}; Maria Vargas-Vera {Maria Vargas-Vera Dblpfbxebfb}; Simon Buckingham Shum {Simon Buckingham Shum Dblpjfxdbie}
+Combining and relating ontologies: an analysis of problems and solutions | Michel Klein {Michel Klein Dblpgixjfbg}
+Anchor-PROMPT: Using Non-Local Context for Semantic Matching | Natalya Fridman Noy {Natalya Fridman Noy Dblpnxnatalyafridmannoy}; Mark A. Musen {Mark A. Musen Dblpjbxfcbi}
+Ontology Integration: How to perform the Process | Helena Sofia Pinto {Helena Sofia Pinto Dblppxhelenasofiapinto}; João Pavão Martins {João Pavão Martins Dblpeixdchj}
+Engineering Ontologies using Semantic Patterns | Steffen Staab {Steffen Staab Dblpsxsteffenstaab}; Michael Erdmann {Michael Erdmann Dblpejxbcf}; Alexander Maedche {Alexander Maedche Dblpdexfja}
+Building a Reason-able Bioinformatics Ontology Using OIL | Robert Stevens {Robert Stevens Dblpsxrobertstevens}; Ian Horrocks {Ian Horrocks Dblphxianhorrocks}; Carole A. Goble {Carole A. Goble Dblpgxcaroleagoble}; Sean Bechhofer {Sean Bechhofer Dblphixfigg}
+Towards Ontology Language Customization | Heiner Stuckenschmidt {Heiner Stuckenschmidt Dblpfaxfijf}
+Ontology Merging for Federated Ontologies on the Semantic Web | Gerd Stumme {Gerd Stumme Dblpsxgerdstumme}; Alexander Maedche {Alexander Maedche Dblpdexfja}
+A knowledge model to support inconsistency management when reasoning with shared knowledge | Valentina A. M. Tamma {Valentina A. M. Tamma Dblpegxehdf}; Trevor J. M. Bench-Capon {Trevor J. M. Bench-Capon Dblpbxtjmbenchcapon}
+Ontology-Based Integration of Information - A Survey of Existing Approaches | Holger Wache {Holger Wache Dblpgdxbhfd}; Thomas Vögele {Thomas Vögele Dblpvxthomasjvogele}; Ubbo Visser {Ubbo Visser Dblpjfxggif}; Heiner Stuckenschmidt {Heiner Stuckenschmidt Dblpfaxfijf}; Gerhard Schuster {Gerhard Schuster Dblpjfxghee}; Holger Neumann {Holger Neumann Dblpbijxjjje}; Sebastian Hübner {Sebastian Hübner Dblpjfxfeid}
+A Modest Proposal: Reasoning Beyond the Limits of Ontologies | Wolfgang Wohner {Wolfgang Wohner Dblpgdxcaf}
+@session Organizers |
+@talk Organizing committee | Asunción Gómez-Pérez {Asunción Gómez-Pérez Dblpidxfdbc} [organizer]; Michael Gruninger {Michael Gruninger Dblpcjxecch} [organizer]; Heiner Stuckenschmidt {Heiner Stuckenschmidt Dblpfaxfijf} [organizer]; Michael Uschold {Michael Uschold Dblpijxgibh} [organizer]

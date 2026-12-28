@@ -1,0 +1,36 @@
+edition,year,kind,title,people,session,track,programme
+1,1995,paper,Learning approaches for natural language processing,Stefan Wermter; Ellen Riloff; Gabriele Scheler,,,lpnlp1995.txt
+1,1995,paper,Separating learning and representation,Noel E. Sharkey; Amanda J. C. Sharkey,,,lpnlp1995.txt
+1,1995,paper,Natural language grammatical inference: a comparison of recurrent neural networks and machine learning methods,Steve Lawrence; Sandiway Fong; C. Lee Giles,,,lpnlp1995.txt
+1,1995,paper,Extracting rules for grammar recognition from Cascade-2 networks,Ross Hayward; Alan B. Tickle; Joachim Diederich,,,lpnlp1995.txt
+1,1995,paper,Generating English plural determiners from semantic representations: a neural network learning approach,Gabriele Scheler,,,lpnlp1995.txt
+1,1995,paper,Knowledge acquisition in concept and document spaces by using self-organizing neural networks,Werner Winiwarter; Erich Schweighofer; Dieter Merkl,,,lpnlp1995.txt
+1,1995,paper,Using hybrid connectionist learning for speech/language analysis,Volker Weber; Stefan Wermter,,,lpnlp1995.txt
+1,1995,paper,SKOPE: A connectionist/symbolic architecture of spoken Korean processing,Gary Geunbae Lee; Jong-Hyeok Lee,,,lpnlp1995.txt
+1,1995,paper,Integrating different learning approaches into a multilingual spoken language translation system,Petra Geutner; Bernhard Suhm; Finn Dag Buø; Thomas Kemp; Laura Mayfield; Arthur E. McNair; Ivica Rogina; Tanja Schultz; Tilo Sloboda; Wayne H. Ward; Monika Woszczyna; Alex Waibel,,,lpnlp1995.txt
+1,1995,paper,Learning language using genetic algorithms,Tony C. Smith; Ian H. Witten,,,lpnlp1995.txt
+1,1995,paper,A statistical syntactic disambiguation program and what it learns,Murat Ersan; Eugene Charniak,,,lpnlp1995.txt
+1,1995,paper,Training stochastic grammars on semantical categories,Wide R. Hogenhout; Yuji Matsumoto,,,lpnlp1995.txt
+1,1995,paper,Learning restricted probabilistic link grammars,Eva Wai-man Fong; Dekai Wu,,,lpnlp1995.txt
+1,1995,paper,Learning PP attachment from corpus statistics,Alexander Franz,,,lpnlp1995.txt
+1,1995,paper,A minimum description length approach to grammar inference,Peter Grünwald,,,lpnlp1995.txt
+1,1995,paper,Automatic classification of dialog acts with semantic classification trees and polygrams,Marion Mast; Heinrich Niemann; Elmar Nöth; Ernst Günter Schukat-Talamazzini,,,lpnlp1995.txt
+1,1995,paper,Sample selection in natural language learning,Sean P. Engelson; Ido Dagan,,,lpnlp1995.txt
+1,1995,paper,Learning information extraction patterns from examples,Scott B. Huffman,,,lpnlp1995.txt
+1,1995,paper,Implications of an automatic lexical acquisition system,Peter M. Hastings,,,lpnlp1995.txt
+1,1995,paper,Using learned extraction patterns for text classification,Ellen Riloff,,,lpnlp1995.txt
+1,1995,paper,Issues in inductive learning of domain-specific text extraction rules,Stephen Soderland; David Fisher; Jonathan Aseltine; Wendy G. Lehnert,,,lpnlp1995.txt
+1,1995,paper,Applying machine learning to anaphora resolution,Chinatsu Aone; Scott W. Bennett,,,lpnlp1995.txt
+1,1995,paper,Embedded machine learning systems for natural language processing: a general framework,Claire Cardie,,,lpnlp1995.txt
+1,1995,paper,Acquiring and updating hierarchical knowledge for machine translation based on a clustering technique,Takefumi Yamazaki; Michael J. Pazzani; Christopher J. Merz,,,lpnlp1995.txt
+1,1995,paper,Applying an existing machine learning algorithm to text categorization,Isabelle Moulinier; Jean-Gabriel Ganascia,,,lpnlp1995.txt
+1,1995,paper,Comparative results on using inductive logic programming for corpus-based parser construction,John M. Zelle; Raymond J. Mooney,,,lpnlp1995.txt
+1,1995,paper,Learning the past tense of English verbs using inductive logic programming,Raymond J. Mooney; Mary Elaine Califf,,,lpnlp1995.txt
+1,1995,paper,A dynamic approach to paradigm-driven analogy,Stefano Federici; Vito Pirrelli; François Yvon,,,lpnlp1995.txt
+1,1995,paper,Can punctuation help learning?,Miles Osborne,,,lpnlp1995.txt
+1,1995,paper,Using parsed corpora for circumventing parsing,Aravind K. Joshi; Srinivas Bangalore,,,lpnlp1995.txt
+1,1995,paper,A symbolic and surgical acquisition of terms through variation,Christian Jacquemin,,,lpnlp1995.txt
+1,1995,paper,A revision learner to acquire verb selection rules from human-made rules and examples,Shigeo Kaneda; Hussein Almuallim; Yasuhiro Akiba; Megumi Ishii; Tsukasa Kawaoka,,,lpnlp1995.txt
+1,1995,paper,Learning from texts - a terminological metareasoning perspective,Udo Hahn; Manfred Klenner; Klemens Schnattinger,,,lpnlp1995.txt
+1,1995,session,Organizers,,,,lpnlp1995.txt
+1,1995,talk,Organizing committee,Stefan Wermter (organizer); Ellen Riloff (organizer); Gabriele Scheler (organizer),Organizers,,lpnlp1995.txt

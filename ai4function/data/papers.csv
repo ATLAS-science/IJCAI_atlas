@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Variability in General Health Status Post Liver Transplantation,Lisiane Pruinelli; Alana Schmiesing; Michelle James; Michelle Mathianson-Moore; Jesse Schold; György J. Simon,,,ai4function2020.txt
+1,2020,paper,Conversational Agent for Daily Living Assessment Coaching,Aditya Gaydhani; Raymond L. Finzel; Sheena Dufresne; Maria L. Gini; Serguei V. S. Pakhomov,,,ai4function2020.txt
+1,2020,paper,Person-Independent Multimodal Emotion Detection for Children with High-Functioning Autism,Annanda Sousa; Mathieu d'Aquin; Manel Zarrouk; Jennifer Holloway,,,ai4function2020.txt
+1,2020,paper,Assistive Mobile Application for the Blind,Ismail Sahak; Huey Fang Ong; Syuhada Abdul Rahman,,,ai4function2020.txt
+1,2020,paper,Privacy-Preserving Monitoring System with Ultra Low-Resolution Infrared Sensor,Miyuki Ogata; Shogo Murakami; Takumi Mikura; Ikuko Eguchi Yairi,,,ai4function2020.txt
+1,2020,session,Organizers,,,,ai4function2020.txt
+1,2020,talk,Organizing committee,Denis Newman-Griffis (organizer); Serguei V. S. Pakhomov (organizer); Suzanne Tamang (organizer); Ayah Zirikly (organizer); Bart Desmet (organizer); Hongfang Liu (organizer); Junichi Tsujii (organizer),Organizers,,ai4function2020.txt
+2,2021,paper,An Ontology-Based Coaching Solution for Increasing Self-Awareness of Own Functional Status,Mauro Dragoni; Tania Bailoni; Jean-Claude Martin; Helena Lindgren; Esteban Guerrero Rosero,,,ai4function2021.txt
+2,2021,paper,AnyNets: Adaptive Deep Neural Networks for Medical Data with Missing Values,Maria Kalweit; Gabriel Kalweit; Joschka Boedecker,,,ai4function2021.txt
+2,2021,paper,Extracting Body Function from Clinical Text,Guy Divita; Jessica Lo; Chunxiao Zhou; Kathleen Coale; Elizabeth Rasch,,,ai4function2021.txt
+2,2021,paper,Natural Language Processing Tool for Extraction of Patient-reported Outcomes from a National Multi-EHR Registry,Marie Humbert-Droz; Zara Izadi; Gabriela Schmajuk; Jinoos Yazdany; Suzanne Tamang,,,ai4function2021.txt
+2,2021,session,Organizers,,,,ai4function2021.txt
+2,2021,talk,Organizing committee,Denis Newman-Griffis (organizer); Bart Desmet (organizer); Ayah Zirikly (organizer); Suzanne Tamang (organizer); Hongfang Liu (organizer),Organizers,,ai4function2021.txt

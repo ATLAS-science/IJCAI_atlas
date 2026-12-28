@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,session,Organizers,,,,semml2016.txt
+1,2016,talk,Organizing committee,Rajaraman Kanagasabai (organizer); Ahsan Morshed (organizer); Hemant Purohit (organizer),Organizers,,semml2016.txt
+2,2017,paper,Long-Term Memory Networks for Question Answering,Fenglong Ma; Radha Chitta; Saurabh Kataria; Jing Zhou; Palghat Ramesh; Tong Sun; Jing Gao,,,semml2017.txt
+2,2017,paper,A Simple Neural Network For Evaluating Semantic Textual Similarity,Yang Shao,,,semml2017.txt
+2,2017,paper,Topical Sentence Embedding for Query Focused Document Summarization,Yang Gao; Linjing Wei; Heyan Huang; Qian Liu,,,semml2017.txt
+2,2017,paper,Enhancing Topical Word Semantic for Relevance Feature Selection,Abdullah Semran Alharbi; Yuefeng Li; Yue Xu,,,semml2017.txt
+2,2017,paper,Semantic Extraction of Named Entities From Bank Wire Text,Ritesh Ratti; Himanshu Kapoor; Shikhar Sharma; Anshul Solanki; Pankaj Sachdeva,,,semml2017.txt
+2,2017,paper,Data Driven Concept Refinement to Support Avionics Maintenance,Luis Palacios Medinacelli; Yue Ma; Gaëlle Lortal; Claire Laudy; Chantal Reynaud,,,semml2017.txt
+2,2017,paper,Convolutional Neural Networks for Sentiment Classification on Business Reviews,Andreea Salinca,,,semml2017.txt
+2,2017,paper,A Hybrid Agent for Automatically Determining and Extracting the 5Ws of Filipino News Articles,Evan Dennison S. Livelo; Andrea Nicole O. Ver; Jedrick L. Chua; John Paul S. Yao; Charibeth K. Cheng,,,semml2017.txt
+2,2017,paper,Construction of Viral Hepatitis Bilingual Bibliographic Database with Protein Text Mining and Information Integration Functions,Heng Chen; Yongjuan Zhang; Chunhong Lin; Liwen Zhang; Tao Chen,,,semml2017.txt
+2,2017,session,Organizers,,,,semml2017.txt
+2,2017,talk,Organizing committee,Rajaraman Kanagasabai (organizer); Ahsan Morshed (organizer); Hemant Purohit (organizer),Organizers,,semml2017.txt

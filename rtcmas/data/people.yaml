@@ -1,0 +1,35 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aldo-franco-dragoni-dblpfixfaag, dblp: "58/5006"}
+  - {id: name:amro-najjar-dblpbdcxdied, dblp: "132/3843"}
+  - {id: name:andrea-felicetti-dblpccexcfgc, dblp: "224/2562"}
+  - {id: name:dagmawi-neway-mekuria-dblpcajxigcj, dblp: "209/8629"}
+  - {id: name:davide-calvaresi-dblpbegxhjgf, dblp: "146/7965"}
+  - {id: name:emanuele-frontoni-dblpccxfjfh, dblp: "22/5957"}
+  - {id: name:fabien-dubosson-dblpbiaxdacf, dblp: "180/3025"}
+  - {id: name:giorgio-c-buttazzo-dblphjxggg, dblp: "79/666"}
+  - {id: name:giuseppe-albanese-dblpccbxdeeb, dblp: "221/3441"}
+  - {id: name:marina-paolanti-dblpbibxdaef, dblp: "181/3045"}
+  - {id: name:matteo-biagiola-dblpcafxbchd, dblp: "205/1273"}
+  - {id: name:mauro-marinoni-dblpbjxfjhj, dblp: "19/5979"}
+  - {id: name:michael-schumacher-dblpgfxfci, dblp: "65/528"}
+  - {id: name:michele-bernardini-dblpccdxbcgi, dblp: "223/1268"}
+  - {id: name:nicola-falcionelli-dblpcajxigfc, dblp: "209/8652"}
+  - {id: name:olivier-boissier-dblpeexfdhe, dblp: "44/5374"}
+  - {id: name:paolo-sernani-dblpbdexeafg, dblp: "134/4056"}
+  - {id: name:robin-vanet-dblpccbxdedc, dblp: "221/3432"}
+  - {id: name:rocco-pietrini-dblpccdxjffc, dblp: "223/9552"}
+  - {id: name:stefano-cremonini-dblpccexcffi, dblp: "224/2558"}
+  - {id: name:stephane-galland-dblpbfxfbae, dblp: "15/5104"}
+  - {id: name:valerio-placidi-dblpbddxjjfd, dblp: "133/9953"}
+  - {id: name:yazan-mualla-dblpcaexdhdd, dblp: "204/3733"}

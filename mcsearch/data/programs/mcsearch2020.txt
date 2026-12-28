@@ -1,0 +1,13 @@
+# Monte Carlo Search 2020, held with IJCAI 2020
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+The α μ Search Algorithm for the Game of Bridge | Tristan Cazenave {Tristan Cazenave Dblpcxtristancazenave}; Véronique Ventos {Véronique Ventos Dblpijxeafc}
+Stabilized Nested Rollout Policy Adaptation | Tristan Cazenave {Tristan Cazenave Dblpcxtristancazenave}; Jean-Baptiste Sevestre {Jean-Baptiste Sevestre Dblpcidxehea}; Matthieu Toulemont {Matthieu Toulemont Dblpcidxecgi}
+zoNNscan: A Boundary-Entropy Index for Zone Inspection of Neural Models | Adel Jaouen {Adel Jaouen Dblpccfxfeaf}; Erwan Le Merrer {Erwan Le Merrer Dblpegxebdg}
+Ordinal Monte Carlo Tree Search | Tobias Joppen {Tobias Joppen Dblpccdxfied}; Johannes Fürnkranz {Johannes Fürnkranz Dblpfxjohannesfurnkranz}
+Monte Carlo Game Solver | Tristan Cazenave {Tristan Cazenave Dblpcxtristancazenave}
+Generalized Nested Rollout Policy Adaptation | Tristan Cazenave {Tristan Cazenave Dblpcxtristancazenave}
+Monte Carlo Inverse Folding | Tristan Cazenave {Tristan Cazenave Dblpcxtristancazenave}; Thomas Fournier {Thomas Fournier Dblpbgxdbhj}
+Monte Carlo Graph Coloring | Tristan Cazenave {Tristan Cazenave Dblpcxtristancazenave}; Benjamin Négrevergne {Benjamin Négrevergne Dblpbbxhidc}; Florian Sikora {Florian Sikora Dblpdcxgbcb}
+Enhancing Playout Policy Adaptation for General Game Playing | Chiara F. Sironi {Chiara F. Sironi Dblpbjfxgbec}; Tristan Cazenave {Tristan Cazenave Dblpcxtristancazenave}; Mark H. M. Winands {Mark H. M. Winands Dblpdcxedg}
+@session Organizers |
+@talk Organizing committee | Tristan Cazenave {Tristan Cazenave Dblpcxtristancazenave} [organizer]; Olivier Teytaud {Olivier Teytaud Dblpfdxcfie} [organizer]; Mark H. M. Winands {Mark H. M. Winands Dblpdcxedg} [organizer]

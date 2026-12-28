@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:akram-zaytar-dblpdghxagdf, dblp: "367/0635"}
+  - {id: name:alessandro-petruzzelli-dblpdhdxjeii, dblp: "373/9488"}
+  - {id: name:caleb-robinson-dblpbjexhhcj, dblp: "194/7729"}
+  - {id: name:cataldo-musto-dblpibxhecc, dblp: "81/7422"}
+  - {id: name:christopher-d-manning-dblpmxchristopherdmanning, dblp: "m/ChristopherDManning"}
+  - {id: name:emmanuel-h-kreike-dblpdhfxdcfa, dblp: "375/3250"}
+  - {id: name:gaku-morio-dblpcbixagib, dblp: "218/0681"}
+  - {id: name:gilles-quentin-hacheme-dblpdghxafgi, dblp: "367/0568"}
+  - {id: name:giovanni-semeraro-dblpebxeeg, dblp: "41/446"}
+  - {id: name:giovanni-tempesta-dblpdihxbhgf, dblp: "387/1765"}
+  - {id: name:girmaw-abebe-tadesse-dblpbicxigfg, dblp: "182/8656"}
+  - {id: name:hiroaki-ozaki-dblpgaxchja, dblp: "60/2790"}
+  - {id: name:juan-m-lavista-ferres-dblpbjaxheeh, dblp: "190/7447"}
+  - {id: name:kazuo-yamada-dblpbfhxfjig, dblp: "157/5986"}
+  - {id: name:markus-leippold-dblpfdxjehg, dblp: "53/9476"}
+  - {id: name:masahito-kato-dblpeahxaeih, dblp: "407/0487"}
+  - {id: name:michele-ciro-di-carlo-dblpdihxcfac, dblp: "387/2502"}
+  - {id: name:naoya-tanahashi-dblpdaaxbdhj, dblp: "300/1379"}
+  - {id: name:nobuyuki-isagawa-dblpeahxaici, dblp: "407/0828"}
+  - {id: name:norio-masuda-dblpfdxghc, dblp: "53/672"}
+  - {id: name:peter-morgan-dblpaexjje, dblp: "04/994"}
+  - {id: name:rahul-dodhia-dblpchexfeje, dblp: "274/5494"}
+  - {id: name:sanghyeon-han-dblpeahxaiih, dblp: "407/0887"}
+  - {id: name:soh-young-in-dblpdhfxibce, dblp: "375/8124"}
+  - {id: name:sruthi-viswanathan-dblpcdjxfbfg, dblp: "239/5156"}
+  - {id: name:tsering-wangyal-shawa-dblpbcexibhc, dblp: "124/8172"}
+  - {id: name:young-joon-lee-dblpdfjxcdce, dblp: "359/2324"}

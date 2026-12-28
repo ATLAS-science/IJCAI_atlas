@@ -1,0 +1,10 @@
+# AffComp 2017, held with IJCAI 2017
+# source: http://proceedings.mlr.press/v66/ (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+DeepFaceLIFT: Interpretable Personalized Models for Automatic Estimation of Self-Reported Pain | Dianbo Liu {Dianbo Liu Dblpcadxjbcg}; Fengjiao Peng {Fengjiao Peng Dblpcafxdbhe}; Ognjen (Oggi) Rudovic {Ognjen (Oggi) Rudovic Dblpfdxcb}; Rosalind W. Picard {Rosalind W. Picard Dblppxrwpicard}
+Predicting Tomorrow's Mood, Health, and Stress Level using Personalized Multitask Learning and Domain Adaptation | Natasha Jaques {Natasha Jaques Dblpbefxhhdc}; Ognjen (Oggi) Rudovic {Ognjen (Oggi) Rudovic Dblpfdxcb}; Sara Taylor {Sara Taylor Dblpbgjxgicb}; Akane Sano {Akane Sano Dblpbcjxfajf}; Rosalind W. Picard {Rosalind W. Picard Dblppxrwpicard}
+Gaussian Process Regression for Continuous Emotion Recognition with Global Temporal Invariance | Mia Atcheson {Mia Atcheson Dblpcbfxbjea}; Vidhyasaharan Sethu {Vidhyasaharan Sethu Dblpfcxhicd}; Julien Epps {Julien Epps Dblpjcxgece}
+Affective State Prediction of Contextualized Concepts | Minglei Li {Minglei Li Dblpbdgxhdebyb}; Qin Lu {Qin Lu Dblpcjxhggyb}; Yunfei Long {Yunfei Long Dblpbgixegcd}; Lin Gui {Lin Gui Dblpdexigafyd}
+Arousal Detection for Biometric Data in Built Environments using Machine Learning | Heath Yates {Heath Yates Dblpcbdxihcf}; Brent C. Chamberlain {Brent C. Chamberlain Dblpbebxbaaf}; Greg Norman {Greg Norman Dblpcbixjhgg}; William H. Hsu {William H. Hsu Dblpcbxbade}
+@session Organizers |
+@talk Organizing committee | Heath Yates {Heath Yates Dblpcbdxihcf} [organizer]; William H. Hsu {William H. Hsu Dblpcbxbade} [organizer]; Brent Chamberlain {Brent C. Chamberlain Dblpbebxbaaf} [organizer]; Joshua Weese {Joshua Weese Dblpbiexffia} [organizer]

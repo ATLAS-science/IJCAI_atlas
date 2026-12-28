@@ -1,0 +1,23 @@
+# Settings of the Monte Carlo Search atlas. It has no repository of its own: it lives in
+# the folder mcsearch/ of this conference atlas, and its page is docs/mcsearch/
+# (build: ATLAS_SUB=mcsearch). Made by tools/import_workshops.py.
+id: mcsearch
+short: "Monte Carlo Search"
+name: "Workshop on Monte Carlo Search"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/IJCAI_atlas
+site: https://atlas-science.github.io/IJCAI_atlas/mcsearch/
+intro: >-
+  Every circle is a person who took part in Monte Carlo Search (Workshop on Monte Carlo Search).
+  It is about choosing a move by playing many random games in the head, as in computer Go.
+  It was held together with IJCAI, the International Joint Conference on Artificial Intelligence (2020), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

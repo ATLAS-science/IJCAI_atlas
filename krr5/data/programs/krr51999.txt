@@ -1,0 +1,18 @@
+# KRR5 1999, held with IJCAI 1999
+# source: https://ceur-ws.org/Vol-18/ (read 2026-12-28)
+Overview of Knowledge Sharing and Reuse Components: Ontologies and Problem-Solving Methods | Asunción Gómez-Pérez {Asunción Gómez-Pérez Dblpidxfdbc}; V. Richard Benjamins {V. Richard Benjamins Dblpbcxggbc}
+The Role of Identity Conditions in Ontology Design | Nicola Guarino {Nicola Guarino Dblpgfxghhi}
+Interoperation for Development and Improvement of Expert Systems | Noriaki Izumi {Noriaki Izumi Dblpeaxecca}; A. Maruyama; Atsuyuki Suzuki {Atsuyuki Suzuki Dblpbdxdace}; Takahira Yamaguchi {Takahira Yamaguchi Dblpdfxcadf}
+Overview of Methodologies for Building Ontologies | Mariano Fernández-López {Mariano Fernández-López Dblpcfxgidb}
+Managing Ontological Constraints | Yannis Kalfoglou {Yannis Kalfoglou Dblpdexgeah}; David Robertson {David Robertson Dblprxdsrobertson}
+PHYSICIAN is a Role Played by an Object, whereas SIGN is a Role Played by a Concept | Gilles Kassel {Gilles Kassel Dblphdxgifa}
+Some Issues on Ontology Integration | Helena Sofia Pinto {Helena Sofia Pinto Dblppxhelenasofiapinto}; Asunción Gómez-Pérez {Asunción Gómez-Pérez Dblpidxfdbc}; João P. Martins {João P. Martins Dblpiexfijc}
+Representing Capabilities of Problem Solving Methods | William R. Swartout {William R. Swartout Dblpjhxdiic}; Yolanda Gil {Yolanda Gil Dblpiixcgig}; Andre Valente {Andre Valente Dblphcxbajj}
+Integration of Knowledge in Synthesis Process | Hideaki Takeda {Hideaki Takeda Dblpchxeadeyb}; Akira Tsumaya {Akira Tsumaya Dblpafxgehg}; Tetsuo Tomiyama {Tetsuo Tomiyama Dblpcgxgada}
+Describing Problem Solving Methods Using Anytime Performance Profiles | Annette ten Teije {Annette ten Teije Dblpjgxdbde}; Frank van Harmelen {Frank van Harmelen Dblphxfrankvanharmelen}
+A Framework for Understanding and Classifying Ontology Applications | Michael Uschold {Michael Uschold Dblpijxgibh}; Robert Jasper {Robert Jasper Dblphhxcjif}
+An Experience with Ontology-based Agent Clustering | Pepijn R. S. Visser {Pepijn R. S. Visser Dblpbfxgbii}; Valentina A. M. Tamma {Valentina A. M. Tamma Dblpegxehdf}
+Constructing Domain Ontologies Based on Concept Drift Analysis | Takahira Yamaguchi {Takahira Yamaguchi Dblpdfxcadf}
+Ontologies for Symbolic Modeling in Practice? | Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}
+@session Organizers |
+@talk Organizing committee | V. Richard Benjamins {V. Richard Benjamins Dblpbcxggbc} [organizer]; B. Chandrasekaran {B. Chandrasekaran Dblpcxbchandrasekaran} [organizer]; Asunción Gómez-Pérez {Asunción Gómez-Pérez Dblpidxfdbc} [organizer]; Nicola Guarino {Nicola Guarino Dblpgfxghhi} [organizer]; Michael Uschold {Michael Uschold Dblpijxgibh} [organizer]

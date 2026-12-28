@@ -1,0 +1,37 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:anthony-b-maddox-dblpabxdchf, dblp: "01/3275"}
+  - {id: name:anupam-joshi-dblpjxanupamjoshi, dblp: "j/AnupamJoshi"}
+  - {id: name:britta-lenzmann-dblpjbxfbdb, dblp: "91/5131"}
+  - {id: name:ciara-byrne-dblpccxgjjg, dblp: "22/6996"}
+  - {id: name:claudia-v-goldman-dblpgfxfdh, dblp: "65/537"}
+  - {id: name:david-carmel-dblpfjxfgdg, dblp: "59/5636"}
+  - {id: name:gerhard-weiss-dblpahxcaff, dblp: "07/2055"}
+  - {id: name:ipke-wachsmuth-dblpwxipkewachsmuth, dblp: "w/IpkeWachsmuth"}
+  - {id: name:jeffrey-s-rosenschein-dblprxjeffreysrosenschein, dblp: "r/JeffreySRosenschein"}
+  - {id: name:kazuo-hiraki-dblpbfxgjc, dblp: "15/692"}
+  - {id: name:laurence-glicoes-dblphfxgebi, dblp: "75/6418"}
+  - {id: name:mahendra-sekaran-dblpaixbhid, dblp: "08/1783"}
+  - {id: name:maja-j-mataric-dblpdhxfcbg, dblp: "37/5216"}
+  - {id: name:michael-n-huhns-dblphxmichaelnhuhns, dblp: "h/MichaelNHuhns"}
+  - {id: name:pan-gu-dblpjdxbiab, dblp: "93/1801"}
+  - {id: name:peter-edwards-dblpexpedwards, dblp: "e/PEdwards"}
+  - {id: name:richard-staats-dblphhxfdce, dblp: "77/5324"}
+  - {id: name:robert-h-crites-dblpeixdffc, dblp: "48/3552"}
+  - {id: name:sandip-sen-dblpbjxbaae, dblp: "19/1004"}
+  - {id: name:shaul-markovitch-dblpmxshaulmarkovitch, dblp: "m/ShaulMarkovitch"}
+  - {id: name:takuya-ohko-dblpjjxehii, dblp: "99/4788"}
+  - {id: name:thomas-haynes-dblpbgxdcje, dblp: "16/3294"}
+  - {id: name:tuomas-sandholm-dblpsxtuomassandholm, dblp: "s/TuomasSandholm"}
+  - {id: name:yishay-mor-dblpaaxbhai, dblp: "00/1708"}
+  - {id: name:yuichiro-anzai-dblpgaxfhie, dblp: "60/5784"}

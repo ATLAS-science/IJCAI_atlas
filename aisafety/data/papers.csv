@@ -1,0 +1,105 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Understanding Bias in Datasets using Topological Data Analysis,Ramya Srinivasan; Ajay Chander,,,aisafety2019.txt
+1,2019,paper,Learning Modular Safe Policies in the Bandit Setting with Application to Adaptive Clinical Trials,Hossein Aboutalebi; Doina Precup; Tibor Schuster,,,aisafety2019.txt
+1,2019,paper,The Challenge of Imputation in Explainable Artificial Intelligence Models,Muhammad Aurangzeb Ahmad; Carly Eckert; Ankur Teredesai,,,aisafety2019.txt
+1,2019,paper,Requisite Variety in Ethical Utility Functions for AI Value Alignment,Nadisha-Marie Aliman; Leon Kester,,,aisafety2019.txt
+1,2019,paper,Adversarial Exploitation of Policy Imitation,Vahid Behzadan; William H. Hsu,,,aisafety2019.txt
+1,2019,paper,Watermarking of DRL Policies with Sequential Triggers,Vahid Behzadan; William H. Hsu,,,aisafety2019.txt
+1,2019,paper,Towards Empathic Deep Q-Learning,Bart Bussmann; Jacqueline Heinerman; Joel Lehman,,,aisafety2019.txt
+1,2019,paper,Modeling AGI Safety Frameworks with Causal Influence Diagrams,Tom Everitt; Ramana Kumar; Victoria Krakovna; Shane Legg,,,aisafety2019.txt
+1,2019,paper,A Framework for Safety Violation Identification and Assessment in Autonomous Driving,Lukas Heinzmann; Sina Shafaei; Mohd Hafeez Osman; Christoph Segler; Alois C. Knoll,,,aisafety2019.txt
+1,2019,paper,Managing Uncertainty of AI-based Perception for Autonomous Systems,Maximilian Henne; Adrian Schwaiger; Gereon Weiss,,,aisafety2019.txt
+1,2019,paper,Penalizing Side Effects using Stepwise Relative Reachability,Victoria Krakovna; Laurent Orseau; Miljan Martic; Shane Legg,,,aisafety2019.txt
+1,2019,paper,Metric Learning for Value Alignment,Andrea Loreggia; Nicholas Mattei; Francesca Rossi; K. Brent Venable,,,aisafety2019.txt
+1,2019,paper,Categorizing Wireheading in Partially Embedded Agents,Arushi Majha; Sayan Sarkar; Davide Zagami,,,aisafety2019.txt
+1,2019,paper,Detecting Spiky Corruption in Markov Decision Processes,Jason Mancuso; Tomasz Kisielewski; David Lindner; Alok Singh,,,aisafety2019.txt
+1,2019,paper,Towards a Framework for Safety Assurance of Autonomous Systems,John A. McDermid; Yan Jia; Ibrahim Habli,,,aisafety2019.txt
+1,2019,paper,On the Susceptibility of Deep Neural Networks to Natural Perturbations,Mesut Ozdag; Sunny Raj; Steven Lawrence Fernandes; Alvaro Velasquez; Laura Pullum; Sumit Kumar Jha,,,aisafety2019.txt
+1,2019,paper,The Glass Box Approach: Verifying Contextual Adherence to Values,Andrea Aler Tubella; Virginia Dignum,,,aisafety2019.txt
+1,2019,paper,Conservative Agency,Alexander Matt Turner; Dylan Hadfield-Menell; Prasad Tadepalli,,,aisafety2019.txt
+1,2019,paper,Slam the Brakes: Perceptions of Moral Decisions in Driving Dilemmas,Holly Wilson; Andreas Theodorou,,,aisafety2019.txt
+1,2019,paper,On the Importance of System Testing for Assuring Safety of AI Systems,Franz Wotawa,,,aisafety2019.txt
+1,2019,paper,Computational Strategies for the Trustworthy Pursuit and the Safe Modeling of Probabilistic Maintenance Commitments,Qi Zhang; Edmund H. Durfee; Satinder Singh,,,aisafety2019.txt
+1,2019,session,Organizers,,,,aisafety2019.txt
+1,2019,talk,Organizing committee,Huáscar Espinoza (organizer); Han Yu (organizer); Xiaowei Huang (organizer); Freddy Lécué (organizer); Cynthia Chen (organizer); José Hernández-Orallo (organizer); Seán Ó hÉigeartaigh (organizer); Richard Mallah (organizer),Organizers,,aisafety2019.txt
+2,2020,paper,A Comparison of Uncertainty Estimation Approaches in Deep Learning Components for Autonomous Vehicle Applications,Fabio Arnez; Huáscar Espinoza; Ansgar Radermacher; François Terrier,,,aisafety2020.txt
+2,2020,paper,Towards Safe and Reliable Robot Task Planning,Snehasis Banerjee,,,aisafety2020.txt
+2,2020,paper,DeepSmartFuzzer: Reward Guided Test Generation For Deep Learning,Samet Demir; Hasan Ferit Eniser; Alper Sen,,,aisafety2020.txt
+2,2020,paper,Safety Augmentation in Decision Trees,Sumanta Dey; Pallab Dasgupta; Briti Gangopadhyay,,,aisafety2020.txt
+2,2020,paper,Aligning with Heterogenous Preferences for Kidney Exchange,Rachel Freedman,,,aisafety2020.txt
+2,2020,paper,Choice Set Misspecification in Reward Inference,Rachel Freedman; Rohin Shah; Anca D. Dragan,,,aisafety2020.txt
+2,2020,paper,Robustness as Inherent Property of Datapoints,Catalin-Andrei Ilie; Marius Popescu; Alin Stefanescu,,,aisafety2020.txt
+2,2020,paper,Evolving Robust Neural Architectures to Defend from Adversarial Attacks,Shashank Kotyan; Danilo Vasconcellos Vargas,,,aisafety2020.txt
+2,2020,paper,Safety of Artificial Intelligence: A Collaborative Model,John A. McDermid; Yan Jia,,,aisafety2020.txt
+2,2020,paper,Bayesian Model for Trustworthiness Analysis of Deep Learning Classifiers,Andrey Morozov; Emil Valiev; Michael Beyer; Kai Ding; Lydia Gauerhof; Christoph Schorn,,,aisafety2020.txt
+2,2020,paper,Extracting Money from Causal Decision Theorists,Caspar Oesterheld; Vincent Conitzer,,,aisafety2020.txt
+2,2020,paper,Is Uncertainty Quantification in Deep Learning Sufficient for Out-of-Distribution Detection?,Adrian Schwaiger; Poulami Sinhamahapatra; Jens Gansloser; Karsten Roscher,,,aisafety2020.txt
+2,2020,paper,Increasing the Trustworthiness of Deep Neural Networks via Accuracy Monitoring,Zhihui Shao; Jianyi Yang; Shaolei Ren,,,aisafety2020.txt
+2,2020,paper,Ethically Compliant Planning in Moral Autonomous Systems,Justin Svegliato; Samer B. Nashed; Shlomo Zilberstein,,,aisafety2020.txt
+2,2020,paper,Error-Silenced Quantization: Bridging Robustness and Compactness,Zhicong Tang; Yinpeng Dong; Hang Su,,,aisafety2020.txt
+2,2020,paper,Understanding the One Pixel Attack: Propagation Maps and Locality Analysis,Danilo Vasconcellos Vargas; Jiawei Su,,,aisafety2020.txt
+2,2020,session,Organizers,,,,aisafety2020.txt
+2,2020,talk,Organizing committee,Huáscar Espinoza (organizer); John A. McDermid (organizer); Xiaowei Huang (organizer); Mauricio Castillo-Effen (organizer); Xin Cynthia Chen (organizer); José Hernández-Orallo (organizer); Seán Ó hÉigeartaigh (organizer); Richard Mallah (organizer),Organizers,,aisafety2020.txt
+3,2021,paper,Epistemic Defenses against Scientific and Empirical Adversarial AI Attacks,Nadisha-Marie Aliman; Leon Kester,,,aisafety2021.txt
+3,2021,paper,Towards Robust Perception Using Topological Invariants,Romie Banerjee; Feng Liu; Pei Ke,,,aisafety2021.txt
+3,2021,paper,Socio-technical co-Design for Accountable Autonomous Software,Ayan Banerjee; Imane Lamrani; Katina Michael; Diana M. Bowman; Sandeep K. S. Gupta,,,aisafety2021.txt
+3,2021,paper,Artificial Intelligence for Future Skies: On-going Standardization Activities to Build the Next Certification/Approval Framework for Airborne and Ground Aeronautic Products,Christophe Gabreau; Béatrice Pesquet-Popescu; Fateh Kaakai; Baptiste Lefèvre,,,aisafety2021.txt
+3,2021,paper,Towards a Safety Case for Hardware Fault Tolerance in Convolutional Neural Networks Using Activation Range Supervision,Florian Geissler; Syed Sha Qutub; Sayanta Roychowdhury; Ali Asgari Khoshouyeh; Yang Peng; Akash Dhamasia; Ralf Graefe; Karthik Pattabiraman; Michael Paulitsch,,,aisafety2021.txt
+3,2021,paper,An Adversarial Attacker for Neural Networks in Regression Problems,Kavya Gupta; Jean-Christophe Pesquet; Béatrice Pesquet-Popescu; Fateh Kaakai; Fragkiskos D. Malliaros,,,aisafety2021.txt
+3,2021,paper,Coyote: A Dataset of Challenging Scenarios in Visual Perception for Autonomous Vehicles,Suruchi Gupta; Ihsan Ullah; Michael Madden,,,aisafety2021.txt
+3,2021,paper,Domain Shifts in Reinforcement Learning: Identifying Disturbances in Environments,Tom Haider; Felippe Schmoeller Roza; Dirk Eilers; Karsten Roscher; Stephan Günnemann,,,aisafety2021.txt
+3,2021,paper,Measuring Ensemble Diversity and Its Effects on Model Robustness,Lena Heidemann; Adrian Schwaiger; Karsten Roscher,,,aisafety2021.txt
+3,2021,paper,Impossibility of Unambiguous Communication as a Source of Failure in AI Systems,William J. Howe; Roman Yampolskiy,,,aisafety2021.txt
+3,2021,paper,Using Complementary Risk Acceptance Criteria to Structure Assurance Cases for Safety-Critical AI Components,Michael Klaes; Rasmus Adler; Lisa Jöckel; Janek Groß; Jan Reich,,,aisafety2021.txt
+3,2021,paper,Deep Neural Network Loses Attention to Adversarial Images,Shashank Kotyan; Danilo Vasconcellos Vargas,,,aisafety2021.txt
+3,2021,paper,A Mixed Integer Programming Approach for Verifying Properties of Binarized Neural Networks,Christopher Lazarus; Mykel J. Kochenderfer,,,aisafety2021.txt
+3,2021,paper,Chess as a Testing Grounds for the Oracle Approach to AI Safety,James D. Miller; Roman Yampolskiy; Olle Häggström; Stuart Armstrong,,,aisafety2021.txt
+3,2021,paper,Uncontrollability of Artificial Intelligence,Roman Yampolskiy,,,aisafety2021.txt
+3,2021,paper,On the Differences between Human and Machine Intelligence,Roman Yampolskiy,,,aisafety2021.txt
+3,2021,paper,Applying Strategic Reasoning for Accountability Ascription in Multiagent Teams,Vahid Yazdanpanah; Sebastian Stein; Enrico H. Gerding; Nicholas R. Jennings,,,aisafety2021.txt
+3,2021,paper,Assessing the Reliability of Deep Learning Classifiers Through Robustness Evaluation and Operational Profiles,Xingyu Zhao; Wei Huang; Alec Banks; Victoria Cox; David Flynn; Sven Schewe; Xiaowei Huang,,,aisafety2021.txt
+3,2021,session,Organizers,,,,aisafety2021.txt
+3,2021,talk,Organizing committee,Huáscar Espinoza (organizer); John A. McDermid (organizer); Xiaowei Huang (organizer); Mauricio Castillo-Effen (organizer); Xin Cynthia Chen (organizer); José Hernández-Orallo (organizer); Seán Ó hÉigeartaigh (organizer); Richard Mallah (organizer); Gabriel Pedroza (organizer),Organizers,,aisafety2021.txt
+4,2022,paper,Let it RAIN for Social Good,Mattias Brännström; Andreas Theodorou; Virginia Dignum,,,aisafety2022.txt
+4,2022,paper,Assessing Demographic Bias Transfer from Dataset to Model: A Case Study in Facial Expression Recognition,Iris Dominguez-Catena; Daniel Paternain; Mikel Galar,,,aisafety2022.txt
+4,2022,paper,Revisiting the Evaluation of Deep Neural Networks for Pedestrian Detection,Patrick Feifel; Benedikt Franke; Arne P. Raulf; Friedhelm Schwenker; Frank Bonarens; Frank Köster,,,aisafety2022.txt
+4,2022,paper,Exploring Diversity in Neural Architectures for Safety,Michal Filipiuk; Vasu Singh,,,aisafety2022.txt
+4,2022,paper,CAISAR: A platform for Characterizing Artificial Intelligence Safety and Robustness,Julien Girard-Satabin; Michele Alberti; François Bobot; Zakaria Chihani; Augustin Lemesle,,,aisafety2022.txt
+4,2022,paper,Increasingly Autonomous CPS: Taming Emerging Behaviors from an Architectural Perspective,Jérôme Hugues; Daniela Cancila,,,aisafety2022.txt
+4,2022,paper,Privacy Safe Representation Learning via Frequency Filtering Encoder,Jonghu Jeong; Minyong Cho; Philipp Benz; Jinwoo Hwang; Jeewook Kim; Seungkwan Lee; Taehoon Kim,,,aisafety2022.txt
+4,2022,paper,Constrained Policy Optimization for Controlled Contextual Bandit Exploration,Mohammad Kachuee; Sungjin Lee,,,aisafety2022.txt
+4,2022,paper,Benchmarking and deeper analysis of adversarial patch attack on object detectors,Pol Labarbarie; Adrien Chan-Hon-Tong; Stéphane Herbin; Milad Leyli-Abadi,,,aisafety2022.txt
+4,2022,paper,Leveraging generative models to characterize the failure conditions of image classifiers,Adrien Le-Coz; Stéphane Herbin; Faouzi Adjed,,,aisafety2022.txt
+4,2022,paper,Accountability and Responsibility of Artificial Intelligence Decision-making Models in Indian Policy Landscape,Palak Malhotra; Amita Misra,,,aisafety2022.txt
+4,2022,paper,Feasibility of Inconspicuous GAN-generated Adversarial Patches against Object Detection,Svetlana Pavlitskaya; Bianca-Marina Codau; J. Marius Zöllner,,,aisafety2022.txt
+4,2022,paper,A Hierarchical HAZOP-Like Safety Analysis for Learning-Enabled Systems,Yi Qi; Philippa Ryan Conmy; Wei Huang; Xingyu Zhao; Xiaowei Huang,,,aisafety2022.txt
+4,2022,paper,Safety-aware Active Learning with Perceptual Ambiguity and Criticality Assessment,Prajit T. Rajendran; Guillaume Ollier; Huáscar Espinoza; Morayo Adedjouma; Agnès Delaborde; Chokri Mraidha,,,aisafety2022.txt
+4,2022,paper,Improvement of Rejection for AI Safety through Loss-Based Monitoring,Daniel Scholz; Florian Hauer; Klaus Knobloch; Christian Mayr,,,aisafety2022.txt
+4,2022,paper,Understanding Adversarial Examples Through Deep Neural Network's Classification Boundary and Uncertainty Regions,Juan Shu; Bowei Xi; Charles A. Kamhoua,,,aisafety2022.txt
+4,2022,paper,Utilizing Class Separation Distance for the Evaluation of Corruption Robustness of Machine Learning Classifiers,Georg Siedel; Silvia Vock; Andrey Morozov; Stefan Voß,,,aisafety2022.txt
+4,2022,paper,The impact of averaging logits over probabilities on ensembles of neural networks,Cedrique Rovile Njieutcheu Tassi; Jakob Gawlikowski; Auliya Unnisa Fitri; Rudolph Triebel,,,aisafety2022.txt
+4,2022,paper,A causal perspective on AI deception in games,Francis Rhys Ward; Francesco Belardinelli; Francesca Toni,,,aisafety2022.txt
+4,2022,session,Organizers,,,,aisafety2022.txt
+4,2022,talk,Organizing committee,Gabriel Pedroza (organizer); Xin Cynthia Chen (organizer); José Hernández-Orallo (organizer); Xiaowei Huang (organizer); Huáscar Espinoza (organizer); Richard Mallah (organizer); John A. McDermid (organizer); Mauricio Castillo-Effen (organizer),Organizers,,aisafety2022.txt
+5,2023,paper,Weight-based Semantic Testing Approach for Deep Neural Networks,Amany Alshareef; Nicolas Berthier; Sven Schewe; Xiaowei Huang,,,aisafety2023.txt
+5,2023,paper,Empirical Optimal Risk to Quantify Model Trustworthiness for Failure Detection,Shuang Ao; Stefan Rueger; Advaith Siddharthan,,,aisafety2023.txt
+5,2023,paper,An open source perspective on AI and alignment with the EU AI Act,Diego Calanzone; Andrea Coppari; Riccardo Tedoldi; Giulia Olivato; Carlo Casonato,,,aisafety2023.txt
+5,2023,paper,Diffusion Denoised Smoothing for Certified and Adversarial Robust Out Of Distribution,Nicola Franco; Daniel Korth; Jeanette Miriam Lorenz; Karsten Roscher; Stephan Günnemann,,,aisafety2023.txt
+5,2023,paper,AI for Safety: How to use Explainable Machine Learning Approaches for Safety Analyses,Iwo Kurzidem; Simon Burton; Philipp Schleiss,,,aisafety2023.txt
+5,2023,paper,Distribution-restrained Softmax Loss for the Model Robustness,Chen Li; Hao Wang; Jinzhe Jiang; Xin Zhang; Yaqian Zhao; Weifeng Gong,,,aisafety2023.txt
+5,2023,paper,Fear Field: Adaptive constraints for safe environment transitions in Shielded Reinforcement Learning,Haritz Odriozola-Olalde; Nestor Arana-Arexolaleiba; Maider Zamalloa; Jon Perez-Cerrolaza; Jokin Arozamena-Rodríguez,,,aisafety2023.txt
+5,2023,paper,Unsupervised Unknown Unknown Detection in Active Learning,Prajit T. Rajendran; Huáscar Espinoza; Agnès Delaborde; Chokri Mraidha,,,aisafety2023.txt
+5,2023,paper,PerCBA: Persistent Clean-label Backdoor Attacks on Semi-Supervised Graph Node Classification,Xiao Yang; Gaolei Li; Chaofeng Zhang; Meng Han; Wu Yang,,,aisafety2023.txt
+5,2023,paper,Risk-sensitive Actor-free Policy via Convex Optimisation,Ruoqi Zhang; Jens Sjölund,,,aisafety2023.txt
+5,2023,session,Organizers,,,,aisafety2023.txt
+5,2023,talk,Organizing committee,Gabriel Pedroza (organizer); Xiaowei Huang (organizer); Xin Cynthia Chen (organizer); Andreas Theodorou (organizer); Huáscar Espinoza (organizer); Nikolaos Matragkas (organizer); José Hernández-Orallo (organizer); Mauricio Castillo-Effen (organizer); Richard Mallah (organizer); John A. McDermid (organizer); David M. Bossens (organizer); Bettina Könighofer (organizer); Sebastian Tschiatschek (organizer); Anqi Liu (organizer),Organizers,,aisafety2023.txt
+6,2024,paper,Low-Latency Privacy-Preserving Deep Learning Design via Secure MPC,Ke Lin; Yasir Glani; Ping Luo,,,aisafety2024.txt
+6,2024,paper,Hyper-parameter Tuning for Adversarially Robust Models,Pedro Mendes; Paolo Romano; David Garlan,,,aisafety2024.txt
+6,2024,paper,Detecting out-of-distribution text using topological features of transformer-based language models,Andres Pollano; Anupam Chaudhuri; Anj Simmons,,,aisafety2024.txt
+6,2024,paper,Global Clipper: Enhancing Safety and Reliability of Transformer-based Object Detection Models,Syed Sha Qutub; Michael Paulitsch; Karthik Pattabiraman; Korbinian Hagn; Fabian Oboril; Cornelius Bürkle; Kay-Ulrich Scholl; Gereon Hinz; Alois C. Knoll,,,aisafety2024.txt
+6,2024,paper,ReLESS: A Framework for Assessing Safety in Deep Learning Systems,Anita Raja; Nan Jia; Raffi Khatchadourian,,,aisafety2024.txt
+6,2024,paper,The Impact of Prompts on Zero-Shot Detection of AI-Generated Text,Kouichi Sakurai; Kaito Taguchi; Yujie Gu,,,aisafety2024.txt
+6,2024,paper,Neural Vicinal Risk Minimization: Noise-robust Distillation for Noisy Labels,Hyounguk Shon; Seunghee Koh; Yunho Jeon; Junmo Kim,,,aisafety2024.txt
+6,2024,paper,Enhancing Autonomous Vehicle Safety through N-version Machine Learning Systems,Qiang Wen; Júlio Mendonça; Fumio Machida; Marcus Völp,,,aisafety2024.txt
+6,2024,session,Organizers,,,,aisafety2024.txt
+6,2024,talk,Organizing committee,Gabriel Pedroza (organizer); Xiaowei Huang (organizer); Xin Cynthia Chen (organizer); Fabio Arnez (organizer); Huáscar Espinoza (organizer); José Hernández-Orallo (organizer); Mauricio Castillo-Effen (organizer); Richard Mallah (organizer); John A. McDermid (organizer); Andreas Theodorou (organizer),Organizers,,aisafety2024.txt

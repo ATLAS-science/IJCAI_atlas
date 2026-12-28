@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adrien-coulet-dblpicxefbd, dblp: "82/4513"}
+  - {id: name:anita-burgun-dblpbaxbadj, dblp: "10/1039"}
+  - {id: name:ashwin-srinivasan-dblphfxgjdayb, dblp: "75/6930-1"}
+  - {id: name:bartholomaus-wloka-dblpgfxijdg, dblp: "65/8936"}
+  - {id: name:camille-saran-dblpdcfxfdjd, dblp: "325/5393"}
+  - {id: name:erkko-lehtonen-dblpbjxdegb, dblp: "19/3461"}
+  - {id: name:esteban-marquer-dblpcgdxceab, dblp: "263/2401"}
+  - {id: name:fadi-badra-dblpfhxgdhi, dblp: "57/6378"}
+  - {id: name:gautam-shroff-dblpfexdcgf, dblp: "54/3265"}
+  - {id: name:gilles-richard-dblpeexbccb, dblp: "44/1221"}
+  - {id: name:henri-prade-dblppxhenriprade, dblp: "p/HenriPrade"}
+  - {id: name:kevin-chan-dblpfbxbcai, dblp: "51/1208"}
+  - {id: name:liyan-wang-dblpiaxeeaf, dblp: "80/4405"}
+  - {id: name:lovekesh-vig-dblpbgxeffj, dblp: "16/4559"}
+  - {id: name:marie-jeanne-lesot-dblpbaxcagd, dblp: "10/2063"}
+  - {id: name:miguel-couceiro-dblpjaxdjga, dblp: "90/3960"}
+  - {id: name:nicolas-garcelon-dblpcfxhdag, dblp: "25/7306"}
+  - {id: name:pierre-alexandre-murena-dblpbijxegab, dblp: "189/4601"}
+  - {id: name:safa-alsaidi-dblpcjjxbfie, dblp: "299/1584"}
+  - {id: name:shane-p-kaszefski-yaschuk-dblpdcfxffci, dblp: "325/5528"}
+  - {id: name:shrey-pandit-dblpchaxjdfa, dblp: "270/9350"}
+  - {id: name:sophie-quennelle-dblpcjixbhfd, dblp: "298/1753"}
+  - {id: name:stergos-d-afantenos-dblpdexdcib, dblp: "34/3281"}
+  - {id: name:suryani-lim-dblpdbxhgh, dblp: "31/767"}
+  - {id: name:thomas-barbero-dblpdfhxeeje, dblp: "357/4494"}
+  - {id: name:yves-lepage-dblpfbxbda, dblp: "51/130"}

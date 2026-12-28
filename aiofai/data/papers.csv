@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,session,Organizers,,,,aiofai2021.txt
+1,2021,talk,Organizing committee,Esma Aïmeur (organizer); Nicolás E. Díaz Ferreyra (organizer); Hicham Hage (organizer),Organizers,,aiofai2021.txt
+2,2022,paper,Supposedly Fair Classification Systems and Their Impacts,Mackenzie Jorgensen; Elizabeth Black; Natalia Criado; Jose M. Such,,,aiofai2022.txt
+2,2022,paper,A Game for Crowdsourcing Adversarial Examples for False Information Detection,Ján Cegin; Jakub Simko; Peter Brusilovsky,,,aiofai2022.txt
+2,2022,paper,Towards Enhanced Privacy-Preserving Nudges,Rim Ben Salem; Esma Aïmeur; Hicham Hage,,,aiofai2022.txt
+2,2022,paper,Utilising Assessment List for Trustworthy AI: Three Areas of Improvement,Adrian Gavornik; Juraj Podrouzek; Matús Mesarcík; Sara Solarova; Stefan Oresko; Mária Bieliková,,,aiofai2022.txt
+2,2022,paper,Good AI for Good: How AI Strategies of the Nordic Countries Address the Sustainable Development Goals,Andreas Theodorou; Juan Carlos Nieves; Virginia Dignum,,,aiofai2022.txt
+2,2022,paper,Acquiring Knowledge Using Crowdsourcing and AI: Participatory Budget and Related Risks,Lukasz Przysucha,,,aiofai2022.txt
+2,2022,session,Organizers,,,,aiofai2022.txt
+2,2022,talk,Organizing committee,Esma Aïmeur (organizer); Nicolás E. Díaz Ferreyra (organizer); Hicham Hage (organizer),Organizers,,aiofai2022.txt
+3,2023,paper,From Hype to Reality: Transformer-Based Models for Fake News Detection Performance and Robustness Revealed,Dorsaf Sallami; Ahmed Gueddiche; Esma Aïmeur,,,aiofai2023.txt
+3,2023,paper,Disincentivizing Polarization in Social Networks,Christian Borgs; Jennifer T. Chayes; Christian Ikeokwu; Ellen Vitercik,,,aiofai2023.txt
+3,2023,paper,On the Importance to Study Fringe Social Networks and Their Impending Use of GenAI to Promote Mal-Info: Gab as a Case Study,Florian Barbaro; Andy Skumanich,,,aiofai2023.txt
+3,2023,paper,"AI in Healthcare: Impacts, Risks and Regulation to Mitigate Adverse Impacts",Retno Larasati,,,aiofai2023.txt
+3,2023,paper,A GPT-based Practical Architecture for Conversational Human Digital Twins,Shahan Mehtab Iqbal; Matias Volonte; Bart P. Knijnenburg; Nina C. Hubig,,,aiofai2023.txt
+3,2023,paper,The Role of AI in the Misinformation Ecosystem: Virtuous or Vicious?,Claudia Baptista Claros; Kimiz Dalkir,,,aiofai2023.txt
+3,2023,session,Organizers,,,,aiofai2023.txt
+3,2023,talk,Organizing committee,Esma Aïmeur (organizer); Nicolás E. Díaz Ferreyra (organizer),Organizers,,aiofai2023.txt

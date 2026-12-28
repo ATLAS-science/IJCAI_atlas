@@ -1,0 +1,13 @@
+# CAID 2017, held with IJCAI 2017
+# source: https://ceur-ws.org/Vol-2099 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Modeling Spatial Auditory Attention: Handling Equiprobable Attended Locations | Jaelle Scheuerman {Jaelle Scheuerman Dblpcaexdabe}; K. Brent Venable {K. Brent Venable Dblpvxkristenbrentvenable}; Maxwell T. Anderson {Maxwell T. Anderson Dblpcaexgcbh}; Edward J. Golob {Edward J. Golob Dblpbfhxfhae}
+Approaches to Embed Bio-inspired Computational Algorithms in Educational and Serious Games | Michela Ponticorvo {Michela Ponticorvo Dblpddxchch}; Angelo Rega {Angelo Rega Dblpbaxejhd}; Andrea Di Ferdinando {Andrea Di Ferdinando Dblphcxbdba}; Davide Marocco {Davide Marocco Dblpijxhhj}; Orazio Miglino {Orazio Miglino Dblpajxgfdi}
+Estimating Position of Bio-Electric Potential Dataset as A Natural Sensor using Time Series Approach | Imam Tahyudin {Imam Tahyudin Dblpbcfxcdeh}; Hidetaka Nambo {Hidetaka Nambo Dblpgfxfafb}
+Towards A Dual Process Approach to Computational Explanationon in Human-Robot Socia Interaction | Agnese Augello {Agnese Augello Dblpacxfjig}; Ignazio Infantino {Ignazio Infantino Dblphcxgcg}; Antonio Lieto {Antonio Lieto Dblpjaxbabag}; Umberto Maniscalco {Umberto Maniscalco Dblpjbxbgch}; Giovanni Pilato {Giovanni Pilato Dblpefxeeji}; Filippo Vella {Filippo Vella Dblpdaxghga}
+Knowledge Explication: Current Situation and Future Prospects | Satoshi Nishimura {Satoshi Nishimura Dblpjixfidi}; Ken Fukuda {Ken Fukuda Dblpidxfaaj}; Takuichi Nishimura {Takuichi Nishimura Dblpdjxdfh}
+Designing with Citizens: Challenges and Evaluation Methods for Crowd-sourced Urban Layouts | Johannes Müller {Johannes Müller Dblpifxgdig}; Hangxin Lu {Hangxin Lu Dblpcbjxgfdg}
+Towards an Information-Theoretic Framework for Quantifying Wayfinding Information in Virtual Environments | Rohit Kumar Dubey {Rohit Kumar Dubey Dblpcbjxgdgj}; Mubbasir Kapadia {Mubbasir Kapadia Dblpaixejed}; Tyler Thrash {Tyler Thrash Dblpbedxjfbi}; Victor R. Schinazi {Victor R. Schinazi Dblpgjxbbebi}; Christoph Hölscher {Christoph Hölscher Dblpjdxfbbj}
+Natural Emotions as Evidence of Continuous Assessment of Values, Threats and Opportunities in Humans, and Implementation of These Processes in Robots and Other Machines | Jean-Daniel Dessimoz {Jean-Daniel Dessimoz Dblpjfxfgec}
+@session Organizers |
+@talk Organizing committee | Mehul Bhatt {Mehul Bhatt Dblpdixgicj} [organizer]; Antonio Lieto {Antonio Lieto Dblpjaxbabag} [organizer]

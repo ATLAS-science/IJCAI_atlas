@@ -1,0 +1,26 @@
+# AISafety 2019, held with IJCAI 2019
+# source: https://ceur-ws.org/Vol-2419 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Understanding Bias in Datasets using Topological Data Analysis | Ramya Srinivasan {Ramya Srinivasan Dblpgaxbabbdyc}; Ajay Chander {Ajay Chander Dblpagxfjbc}
+Learning Modular Safe Policies in the Bandit Setting with Application to Adaptive Clinical Trials | Hossein Aboutalebi {Hossein Aboutalebi Dblpcbixhcee}; Doina Precup {Doina Precup Dblppxdoinaprecup}; Tibor Schuster {Tibor Schuster Dblpcdhxfehc}
+The Challenge of Imputation in Explainable Artificial Intelligence Models | Muhammad Aurangzeb Ahmad {Muhammad Aurangzeb Ahmad Dblpbgxhfga}; Carly Eckert {Carly Eckert Dblpcbixhbai}; Ankur Teredesai {Ankur Teredesai Dblptxankurteredesai}
+Requisite Variety in Ethical Utility Functions for AI Value Alignment | Nadisha-Marie Aliman {Nadisha-Marie Aliman Dblpcaexcfci}; Leon Kester {Leon Kester Dblpiexbcab}
+Adversarial Exploitation of Policy Imitation | Vahid Behzadan {Vahid Behzadan Dblpbhcxchbf}; William H. Hsu {William H. Hsu Dblpcbxbade}
+Watermarking of DRL Policies with Sequential Triggers | Vahid Behzadan {Vahid Behzadan Dblpbhcxchbf}; William H. Hsu {William H. Hsu Dblpcbxbade}
+Towards Empathic Deep Q-Learning | Bart Bussmann {Bart Bussmann Dblpcdfxbgfj}; Jacqueline Heinerman {Jacqueline Heinerman Dblpbfhxbedc}; Joel Lehman {Joel Lehman Dblpehxicif}
+Modeling AGI Safety Frameworks with Causal Influence Diagrams | Tom Everitt {Tom Everitt Dblpbfbxecfj}; Ramana Kumar {Ramana Kumar Dblpdaxidcb}; Victoria Krakovna {Victoria Krakovna Dblpbjbxfjid}; Shane Legg {Shane Legg Dblpdgxfhdj}
+A Framework for Safety Violation Identification and Assessment in Autonomous Driving | Lukas Heinzmann {Lukas Heinzmann Dblpcegxcbfi}; Sina Shafaei {Sina Shafaei Dblpbjexdead}; Mohd Hafeez Osman {Mohd Hafeez Osman Dblpbdgxcafa}; Christoph Segler {Christoph Segler Dblpcaixhbjf}; Alois C. Knoll {Alois C. Knoll Dblpkxaloisknoll}
+Managing Uncertainty of AI-based Perception for Autonomous Systems | Maximilian Henne {Maximilian Henne Dblpcegxccif}; Adrian Schwaiger {Adrian Schwaiger Dblpcegxccbc}; Gereon Weiss {Gereon Weiss Dblpfbxbhei}
+Penalizing Side Effects using Stepwise Relative Reachability | Victoria Krakovna {Victoria Krakovna Dblpbjbxfjid}; Laurent Orseau {Laurent Orseau Dblphjxbaea}; Miljan Martic {Miljan Martic Dblpcajxeiif}; Shane Legg {Shane Legg Dblpdgxfhdj}
+Metric Learning for Value Alignment | Andrea Loreggia {Andrea Loreggia Dblpbchxhddc}; Nicholas Mattei {Nicholas Mattei Dblpfexhbbf}; Francesca Rossi {Francesca Rossi Dblprxfrancescarossi}; K. Brent Venable {K. Brent Venable Dblpvxkristenbrentvenable}
+Categorizing Wireheading in Partially Embedded Agents | Arushi Majha {Arushi Majha Dblpcedxddgi}; Sayan Sarkar {Sayan Sarkar Dblpcedxdafh}; Davide Zagami {Davide Zagami Dblpcedxdafg}
+Detecting Spiky Corruption in Markov Decision Processes | Jason Mancuso {Jason Mancuso Dblpccixhiee}; Tomasz Kisielewski {Tomasz Kisielewski Dblpceexcecg}; David Lindner {David Lindner Dblpcdixajib}; Alok Singh {Alok Singh Dblpabxbheeyg}
+Towards a Framework for Safety Assurance of Autonomous Systems | John A. McDermid {John A. McDermid Dblpaexbhhh}; Yan Jia {Yan Jia Dblpcdaxdcgcyi}; Ibrahim Habli {Ibrahim Habli Dblpjixfhf}
+On the Susceptibility of Deep Neural Networks to Natural Perturbations | Mesut Ozdag {Mesut Ozdag Dblpcegxccca}; Sunny Raj {Sunny Raj Dblpcabxaicg}; Steven Lawrence Fernandes {Steven Lawrence Fernandes Dblpbjixhgif}; Alvaro Velasquez {Alvaro Velasquez Dblpbfbxgchf}; Laura Pullum {Laura Pullum Dblpjexbaiab}; Sumit Kumar Jha {Sumit Kumar Jha Dblpafxfaegyb}
+The Glass Box Approach: Verifying Contextual Adherence to Values | Andrea Aler Tubella {Andrea Aler Tubella Dblpbjixbdae}; Virginia Dignum {Virginia Dignum Dblpdxvdignum}
+Conservative Agency | Alexander Matt Turner {Alexander Matt Turner Dblpcdgxgcfd}; Dylan Hadfield-Menell {Dylan Hadfield-Menell Dblpbdfxiddc}; Prasad Tadepalli {Prasad Tadepalli Dblpecxedhf}
+Slam the Brakes: Perceptions of Moral Decisions in Driving Dilemmas | Holly Wilson {Holly Wilson Dblpcegxcbej}; Andreas Theodorou {Andreas Theodorou Dblpcabxjegf}
+On the Importance of System Testing for Assuring Safety of AI Systems | Franz Wotawa {Franz Wotawa Dblpwxfranzwotawa}
+Computational Strategies for the Trustworthy Pursuit and the Safe Modeling of Probabilistic Maintenance Commitments | Qi Zhang {Qi Zhang Dblpfcxdcdydi}; Edmund H. Durfee {Edmund H. Durfee Dblpdxehdurfee}; Satinder Singh {Satinder Singh Dblpajxdafi}
+@session Organizers |
+@talk Organizing committee | Huáscar Espinoza {Huáscar Espinoza Dblpaexejdb} [organizer]; Han Yu {Han Yu Dblpdfxbajgyb} [organizer]; Xiaowei Huang {Xiaowei Huang Dblpgaxfebeyb} [organizer]; Freddy Lécué {Freddy Lécué Dblpacxdgfh} [organizer]; Cynthia Chen {Cynthia Chen Dblpfbxicec} [organizer]; José Hernández-Orallo {José Hernández-Orallo Dblphxjosehernandezorallo} [organizer]; Seán Ó hÉigeartaigh {Seán Ó hÉigeartaigh Dblpbeixhcad} [organizer]; Richard Mallah {Richard Mallah Dblpcegxcbbb} [organizer]

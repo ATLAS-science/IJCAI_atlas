@@ -1,0 +1,9 @@
+# AI4Function 2021, held with IJCAI 2021
+# source: https://ceur-ws.org/Vol-2926 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+An Ontology-Based Coaching Solution for Increasing Self-Awareness of Own Functional Status | Mauro Dragoni {Mauro Dragoni Dblphaxdje}; Tania Bailoni {Tania Bailoni Dblpbiixbaeh}; Jean-Claude Martin {Jean-Claude Martin Dblpfdxgbid}; Helena Lindgren {Helena Lindgren Dblpjhxbhjc}; Esteban Guerrero Rosero {Esteban Guerrero Rosero Dblpgixicic}
+AnyNets: Adaptive Deep Neural Networks for Medical Data with Missing Values | Maria Kalweit {Maria Kalweit Dblpcjjxfidh}; Gabriel Kalweit {Gabriel Kalweit Dblpcaixajjb}; Joschka Boedecker {Joschka Boedecker Dblpiexfefh}
+Extracting Body Function from Clinical Text | Guy Divita {Guy Divita Dblpcdxhdeb}; Jessica Lo {Jessica Lo Dblpiexgbgj}; Chunxiao Zhou {Chunxiao Zhou Dblpacxfhef}; Kathleen Coale {Kathleen Coale Dblpcjjxffgi}; Elizabeth Rasch {Elizabeth Rasch Dblpcbbxedgj}
+Natural Language Processing Tool for Extraction of Patient-reported Outcomes from a National Multi-EHR Registry | Marie Humbert-Droz {Marie Humbert-Droz Dblpcjixeafg}; Zara Izadi {Zara Izadi Dblpcjjxfhdh}; Gabriela Schmajuk {Gabriela Schmajuk Dblpcdcxfiha}; Jinoos Yazdany {Jinoos Yazdany Dblpcdcxfjdf}; Suzanne Tamang {Suzanne Tamang Dblpacxcchi}
+@session Organizers |
+@talk Organizing committee | Denis Newman-Griffis {Denis Newman-Griffis Dblpcaaxiiaa} [organizer]; Bart Desmet {Bart Desmet Dblpaaxibfg} [organizer]; Ayah Zirikly {Ayah Zirikly Dblpbdaxgebj} [organizer]; Suzanne Tamang {Suzanne Tamang Dblpacxcchi} [organizer]; Hongfang Liu {Hongfang Liu Dblpjcxceah} [organizer]

@@ -1,0 +1,71 @@
+# IJCAI 1971
+# source: https://dblp.org/db/conf/ijcai/ (dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# source: https://www.ijcai.org/proceedings/1971 (the contents page with the sections, read 2026-12-28)
+# GAP: no sessions (the proceedings list the papers only).
+# GAP: no session chairs.
+An Accommodating Edge Follower | Karl K. Pingle {Karl K. Pingle Dblpjaxddca}; Jay M. Tenenbaum {Jay M. Tenenbaum Dblpibxghd}
+Mathematical Models for Automatic Line Detection | Arnold K. Griffith {Arnold K. Griffith Dblpgjxbff}
+Heuristic Algorithms for Automated Space Planning | Charles M. Eastman {Charles M. Eastman Dblpexcharlesmeastman}
+A Heuristic Programming Study of Theory Formation in Science | Bruce G. Buchanan {Bruce G. Buchanan Dblpbxbgbuchanan}; Edward A. Feigenbaum {Edward A. Feigenbaum Dblpfxedwardafeigenbaum}; Joshua Lederberg {Joshua Lederberg Dblphcxhaah}
+Collective Behaviour of Automata and the Problems of Stable Local Control of a Large-scale System | Vadim L. Stefanuk {Vadim L. Stefanuk Dblpcgxgjh}
+Challenge to Artificial Intelligence: Programming Problems to be Solved | Jean E. Sammet {Jean E. Sammet Dblpbexfddb}
+Grid Coding: A Preprocessing Technique for Robot and Machine Vision | Peter M. Will {Peter M. Will Dblpecxdaeg}; Keith S. Pennington {Keith S. Pennington Dblpdbxbjib}
+Extraction of the Line Drawings of 3-Dimensional Objects by Sequential Illumination From Several Directions | Yoshiaki Shirai {Yoshiaki Shirai Dblpcexdjff}; Saburo Tsuji {Saburo Tsuji Dblpffxgbgc}
+Recognition of polyhedrons with a range finder | Yoshiaki Shirai {Yoshiaki Shirai Dblpcexdjff}; Motoi Suwa {Motoi Suwa Dblpafxbffe}
+Aspects of the Detection of Scene Congruence | Martin A. Fischler {Martin A. Fischler Dblpabxjji}
+Information Processing Using a Model of Associative Memory | Kaoru Nakano {Kaoru Nakano Dblpecxbcib}; Jin-ichi Nagumo {Jin-ichi Nagumo Dblpiaxeigd}
+An Associative Memory for Auditory Recall | Richard J. Reid {Richard J. Reid Dblpigxdffa}
+The Model of Human Visual Long-Term Memory with Ability for Generalization | Rada M. Granovskaya {Rada M. Granovskaya Dblpbcxgjeg}
+The Model of Human Short-term Memory | I. J. Bereznaya {I. J. Bereznaya Dblpjbxgfhg}; Rada M. Granovskaya {Rada M. Granovskaya Dblpbcxgjeg}
+Transformations and Somatotopy in Perceiving Systems | Michael A. Arbib {Michael A. Arbib Dblpbexgihi}
+The Evolutionay Process of Randomly Growing Mutated Digital Structures as a Model of Evolution of the First Living Organisms | Konrad R. Fialkowski {Konrad R. Fialkowski Dblpgjxeecc}
+A Programming Tool for Management of a Predicate-Calculus-Oriented Data Base | Erik Sandewall {Erik Sandewall Dblpsxeriksandewall}
+Procedural Embedding of knowledge in Planner | Carl Hewitt {Carl Hewitt Dblphxcarlhewitt}
+System Support for the Stanford Hand-Eye System | Jerome A. Feldman {Jerome A. Feldman Dblpfxjeromeafeldman}; Robert F. Sproull {Robert F. Sproull Dblpdexbgfh}
+Protocol Analysis as a Task for Artificial Intelligence | Donald A. Waterman {Donald A. Waterman Dblpcjxgeii}; Allen Newell {Allen Newell Dblpabxejeg}
+Program and Protocol Analysis on a Mental Imagery Task | George W. Baylor {George W. Baylor Dblphhxfjcf}
+Conjectures on the Perception of Elongation | Edward S. Deutsch {Edward S. Deutsch Dblphexeefd}
+Computer Perception of Complex Patterns | Edward L. Morofsky {Edward L. Morofsky Dblpgdxdbch}; Andrew K. C. Wong {Andrew K. C. Wong Dblpccxccec}
+A Study in Descriptive Representation of Pictorial Data | Oscar Firschein {Oscar Firschein Dblpiexdeaf}; Martin A. Fischler {Martin A. Fischler Dblpabxjji}
+Interactions Between Philosophy and Artificial Intelligence: The Role of Intuition and Non-Logical Reasoning in Intelligence | Aaron Sloman {Aaron Sloman Dblpcdxfdch}
+On Defining the Intelligence of Behaviour and Machines | P. H. Millar {P. H. Millar Dblpjjxjgd}
+A Method of Pattern Recognition Using Rewriting Rules | Akira Kurematsu {Akira Kurematsu Dblpfixghff}; Manabu Takeda {Manabu Takeda Dblpeixchgg}; Seiichi Inoue {Seiichi Inoue Dblpiixbbcc}
+One System for Simulation of Pattern Recognition Algorithms | V. I. Rybak {V. I. Rybak Dblpdgxcicb}; Georgy L. Gimel'farb {Georgy L. Gimel'farb Dblpcgxchca}; E. F. Kushner {E. F. Kushner Dblpejxbfi}
+Pattern Linguistic Analysis Invariant for Plane Transformations | J. C. Simon {J. C. Simon Dblpibxbeai}; A. Checroun {A. Checroun Dblpjbxebfj}
+Hypothesis of Simplicity in Pattern Recognition | N. G. Zagoruyko {N. G. Zagoruyko Dblphaxgcdb}; K. F. Samokhvalov {K. F. Samokhvalov Dblpdjxfgeb}
+Recognition of Hand-Printed Numerals Reduced to Graph-Representable Form | A. H. Watt {A. H. Watt Dblpgexebg}; R. L. Beurle {R. L. Beurle Dblpdjxgcba}
+Visual Detection of Noisy Patterns | Robert M. Hodgson {Robert M. Hodgson Dblpdhxbaha}; G. A. Gelade {G. A. Gelade Dblpcdxegee}; R. L. Beurle {R. L. Beurle Dblpdjxgcba}
+Robot Planning, Execution, and Monitoring in an Uncertain Environment | John H. Munson {John H. Munson Dblpifxdcfa}
+An Intelligent Robot with Cognition and Decision-Making Ability | Masakazu Ejiri {Masakazu Ejiri Dblphaxejbi}; Takeshi Uno {Takeshi Uno Dblpihxgdfe}; Haruo Yoda {Haruo Yoda Dblpafxeeg}; Tatsuo Goto {Tatsuo Goto Dblpafxbbfd}; Kiyoo Takeyasu {Kiyoo Takeyasu Dblpbjxeefi}
+The Use of Vision and Manipulation to Solve the "Instant Insanity" Puzzle | Jerome A. Feldman {Jerome A. Feldman Dblpfxjeromeafeldman}; Karl K. Pingle {Karl K. Pingle Dblpjaxddca}; Thomas O. Binford {Thomas O. Binford Dblpehxcajf}; Gilbert Falk {Gilbert Falk Dblpbbxbecc}; Alan C. Kay {Alan C. Kay Dblpkxalanckay}; R. Paul {R. Paul Dblpiixeiag}; Robert F. Sproull {Robert F. Sproull Dblpdexbgfh}; Jay M. Tenenbaum {Jay M. Tenenbaum Dblpibxghd}
+Visual-Tactile Symbiotic System for Stereometric Pattern Recognition | Shuhei Aida {Shuhei Aida Dblpgjxfib}; Luigi P. Cordella {Luigi P. Cordella Dblpffxggbj}; N. Ivacevic {N. Ivacevic Dblphexdcdg}
+Pattern Recognition by an Artificial Tactile Sense | Gen-ichiro Kinoshita {Gen-ichiro Kinoshita Dblpabxbgje}; Shuhei Aida {Shuhei Aida Dblpgjxfib}; Masahiro Mori {Masahiro Mori Dblphixfafi}
+Trajectory Control of a Computer Arm | Richard Paul {Richard Paul Dblpdixecgh}
+Application of Questionnaire Theory to Pattern Recognition | J. C. Simon {J. C. Simon Dblpibxbeai}; C. Roche {C. Roche Dblpibxgjif}
+Pattern Recognition by Quasi-Linguistic Translation Into Artificial Noise-Resistant Language | A. N. Radchenko {A. N. Radchenko Dblpbexgffd}
+A Nonparametric Valley-Seeking Technique for Cluster Analysis | Warren L. G. Koontz {Warren L. G. Koontz Dblpgfxdbaf}; Keinosuke Fukunaga {Keinosuke Fukunaga Dblpjexfedg}
+Training for Extremum Determination of Function of Variables Measured in Names Scale | G. S. Lbov {G. S. Lbov Dblpghxbcbh}
+On the Classification of Patterns by the Karhunen-Loeve Orthogonal System Without Supervisor | Shingo Tomita {Shingo Tomita Dblpcixgdje}; Shoichi Noguchi {Shoichi Noguchi Dblpeexbahi}
+Augmented Transition Networks as Psychological Models of Sentence Comprehension | Ronald M. Kaplan {Ronald M. Kaplan Dblpgbxfhgi}
+Finding the Conceptual Content and Intention in an Utterance in Natural Language Conversation | Roger C. Schank {Roger C. Schank Dblphexgaef}
+Experiments with a Natural Language Problem-Solving System | Jack P. Gelb {Jack P. Gelb Dblphdxcfhc}
+A Language Based Problem-Solver | S. Ramani {S. Ramani Dblpdjxcchi}
+Kernel Equivalence of Programs and Proving Kernel Equivalence and Correctness by Test Cases | Terrence W. Pratt {Terrence W. Pratt Dblpcaxdcjd}
+An Algebraic Definition of Simulation Between Programs | Robin Milner {Robin Milner Dblpmxrobinmilner}
+Derived Semantics for Some Programming Language Constructs | Peter Henderson {Peter Henderson Dblphxpeterhenderson}
+Improvement of Marko's Model Toward the Inter-Locutional Communication Theory | Hideo Seki {Hideo Seki Dblpbcxcgde}
+Large Systems and their Regular Expressions: An Approach to Pattern Recognition | David C. Rine {David C. Rine Dblpegxich}
+A Net Structure for Semantic Information Storage, Deduction and Retrieval | Stuart C. Shapiro {Stuart C. Shapiro Dblpsxstuartcshapiro}
+Some Relations Between Predicate Calculus and Semantic Net Representations of Discourse | Robert F. Simmons {Robert F. Simmons Dblpsxrobertfsimmons}; Bertram C. Bruce {Bertram C. Bruce Dblpjgxffcg}
+On the Problems of Time, Retrieval of Temporal Relations, Causality, and Co-Existence | Nicholas V. Findler {Nicholas V. Findler Dblpfxnvfindler}; David Chen {David Chen Dblpcfxdeicyf}
+Reduction of Enumeration in Grammar Acquisition | Stefano Crespi Reghizzi {Stefano Crespi Reghizzi Dblpcxscrespireghizzi}
+Solving Problems by Formula Manipulation in Logic and Linear Inequalities | Louis Hodes {Louis Hodes Dblpacxdjfe}
+Fuzzy Logic and the Resolution Principle | Richard C. T. Lee {Richard C. T. Lee Dblplxrichardctlee}
+A Paradigm for Reasoning by Analogy | Rob Kling {Rob Kling Dblpkxrobkling}
+Computer Proofs of Limit Theorems | W. W. Bledsoe {W. W. Bledsoe Dblpwxwwbledsoe}; Robert S. Boyer {Robert S. Boyer Dblpbxrobertsboyer}; William H. Henneman {William H. Henneman Dblpdgxfggj}
+Heuristic Search vs. Exhaustive Search | Laurent Siklóssy {Laurent Siklóssy Dblpjbxgdea}; Vesko Marinov {Vesko Marinov Dblpfixcbjd}
+STRIPS: A New Approach to the Application of Theorem Proving to Problem Solving | Richard Fikes {Richard Fikes Dblpfxrichardfikes}; Nils J. Nilsson {Nils J. Nilsson Dblpjgxgeda}
+A Model for Functional Reasoning in Design | Peter Freeman {Peter Freeman Dblpfxpeterfreeman}; Allen Newell {Allen Newell Dblpabxejeg}
+Branch-and-Bound and Beyond | Patrick A. V. Hall {Patrick A. V. Hall Dblpicxfiif}
+Changes in Representation which Preserve Strategies in Games | Ranan B. Banerji {Ranan B. Banerji Dblpabxbfhb}; George W. Ernst {George W. Ernst Dblpcexdfii}
+Scene Analysis Based on Imperfect Edge Data | Gilbert Falk {Gilbert Falk Dblpbbxbecc}

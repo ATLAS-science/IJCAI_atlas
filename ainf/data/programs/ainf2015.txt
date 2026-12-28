@@ -1,0 +1,12 @@
+# AInF 2015, held with IJCAI 2015
+# source: https://ceur-ws.org/Vol-1407 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Pedagogical agent models for massive online education | Matthew Yee-King {Matthew Yee-King Dblpbcaxbjba}; Mark d'Inverno {Mark d'Inverno Dblpehxcbig}
+Implementing feedback in creative systems: a workshop approach | Joseph Corneli {Joseph Corneli Dblpjjxidai}; Anna Jordanous {Anna Jordanous Dblpaexhfaj}
+The comic strip game: observing the impact of implicit feedback in the content creation process | Fiammetta Ghedini {Fiammetta Ghedini Dblpbcbxfdbi}; Benjamin Frantz {Benjamin Frantz Dblpbghxehgh}; François Pachet {François Pachet Dblpeixbce}; Pierre Roy {Pierre Roy Dblpfgxccie}
+Improving music composition through peer feedback: experiment and preliminary results | Daniel Martin {Daniel Martin Dblpfaxdiei}; Benjamin Frantz {Benjamin Frantz Dblpbghxehgh}; François Pachet {François Pachet Dblpeixbce}
+When reflective feedback triggers goal revision: a computational model for literary creativity | Pablo Gervás {Pablo Gervás Dblpgxpablogervas}; Carlos León {Carlos León Dblpgdxciif}
+Personalised automated assessments | Patricia Gutierrez {Patricia Gutierrez Dblpbgxidgb}; Nardine Osman {Nardine Osman Dblpacxcaji}; Carles Sierra {Carles Sierra Dblpsxcarlessierra}
+Revealing and interpreting crowd stories in online social environments | Chris Kiefer {Chris Kiefer Dblpehxhhjd}; Matthew Yee-King {Matthew Yee-King Dblpbcaxbjba}; Mark d'Inverno {Mark d'Inverno Dblpehxcbig}
+@session Organizers |
+@talk Organizing committee | Nardine Osman {Nardine Osman Dblpacxcaji} [organizer]; Matthew Yee-King {Matthew Yee-King Dblpbcaxbjba} [organizer]

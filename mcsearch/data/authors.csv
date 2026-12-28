@@ -1,0 +1,15 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:tristan-cazenave-dblpcxtristancazenave,Tristan Cazenave,,7,0,0,0,0,1,0,2020,2020,2020,8,0,high,one spelling of the name
+name:mark-h-m-winands-dblpdcxedg,Mark H. M. Winands,,1,0,0,0,0,1,0,2020,2020,2020,2,0,high,one spelling of the name
+name:adel-jaouen-dblpccfxfeaf,Adel Jaouen,,1,0,0,0,0,0,0,2020,2020,2020,1,1,high,one spelling of the name
+name:benjamin-negrevergne-dblpbbxhidc,Benjamin Négrevergne,,1,0,0,0,0,0,0,2020,2020,2020,2,0,high,one spelling of the name
+name:chiara-f-sironi-dblpbjfxgbec,Chiara F. Sironi,,1,0,0,0,0,0,0,2020,2020,2020,2,0,high,one spelling of the name
+name:erwan-le-merrer-dblpegxebdg,Erwan Le Merrer,,1,0,0,0,0,0,0,2020,2020,2020,1,1,high,one spelling of the name
+name:florian-sikora-dblpdcxgbcb,Florian Sikora,,1,0,0,0,0,0,0,2020,2020,2020,2,0,high,one spelling of the name
+name:jean-baptiste-sevestre-dblpcidxehea,Jean-Baptiste Sevestre,,1,0,0,0,0,0,0,2020,2020,2020,2,0,high,one spelling of the name
+name:johannes-furnkranz-dblpfxjohannesfurnkranz,Johannes Fürnkranz,,1,0,0,0,0,0,0,2020,2020,2020,1,2,high,one spelling of the name
+name:matthieu-toulemont-dblpcidxecgi,Matthieu Toulemont,,1,0,0,0,0,0,0,2020,2020,2020,2,0,high,one spelling of the name
+name:thomas-fournier-dblpbgxdbhj,Thomas Fournier,,1,0,0,0,0,0,0,2020,2020,2020,1,0,high,one spelling of the name
+name:tobias-joppen-dblpccdxfied,Tobias Joppen,,1,0,0,0,0,0,0,2020,2020,2020,1,2,high,one spelling of the name
+name:veronique-ventos-dblpijxeafc,Véronique Ventos,,1,0,0,0,0,0,0,2020,2020,2020,1,0,high,one spelling of the name
+name:olivier-teytaud-dblpfdxcfie,Olivier Teytaud,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"

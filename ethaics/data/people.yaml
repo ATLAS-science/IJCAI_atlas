@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andrea-loreggia-dblpbchxhddc, dblp: "127/7332"}
+  - {id: name:biplav-srivastava-dblpddxeebb, dblp: "33/4411"}
+  - {id: name:francesca-rossi-dblprxfrancescarossi, dblp: "r/FrancescaRossi"}
+  - {id: name:francesco-fabiano-dblpccbxgbbc, dblp: "221/6112"}
+  - {id: name:gillian-dobbie-dblpdxgdobbie, dblp: "d/GDobbie"}
+  - {id: name:joshua-bensemann-dblpdbaxbgdj, dblp: "310/1639"}
+  - {id: name:k-brent-venable-dblpvxkristenbrentvenable, dblp: "v/KristenBrentVenable"}
+  - {id: name:keerthiram-murugesan-dblpbhixcihh, dblp: "178/2877"}
+  - {id: name:kenji-araki-dblpacxceed, dblp: "02/2443"}
+  - {id: name:kobe-knowles-dblpdegxfgag, dblp: "346/5606"}
+  - {id: name:laura-spillner-dblpbifxcaec, dblp: "185/2042"}
+  - {id: name:lior-horesh-dblpbexbadie, dblp: "14/10384"}
+  - {id: name:luca-nannini-dblpdcdxibbj, dblp: "323/8119"}
+  - {id: name:marianna-bergamaschi-ganapini-dblpcgixfgae, dblp: "268/5604"}
+  - {id: name:masashi-takeshita-dblpdbfxjbea, dblp: "315/9140"}
+  - {id: name:michael-muller-dblpihxfei, dblp: "87/548"}
+  - {id: name:nicholas-mattei-dblpfexhbbf, dblp: "54/7115"}
+  - {id: name:rachel-ringe-dblpdgdxbjjg, dblp: "363/1996"}
+  - {id: name:rafal-rzepka-dblpbhxdejd, dblp: "17/3493"}
+  - {id: name:rainer-malaka-dblpmxrainermalaka, dblp: "m/RainerMalaka"}
+  - {id: name:robert-porzel-dblppxrobertporzel, dblp: "p/RobertPorzel"}
+  - {id: name:rostam-j-neuwirth-dblpdejxbdcc, dblp: "349/1322"}
+  - {id: name:sara-migliorini-dblpdbfxajjfyc, dblp: "315/0995-2"}
+  - {id: name:timothy-pistotti-dblpdfhxbifc, dblp: "357/1852"}
+  - {id: name:vincent-conitzer-dblpcxvincentconitzer, dblp: "c/VincentConitzer"}
+  - {id: name:vishal-pallagani-dblpcdhxaejc, dblp: "237/0492"}
+  - {id: name:vithya-yogarajan-dblpccixhibj, dblp: "228/7819"}

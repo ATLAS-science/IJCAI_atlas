@@ -1,0 +1,19 @@
+# Learning in MAS 1995, held with IJCAI 1995
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Adaptation and Learning in Multi-Agent Systems: Some Remarks and a Bibliography | Gerhard Weiß {Gerhard Weiß Dblpahxcaff}
+Refinement in Agent Groups | Ciara Byrne {Ciara Byrne Dblpccxgjjg}; Peter Edwards {Peter Edwards Dblpexpedwards}
+Opponent Modeling in Multi-Agent Systems | David Carmel {David Carmel Dblpfjxfgdg}; Shaul Markovitch {Shaul Markovitch Dblpmxshaulmarkovitch}
+A Multi-Agent Environment for Department of Defense Distribution | Laurence Glicoes {Laurence Glicoes Dblphfxgebi}; Richard Staats {Richard Staats Dblphhxfdce}; Michael N. Huhns {Michael N. Huhns Dblphxmichaelnhuhns}
+Mutually Supervised Learning in Multiagent Systems | Claudia V. Goldman {Claudia V. Goldman Dblpgfxfdh}; Jeffrey S. Rosenschein {Jeffrey S. Rosenschein Dblprxjeffreysrosenschein}
+A Framework for Distributed Reinforcement Learning | Pan Gu {Pan Gu Dblpjdxbiab}; Anthony B. Maddox {Anthony B. Maddox Dblpabxdchf}
+Evolving Beharioral Strategies in Predators and Prey | Thomas Haynes {Thomas Haynes Dblpbgxdcje}; Sandip Sen {Sandip Sen Dblpbjxbaae}
+To Learn or Not do Learn | Anupam Joshi {Anupam Joshi Dblpjxanupamjoshi}
+A User-Adaptive Interface Agency for Interaction with a Virtual Environment | Britta Lenzmann {Britta Lenzmann Dblpjbxfbdb}; Ipke Wachsmuth {Ipke Wachsmuth Dblpwxipkewachsmuth}
+Learning in Multi-Robot Systems | Maja J. Mataric {Maja J. Mataric Dblpdhxfcbg}
+Learn Your Opponent's Strategy (in Polynominal Time)! | Yishay Mor {Yishay Mor Dblpaaxbhai}; Claudia V. Goldman {Claudia V. Goldman Dblpgfxfdh}; Jeffrey S. Rosenschein {Jeffrey S. Rosenschein Dblprxjeffreysrosenschein}
+Learning to Reduce Communication Cost on Task Negotiation among Multiple Autonomous Mobile Robots | Takuya Ohko {Takuya Ohko Dblpjjxehii}; Kazuo Hiraki {Kazuo Hiraki Dblpbfxgjc}; Yuichiro Anzai {Yuichiro Anzai Dblpgaxfhie}
+On Multiagent Q-Learning in a Semi-Competitive Domain | Tuomas Sandholm {Tuomas Sandholm Dblpsxtuomassandholm}; Robert H. Crites {Robert H. Crites Dblpeixdffc}
+Using Reciprocity to Adapt to Others | Sandip Sen {Sandip Sen Dblpbjxbaae}; Mahendra Sekaran {Mahendra Sekaran Dblpaixbhid}
+Multiagent Coordination with Learning Classifier Systems | Sandip Sen {Sandip Sen Dblpbjxbaae}; Mahendra Sekaran {Mahendra Sekaran Dblpaixbhid}
+@session Organizers |
+@talk Organizing committee | Gerhard Weiß {Gerhard Weiß Dblpahxcaff} [organizer]; Sandip Sen {Sandip Sen Dblpbjxbaae} [organizer]

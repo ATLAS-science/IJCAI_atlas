@@ -1,0 +1,8 @@
+# DemocrAI 2024, held with IJCAI 2024
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Using LLMs to Structure and Visualize Policy Discourse | Aaditya Bhatia {Aaditya Bhatia Dblpdbexcdij}; Gita Sukthankar {Gita Sukthankar Dblpfexbjbj}
+Participatory Budgeting as an Element of Crowdsourcing in the Smart City Area | Lukasz Przysucha {Lukasz Przysucha Dblpbjixfcii}
+Utterance Analysis of Discussions Structure and Discourse Quality: A Case of Removed Soils in Fukushima Prefecture, Japan | Qinglin Cui {Qinglin Cui Dblpdjhxgcgd}; Yukihide Shibata {Yukihide Shibata Dblpdjhxfjdc}; Tomohiro Hara {Tomohiro Hara Dblpbcaxfeah}; Yume Souma {Yume Souma Dblpdjhxgcch}; Mie Tsujimoto {Mie Tsujimoto Dblpdjhxgbea}; Takayuki Ito {Takayuki Ito Dblpcexbfdfyb}; Susumu Ohnuma {Susumu Ohnuma Dblpciixhgcb}
+Obvious Independence of Clones - Extended Abstract | Ratip Emin Berker {Ratip Emin Berker Dblpdbfxiiah}; Sílvia Casacuberta {Sílvia Casacuberta Dblpcicxhbcf}; Isaac Robinson {Isaac Robinson Dblpcfixfabd}; Christopher Ong {Christopher Ong Dblpcjxfdib}
+@session Organizers |
+@talk Organizing committee | Rafik Hadfi {Rafik Hadfi Dblpbbgxjdei} [organizer]; Takayuki Ito {Takayuki Ito Dblpcexbfdfyb} [organizer]; Susumu Ohnuma {Susumu Ohnuma Dblpciixhgcb} [organizer]; Shun Shiramatsu {Shun Shiramatsu Dblpedxgddg} [organizer]

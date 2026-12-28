@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,The NeteaseGames System for Fake Audio Generation Task of 2023 Audio Deepfake Detection Challenge,Haoyue Zhan; Yang Zhang; Xinyuan Yu,,,dadaws2023.txt
+1,2023,paper,The Defender's Perspective on Automatic Speaker Verification: An Overview,Haibin Wu; Jiawen Kang; Lingwei Meng; Helen Meng; Hung-yi Lee,,,dadaws2023.txt
+1,2023,paper,DAoB: A Transferable Adversarial Attack via Boundary Information for Speaker Recognition Systems,Junjian Zhang; Binyue Deng; Hao Tan; Le Wang; Zhaoquan Gu,,,dadaws2023.txt
+1,2023,paper,Convolutional Recurrent Neural Network and Multitask Learning for Manipulation Region Location,Kang Li; Xiao-Min Zeng; Jian-Tao Zhang; Yan Song,,,dadaws2023.txt
+1,2023,paper,CAU KU Deepfake Detection System for ADD 2023 Challenge,Soyul Han; Taein Kang; Sunmook Choi; Jaejin Seo; Sanghyeok Chung; Sumi Lee; Seungsang Oh; Il-Youp Kwak,,,dadaws2023.txt
+1,2023,paper,Deepfake Algorithm Recognition System with Augmented Data for ADD 2023 Challenge,Xiao-Min Zeng; Jian-Tao Zhang; Kang Li; Zhuo-Li Liu; Wei-Lin Xie; Yan Song,,,dadaws2023.txt
+1,2023,paper,The Vicomtech Partial Deepfake Detection and Location System for the 2023 ADD Challenge,Juan Manuel Martín-Doñas; Aitor Álvarez,,,dadaws2023.txt
+1,2023,paper,Multi-grained Backend Fusion for Manipulation Region Location of Partially Fake Audio,Jun Li; Lin Li; Mengjie Luo; Xiaoqin Wang; Shushan Qiao; Yumei Zhou,,,dadaws2023.txt
+1,2023,paper,Description of a Multi-Stage Audio Spoofing System in ADD Challenge 2023,Hua Hua; Jingze Lu; Peiyang Shi; Zengqiang Shang; Yuxiang Zhang; Xuyuan Li; Pengyuan Zhang,,,dadaws2023.txt
+1,2023,paper,Single Domain Generalization for Audio Deepfake Detection,Yuankun Xie; Haonan Cheng; Yutian Wang; Long Ye,,,dadaws2023.txt
+1,2023,paper,The NPU-ASLP System for Deepfake Algorithm Recognition in ADD 2023 Challenge,Ziqian Wang; Qing Wang; Jixun Yao; Lei Xie,,,dadaws2023.txt
+1,2023,paper,Improving the Robustness of Deepfake Audio Detection through Confidence Calibration,Yuxiang Zhang; Jingze Lu; Zhuo Li; Zengqiang Shang; Wenchao Wang; Pengyuan Zhang,,,dadaws2023.txt
+1,2023,paper,Deepfake Algorithm Recognition through Multi-model Fusion Based On Manifold Measure,Ye Tian; Yunkun Chen; Yuezhong Tang; Boyang Fu,,,dadaws2023.txt
+1,2023,paper,Multi-perspective Information Fusion Res2Net with Random Specmix for Fake Speech Detection,Shunbo Dong; Jun Xue; Cunhang Fan; Kang Zhu; Yujie Chen; Zhao Lv,,,dadaws2023.txt
+1,2023,paper,Detecting Unknown Speech Spoofing Algorithms with Nearest Neighbors,Jingze Lu; Yuxiang Zhang; Zhuo Li; Zengqiang Shang; Wenchao Wang; Pengyuan Zhang,,,dadaws2023.txt
+1,2023,paper,Adaptive Fake Audio Detection with Low-Rank Model Squeezing,Xiaohui Zhang; Jiangyan Yi; Jianhua Tao; Chenglong Wang; Le Xu; Ruibo Fu,,,dadaws2023.txt
+1,2023,paper,Low-rank Adaptation Method for Wav2vec2-based Fake Audio Detection,Chenglong Wang; Jiangyan Yi; Xiaohui Zhang; Jianhua Tao; Xinrui Yan; Le Xu; Ruibo Fu,,,dadaws2023.txt
+1,2023,paper,From Speaker Verification to Deepfake Algorithm Recognition: Our Learned Lessons from ADD2023 Track 3,Xiaoyi Qin; Xingming Wang; Yanli Chen; Qinglin Meng; Ming Li,,,dadaws2023.txt
+1,2023,paper,TranssionADD: A Multi-frame Reinforcement Based Sequence Tagging Model for Audio Deepfake Detection,Jie Liu; Zhiba Su; Hui Huang; Caiyan Wan; Quanxiu Wang; Jiangli Hong; Benlai Tang; Fengjie Zhu,,,dadaws2023.txt
+1,2023,paper,The USTC-NERCSLIP System for the Track 1.2 of Audio Deepfake Detection (ADD 2023) Challenge,Haochen Wu; Zhuhai Li; Luzhen Xu; Zhentao Zhang; Wenting Zhao; Bin Gu; Yang Ai; Yexin Lu; Jie Zhang; Zhenhua Ling; Wu Guo,,,dadaws2023.txt
+1,2023,paper,ADD 2023: the Second Audio Deepfake Detection Challenge,Jiangyan Yi; Jianhua Tao; Ruibo Fu; Xinrui Yan; Chenglong Wang; Tao Wang; Chu Yuan Zhang; Xiaohui Zhang; Yan Zhao; Yong Ren; Le Xu; Junzuo Zhou; Hao Gu; Zhengqi Wen; Shan Liang; Zheng Lian; Shuai Nie; Haizhou Li,,,dadaws2023.txt
+1,2023,session,Organizers,,,,dadaws2023.txt
+1,2023,talk,Organizing committee,Jianhua Tao (organizer); Haizhou Li (organizer); Jiangyan Yi (organizer); Cunhang Fan (organizer),Organizers,,dadaws2023.txt

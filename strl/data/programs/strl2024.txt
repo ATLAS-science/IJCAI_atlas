@@ -1,0 +1,16 @@
+# STRL 2024, held with IJCAI 2024
+# source: https://ceur-ws.org/Vol-3827 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Applications of Spatial and Temporal Reasoning in Cognitive Robotics | Esra Erdem {Esra Erdem Dblpexesraerdem}
+ConvLSTM Neural Network based on Hexagonal Inputs for Spatio-Temporal Forecasting of Traffic Velocities | Francisco Bahamondes {Francisco Bahamondes Dblpdjbxceda}; Billy Peralta {Billy Peralta Dblpcfxbaegb}; Orietta Nicolis {Orietta Nicolis Dblphjxdfjc}; Andrés Bronfman {Andrés Bronfman Dblpbfexbiab}; Alvaro Soto {Alvaro Soto Dblpcfxdgic}
+Neurosymbolic Visual Commonsense: On Integrated Reasoning and Learning about Space and Motion in Embodied Multimodal Interaction | Mehul Bhatt {Mehul Bhatt Dblpdixgicj}
+SpoT-Mamba: Learning Long-Range Dependency on Spatio-Temporal Graphs with Selective State Spaces | Jinhyeok Choi {Jinhyeok Choi Dblpdffxcjdg}; Heehyeon Kim {Heehyeon Kim Dblpdfixhbac}; Minhyeong An {Minhyeong An Dblpdiaxhceh}; Joyce Jiyoung Whang {Joyce Jiyoung Whang Dblpbcbxecda}
+Encoding Temporal Statistical-space Priors via Augmented Representation under Data Scarcity | Insu Choi {Insu Choi Dblpcgdxhigc}; Woosung Koh {Woosung Koh Dblpdgbxhacj}; Gimin Kang {Gimin Kang Dblpdgbxheaa}; Yuntae Jang {Yuntae Jang Dblpdgbxhfib}; Woo Chang Kim {Woo Chang Kim Dblpbcixfjdg}
+Some Connections between Qualitative Spatial Reasoning and Machine Learning | Anthony G. Cohn {Anthony G. Cohn Dblpcxanthonygcohn}
+A Spatial Loss Function for Gradient Boosted Trees | Margot Geerts {Margot Geerts Dblpdcaxddei}; Seppe vanden Broucke {Seppe vanden Broucke Dblpbbhxbfih}; Jochen De Weerdt {Jochen De Weerdt Dblpebxjbbj}
+GESA: A GEneral Scenario-Agnostic Reinforcement Learning for Traffic Signal Control | Haoyuan Jiang {Haoyuan Jiang Dblpbjixhgii}; Ziyue Li {Ziyue Li Dblpbijxfihbyc}; Zhishuai Li {Zhishuai Li Dblpcdexdgdf}; Lei Bai {Lei Bai Dblpbbjxbccdyb}; Hangyu Mao {Hangyu Mao Dblpbjbxgajh}; Wolfgang Ketter {Wolfgang Ketter Dblpfhxgjec}; Rui Zhao {Rui Zhao Dblpcgxcfhiyb}
+Improving Accuracy of Anomaly Detection in Spatial-Temporal Population Data through SHAP Values of Reconstruction Errors | Ryo Koyama {Ryo Koyama Dblpbhdxhgfc}; Tomohiro Mimura {Tomohiro Mimura Dblpbjcxbchj}; Shin Ishiguro {Shin Ishiguro Dblpbbixagei}; Keisuke Kiritoshi {Keisuke Kiritoshi Dblpbfaxejhj}; Takashi Suzuki {Takashi Suzuki Dblpeaxecdb}; Akira Yamada {Akira Yamada Dblpccxdchdyd}
+A spatiotemporal graph neural network with multi granularity for air quality prediction | Haibin Liao {Haibin Liao Dblpbihxjbgb}; Li Yuan {Li Yuan Dblpjixefid}; Mou Wu {Mou Wu Dblpbhdxcjgb}
+Neuro-symbolic Tuning for Multi-hop Reasoning over Spatial Language | Tanawan Premsri {Tanawan Premsri Dblpdeaxhica}; Parisa Kordjamshidi {Parisa Kordjamshidi Dblphdxdecd}
+@session Organizers |
+@talk Organizing committee | Parisa Kordjamshidi {Parisa Kordjamshidi Dblphdxdecd} [organizer]; Jae Hee Lee {Jae Hee Lee Dblpjexhghg} [organizer]; Mehul Bhatt {Mehul Bhatt Dblpdixgicj} [organizer]; Michael Sioutis {Michael Sioutis Dblpbbhxfjha} [organizer]; Zhiguo Long {Zhiguo Long Dblpbdfxhdjh} [organizer]

@@ -1,0 +1,13 @@
+# Fuzzy Logic in AI 1993, held with IJCAI 1993
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Fuzzy Reinforcement Learning and Dynamic Programming | Hamid R. Berenji {Hamid R. Berenji Dblpaixficd}
+Fuzzy Sets, Fuzzy Clustering and Fuzzy Rules in AI | James F. Baldwin {James F. Baldwin Dblpgfxgafi}
+Robust Execution of Robot Plans Using Fuzzy Logic | Alessandro Saffiotti {Alessandro Saffiotti Dblpcjxbjcj}; Enrique H. Ruspini {Enrique H. Ruspini Dblpccxebhh}; Kurt Konolige {Kurt Konolige Dblpkxkurtkonolige}
+Fuzzy Logic, Inductive and Analogical Reasoning | Bernadette Bouchon-Meunier {Bernadette Bouchon-Meunier Dblpbxbernadettebouchonmeunier}; Mohammed Ramdani {Mohammed Ramdani Dblpiexfcejyd}; Llorenç Valverde {Llorenç Valverde Dblphjxbgfe}
+Possibility Theory, Belief Revision and Nonmonotonic Logic | Didier Dubois {Didier Dubois Dblpdxdidierdubois}; Henri Prade {Henri Prade Dblppxhenriprade}
+Querying a Database with Fuzzy Attribute Values by Iterativ Updating of the Selection Criteria | James F. Baldwin {James F. Baldwin Dblpgfxgafi}; Mark R. Coyne {Mark R. Coyne Dblpbigxjjhf}; Trevor P. Martin {Trevor P. Martin Dblpmxtrevorpmartin}
+Learning Fuzzy Membership Functions in a Function-Based Object Recognition System | Kevin S. Woods {Kevin S. Woods Dblpdbxbbcdh}; Diane J. Cook {Diane J. Cook Dblpcxdianejcook}; Lawrence O. Hall {Lawrence O. Hall Dblpfcxbaf}; Louise Stark {Louise Stark Dblpdjxgfie}; Kevin W. Bowyer {Kevin W. Bowyer Dblpbxkevinwbowyer}
+A Factor Space Approach to Concept Representation | Foong Sew Bun {Foong Sew Bun Dblpaixdjcj}; Pei-Zhuang Wang {Pei-Zhuang Wang Dblpdfxghhf}
+Connectionist Fuzzy Production Systems | Nikola K. Kasabov {Nikola K. Kasabov Dblpkxnikolakkasabov}
+@session Organizers |
+@talk Organizing committee | Anca L. Ralescu {Anca L. Ralescu Dblpacxbfea} [organizer]

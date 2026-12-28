@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,Grammar Induction as Automated Transformation between Constraint Solving Models of Language,Ife Adebara; Verónica Dahl,,,knowpros2016.txt
+1,2016,paper,Multiple-Origin-Multiple-Destination Path Finding with Minimal Arc Usage: Complexity and Models,Roman Barták; Neng-Fa Zhou; Agostino Dovier,,,knowpros2016.txt
+1,2016,paper,Decomposing Minimal Models,Rachel Ben-Eliyahu-Zohary; Fabrizio Angiulli; Fabio Fassetti; Luigi Palopoli,,,knowpros2016.txt
+1,2016,paper,Assumption-Based Planning with Sensing via Contingent Planning,Pamela Calvo; Jorge A. Baier,,,knowpros2016.txt
+1,2016,paper,Strong-Cyclic Planning when Fairness is Not a Valid Assumption,Alberto Camacho; Sheila A. McIlraith,,,knowpros2016.txt
+1,2016,paper,Non-Deterministic Planning with Temporally Extended Goals: Completing the Story for Finite and Infinite LTL (Amended Version),Alberto Camacho; Eleni Triantafillou; Christian J. Muise; Jorge A. Baier; Sheila A. McIlraith,,,knowpros2016.txt
+1,2016,paper,Numeric Planning via Search Space Abstraction,Leon Illanes; Sheila A. McIlraith,,,knowpros2016.txt
+1,2016,paper,On Structural Properties to Improve FMEA-Based Abductive Diagnosis,Roxane Koitz; Franz Wotawa,,,knowpros2016.txt
+1,2016,paper,Belief State Estimation for Planning via Approximate Logical Filtering and Smoothing,Brent Mombourquette; Christian J. Muise; Sheila A. McIlraith,,,knowpros2016.txt
+1,2016,paper,Using Knowledge Representation and Reasoning Tools in the Design of Robots,Mohan Sridharan; Michael Gelfond,,,knowpros2016.txt
+1,2016,session,Organizers,,,,knowpros2016.txt
+1,2016,talk,Organizing committee,Roman Barták (organizer); Thomas Leo McCluskey (organizer); Enrico Pontelli (organizer),Organizers,,knowpros2016.txt

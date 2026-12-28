@@ -1,0 +1,9 @@
+# AI4DT&CP 2023, held with IJCAI 2023
+# source: https://ceur-ws.org/Vol-3541 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Towards Machine Learning-Based Digital Twins in Cyber-Physical Systems | Felix Theusch {Felix Theusch Dblpdffxcbbh}; Lukas Seemann {Lukas Seemann Dblpdeaxeede}; Achim Guldner {Achim Guldner Dblpbdexeegb}; Stefan Naumann {Stefan Naumann Dblpaixbdbd}; Ralph Bergmann {Ralph Bergmann Dblpbxralphbergmann}
+Neuro-Symbolic Digital Twins for Precision and Predictive Public Health | Gayo Diallo {Gayo Diallo Dblpchxceih}
+Re-imagining Health and Well-being in Low Resource African Settings using an Augmented AI System and a 3D Digital Twin | Deshendran Moodley {Deshendran Moodley Dblpiaxdbb}; Christopher J. Seebregts {Christopher J. Seebregts Dblpfixfdfi}
+Joint Hypergraph Rewiring and Memory-Augmented Forecasting Techniques in Digital Twin Technolog | Sakhinana Sagar Srinivas {Sakhinana Sagar Srinivas Dblpdacxahdbyb}; Shivam Gupta {Shivam Gupta Dblpcjxiida}; Krishna Sai Sudhir Aripirala {Krishna Sai Sudhir Aripirala Dblpdgdxbjic}; Venkataramana Runkana {Venkataramana Runkana Dblpahxiiad}
+@session Organizers |
+@talk Organizing committee | Gianfranco Lombardo {Gianfranco Lombardo Dblpcbfxidfg} [organizer]; Marco Picone {Marco Picone Dblpgcxhefhyb} [organizer]; Diego Reforgiato Recupero {Diego Reforgiato Recupero Dblprxdiegoreforgiatorecupero} [organizer]; Giuseppe Vizzari {Giuseppe Vizzari Dblpbjxbgfa} [organizer]

@@ -1,0 +1,11 @@
+# AIofAI 2022, held with IJCAI 2022
+# source: https://ceur-ws.org/Vol-3275 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Supposedly Fair Classification Systems and Their Impacts | Mackenzie Jorgensen {Mackenzie Jorgensen Dblpcdjxihga}; Elizabeth Black {Elizabeth Black Dblpcbxgbdh}; Natalia Criado {Natalia Criado Dblpigxbejg}; Jose M. Such {Jose M. Such Dblpbixebab}
+A Game for Crowdsourcing Adversarial Examples for False Information Detection | Ján Cegin {Ján Cegin Dblpchcxcaci}; Jakub Simko {Jakub Simko Dblpajxifhi}; Peter Brusilovsky {Peter Brusilovsky Dblpbxpbrusilovsky}
+Towards Enhanced Privacy-Preserving Nudges | Rim Ben Salem {Rim Ben Salem Dblpcibxdfac}; Esma Aïmeur {Esma Aïmeur Dblpjbxcggb}; Hicham Hage {Hicham Hage Dblpifxeeae}
+Utilising Assessment List for Trustworthy AI: Three Areas of Improvement | Adrian Gavornik {Adrian Gavornik Dblpddbxfech}; Juraj Podrouzek {Juraj Podrouzek Dblpcjfxgefa}; Matús Mesarcík {Matús Mesarcík Dblpcjhxjbii}; Sara Solarova {Sara Solarova Dblpdejxegif}; Stefan Oresko {Stefan Oresko Dblpdgcxcjia}; Mária Bieliková {Mária Bieliková Dblpbxmariabielikova}
+Good AI for Good: How AI Strategies of the Nordic Countries Address the Sustainable Development Goals | Andreas Theodorou {Andreas Theodorou Dblpcabxjegf}; Juan Carlos Nieves {Juan Carlos Nieves Dblpiixfefb}; Virginia Dignum {Virginia Dignum Dblpdxvdignum}
+Acquiring Knowledge Using Crowdsourcing and AI: Participatory Budget and Related Risks | Lukasz Przysucha {Lukasz Przysucha Dblpbjixfcii}
+@session Organizers |
+@talk Organizing committee | Esma Aïmeur {Esma Aïmeur Dblpjbxcggb} [organizer]; Nicolás E. Díaz Ferreyra {Nicolás E. Díaz Ferreyra Dblpbhhxfjib} [organizer]; Hicham Hage {Hicham Hage Dblpifxeeae} [organizer]

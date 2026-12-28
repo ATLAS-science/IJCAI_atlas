@@ -1,0 +1,16 @@
+# All STRL workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2022, dates: "July 23-29, 2022", place: "Vienna, Austria", web: "https://ceur-ws.org/Vol-3190", program: "strl2022.txt", checked: true, host: ijcai}
+- {n: 2, year: 2023, dates: "August 19-25, 2023", place: "Macao, China", web: "https://ceur-ws.org/Vol-3475", program: "strl2023.txt", checked: true, host: ijcai}
+- {n: 3, year: 2024, dates: "August 3-9, 2024", place: "Jeju, South Korea", web: "https://ceur-ws.org/Vol-3827", program: "strl2024.txt", checked: true, host: ijcai}
+- {n: 4, year: 2025, dates: "August 16-31, 2025", place: "Montreal, Canada and Guangzhou, China", web: "https://ceur-ws.org/Vol-4102", program: "strl2025.txt", checked: true, host: ijcai}

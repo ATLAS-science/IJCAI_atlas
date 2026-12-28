@@ -1,0 +1,14 @@
+# Executable Logics 1993, held with IJCAI 1993
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+An Introduction to Executable Modal and Temporal Logics | Michael Fisher {Michael Fisher Dblpfxmichaelfisher}; Richard Owens {Richard Owens Dblphgxefda}
+Temporal Logic Programming with Metric and Past Operators | Christoph Brzoska {Christoph Brzoska Dblpbcxcfba}
+A Combination of Clausal and Non Clausal Temporal Logic Programs | Shinji Kono {Shinji Kono Dblpgjxeihh}
+Temporal Logic and Annotated Constraint Logic Programming | Thom W. Frühwirth {Thom W. Frühwirth Dblpfxtwfruhwirth}
+Efficiently Executable Temporal Logic Programs | Stephan Merz {Stephan Merz Dblpfcxegab}
+Towards a Semantics for Concurrent METATEM | Michael Fisher {Michael Fisher Dblpfxmichaelfisher}
+Constraint Deduction in an Interval-based Temporal Logic | Jana Koehler {Jana Koehler Dblpjxjanakoehler}; Ralf Treinen {Ralf Treinen Dblptxralftreinen}
+Towards First-Order Concurrent METATEM | Mark Reynolds {Mark Reynolds Dblpcgxcheg}
+Solving Air-Traffic Problems with "Possible Worlds" | Marcos Cavalcanti {Marcos Cavalcanti Dblpefxbfdb}
+Investigations into the Applications of Deontic Logic | Nienke den Haan {Nienke den Haan Dblpgbxecii}
+@session Organizers |
+@talk Organizing committee | Michael Fisher {Michael Fisher Dblpfxmichaelfisher} [organizer]; Richard Owens {Richard Owens Dblphgxefda} [organizer]

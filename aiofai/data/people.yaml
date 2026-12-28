@@ -1,0 +1,48 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adrian-gavornik-dblpddbxfech, dblp: "331/5427"}
+  - {id: name:ahmed-gueddiche-dblpdeaxeaje, dblp: "340/4094"}
+  - {id: name:andreas-theodorou-dblpcabxjegf, dblp: "201/9465"}
+  - {id: name:andy-skumanich-dblpdefxiadj, dblp: "345/8039"}
+  - {id: name:bart-p-knijnenburg-dblpbhxhefh, dblp: "17/7457"}
+  - {id: name:christian-borgs-dblpbxchristianborgs, dblp: "b/ChristianBorgs"}
+  - {id: name:christian-ikeokwu-dblpcjexbfbe, dblp: "294/1514"}
+  - {id: name:claudia-baptista-claros-dblpdgdxdedh, dblp: "363/3437"}
+  - {id: name:dorsaf-sallami-dblpdccxffdg, dblp: "322/5536"}
+  - {id: name:elizabeth-black-dblpcbxgbdh, dblp: "21/6137"}
+  - {id: name:ellen-vitercik-dblpbgaxijaa, dblp: "160/8900"}
+  - {id: name:esma-aimeur-dblpjbxcggb, dblp: "91/2661"}
+  - {id: name:florian-barbaro-dblpdbfxdbgb, dblp: "315/3161"}
+  - {id: name:hicham-hage-dblpifxeeae, dblp: "85/4404"}
+  - {id: name:jakub-simko-dblpajxifhi, dblp: "09/8578"}
+  - {id: name:jan-cegin-dblpchcxcaci, dblp: "272/2028"}
+  - {id: name:jennifer-t-chayes-dblpcxjennifertchayes, dblp: "c/JenniferTChayes"}
+  - {id: name:jose-m-such-dblpbixebab, dblp: "18/4101"}
+  - {id: name:juan-carlos-nieves-dblpiixfefb, dblp: "88/5451"}
+  - {id: name:juraj-podrouzek-dblpcjfxgefa, dblp: "295/6450"}
+  - {id: name:kimiz-dalkir-dblpdbxiggi, dblp: "31/8668"}
+  - {id: name:lukasz-przysucha-dblpbjixfcii, dblp: "198/5288"}
+  - {id: name:mackenzie-jorgensen-dblpcdjxihga, dblp: "239/8760"}
+  - {id: name:maria-bielikova-dblpbxmariabielikova, dblp: "b/MariaBielikova"}
+  - {id: name:matias-volonte-dblpbhhxgcbg, dblp: "177/6216"}
+  - {id: name:matus-mesarcik-dblpcjhxjbii, dblp: "297/9188"}
+  - {id: name:natalia-criado-dblpigxbejg, dblp: "86/1496"}
+  - {id: name:nicolas-e-diaz-ferreyra-dblpbhhxfjib, dblp: "177/5981"}
+  - {id: name:nina-c-hubig-dblpcbxbbfdd, dblp: "21/11533"}
+  - {id: name:peter-brusilovsky-dblpbxpbrusilovsky, dblp: "b/PBrusilovsky"}
+  - {id: name:retno-larasati-dblpcahxfcab, dblp: "207/5201"}
+  - {id: name:rim-ben-salem-dblpcibxdfac, dblp: "281/3502"}
+  - {id: name:sara-solarova-dblpdejxegif, dblp: "349/4685"}
+  - {id: name:shahan-mehtab-iqbal-dblpdgdxdedi, dblp: "363/3438"}
+  - {id: name:stefan-oresko-dblpdgcxcjia, dblp: "362/2980"}
+  - {id: name:virginia-dignum-dblpdxvdignum, dblp: "d/VDignum"}

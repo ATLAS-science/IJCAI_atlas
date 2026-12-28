@@ -1,0 +1,17 @@
+# TAFA 2013, held with IJCAI 2013
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Revisiting Abstract Argumentation Frameworks | Sanjay Modgil {Sanjay Modgil Dblpaixbgij}
+Extending Social Abstract Argumentation with Votes on Attacks | Sinan Egilmez {Sinan Egilmez Dblpbeaxihcc}; João G. Martins {João G. Martins Dblpcehxegaa}; João Leite {João Leite Dblplxjoaoalexandreleite}
+A Normal Form for Argumentation Frameworks | Cosmina Croitoru {Cosmina Croitoru Dblpijxihib}; Timo Kötzing {Timo Kötzing Dblpbdxgbbb}
+Graph-Based Dispute Derivations in Assumption-Based Argumentation | Robert Craven {Robert Craven Dblpfgxdcda}; Francesca Toni {Francesca Toni Dblptxfrancescatoni}; Matthew Williams {Matthew Williams Dblpfjxeijayb}
+Argument Schemes for Normative Practical Reasoning | Nir Oren {Nir Oren Dblpjdxcjdd}
+Argumentation Accelerated Reinforcement Learning for RoboCup Keepaway-Takeaway | Yang Gao {Yang Gao Dblpijxeeacycb}; Francesca Toni {Francesca Toni Dblptxfrancescatoni}
+Towards Agent Dialogue as a Tool for Capturing Software Design Discussions | Elizabeth Black {Elizabeth Black Dblpcbxgbdh}; Peter McBurney {Peter McBurney Dblpmxpetermcburney}; Steffen Zschaler {Steffen Zschaler Dblpdcxcjef}
+On the Maximal and Average Numbers of Stable Extensions | Ringo Baumann {Ringo Baumann Dblpdexicbj}; Hannes Strass {Hannes Strass Dblpfcxecdc}
+Decision Making with Assumption-Based Argumentation | Xiuyi Fan {Xiuyi Fan Dblpdfxgiad}; Francesca Toni {Francesca Toni Dblptxfrancescatoni}
+Justifying Underlying Desires for Argument-Based Reconciliation | Hiroyuki Kido {Hiroyuki Kido Dblphixfcagyb}; Yukio Ohsawa {Yukio Ohsawa Dblpcexehfa}
+The Complexity of Repairing, Adjusting, and Aggregating of Extensions in Abstract Argumentation | Eun Jung Kim {Eun Jung Kim Dblpihxfaiayc}; Sebastian Ordyniak {Sebastian Ordyniak Dblpiixdcca}; Stefan Szeider {Stefan Szeider Dblpsxstefanszeider}
+Computing Preferred Extensions in Abstract Argumentation: A SAT-Based Approach | Federico Cerutti {Federico Cerutti Dblpjhxbi}; Paul E. Dunne {Paul E. Dunne Dblpdxpauledunne}; Massimiliano Giacomin {Massimiliano Giacomin Dblphhxbbcb}; Mauro Vallati {Mauro Vallati Dblpbdxhfgd}
+Computing Preferred Labellings by Exploiting SCCs and Most Sceptically Rejected Arguments | Beishui Liao {Beishui Liao Dblpafxbifg}; Liyun Lei {Liyun Lei Dblpbeaxiicb}; Jianhua Dai {Jianhua Dai Dblpidxfcgh}
+@session Organizers |
+@talk Organizing committee | Elizabeth Black {Elizabeth Black Dblpcbxgbdh} [organizer]; Sanjay Modgil {Sanjay Modgil Dblpaixbgij} [organizer]; Nir Oren {Nir Oren Dblpjdxcjdd} [organizer]

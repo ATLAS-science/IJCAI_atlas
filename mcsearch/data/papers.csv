@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,The α μ Search Algorithm for the Game of Bridge,Tristan Cazenave; Véronique Ventos,,,mcsearch2020.txt
+1,2020,paper,Stabilized Nested Rollout Policy Adaptation,Tristan Cazenave; Jean-Baptiste Sevestre; Matthieu Toulemont,,,mcsearch2020.txt
+1,2020,paper,zoNNscan: A Boundary-Entropy Index for Zone Inspection of Neural Models,Adel Jaouen; Erwan Le Merrer,,,mcsearch2020.txt
+1,2020,paper,Ordinal Monte Carlo Tree Search,Tobias Joppen; Johannes Fürnkranz,,,mcsearch2020.txt
+1,2020,paper,Monte Carlo Game Solver,Tristan Cazenave,,,mcsearch2020.txt
+1,2020,paper,Generalized Nested Rollout Policy Adaptation,Tristan Cazenave,,,mcsearch2020.txt
+1,2020,paper,Monte Carlo Inverse Folding,Tristan Cazenave; Thomas Fournier,,,mcsearch2020.txt
+1,2020,paper,Monte Carlo Graph Coloring,Tristan Cazenave; Benjamin Négrevergne; Florian Sikora,,,mcsearch2020.txt
+1,2020,paper,Enhancing Playout Policy Adaptation for General Game Playing,Chiara F. Sironi; Tristan Cazenave; Mark H. M. Winands,,,mcsearch2020.txt
+1,2020,session,Organizers,,,,mcsearch2020.txt
+1,2020,talk,Organizing committee,Tristan Cazenave (organizer); Olivier Teytaud (organizer); Mark H. M. Winands (organizer),Organizers,,mcsearch2020.txt

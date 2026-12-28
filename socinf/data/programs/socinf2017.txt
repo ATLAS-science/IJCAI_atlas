@@ -1,0 +1,11 @@
+# SocInf 2017, held with IJCAI 2017
+# source: https://ceur-ws.org/Vol-1893 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Influence Maximization with an Unknown Network by Exploiting Community Structure | Bryan Wilder {Bryan Wilder Dblpbgexbgei}; Nicole Immorlica {Nicole Immorlica Dblpedxdgdb}; Eric Rice {Eric Rice Dblpdcxdhgi}; Milind Tambe {Milind Tambe Dblpghxcggh}
+Explanation Systems for Influence Maximization Algorithms | Amulya Yadav {Amulya Yadav Dblpbcbxdfbb}; Aida Rahmattalabi {Aida Rahmattalabi Dblpbjaxigff}; Ece Kamar {Ece Kamar Dblpdgxdide}; Phebe Vayanos {Phebe Vayanos Dblpaixdjae}; Milind Tambe {Milind Tambe Dblpghxcggh}; Venil Loyd Noronha {Venil Loyd Noronha Dblpbjixbbif}
+Heuristic Algorithms for Influence Maximization in Partially Observable Social Networks | Sebastian Stein {Sebastian Stein Dblpagxbgibyb}; Soheil Eshghi {Soheil Eshghi Dblpffxbbfbe}; Setareh Maghsudi {Setareh Maghsudi Dblpdaxbaiag}; Leandros Tassiulas {Leandros Tassiulas Dblpadxdied}; Rachel K. E. Bellamy {Rachel K. E. Bellamy Dblpddxdbie}; Nicholas R. Jennings {Nicholas R. Jennings Dblpjxnicholasrjennings}
+Identifying Influential Users' Professions via the Microblogs They Forward | Yuan Wang {Yuan Wang Dblpebxdcebyj}; Hangyu Mao {Hangyu Mao Dblpbjbxgajh}; Zhen Xiao {Zhen Xiao Dblpdjxdihi}
+A Distributed Approach for the Analysis of Discussions in Twitter | Teresa Alsinet {Teresa Alsinet Dblpfhxfhc}; Josep Argelich {Josep Argelich Dblpdhxcjbc}; Ramón Béjar {Ramón Béjar Dblpdbxcgh}; Jordi Planes {Jordi Planes Dblpbfxcebb}; Joel Cemeli {Joel Cemeli Dblpcaexchcf}; Cristian Sanahuja {Cristian Sanahuja Dblpcaexcggd}
+A Preliminary Approach for Modeling the Energy Efficiency for K-Means Clustering Applications in Data Centers | Da Qi Ren {Da Qi Ren Dblpgfxfjaf}; Jianhuan Wen {Jianhuan Wen Dblpcaexcjac}; Zhenya Li {Zhenya Li Dblpbiaxgccc}
+@session Organizers |
+@talk Organizing committee | Marcelo Gabriel Armentano {Marcelo Gabriel Armentano Dblpiixdab} [organizer]; Jie Tang {Jie Tang Dblptxjietang} [organizer]; Virginia Yannibelli {Virginia Yannibelli Dblpfixjdee} [organizer]

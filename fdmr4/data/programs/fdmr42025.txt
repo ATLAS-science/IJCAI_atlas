@@ -1,0 +1,13 @@
+# 4DMR 2025, held with IJCAI 2025
+# source: https://ceur-ws.org/Vol-4115 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+A Micro-Expression Recognition Method Based on an Uncertainty-Aware Mixing Strategy and Multimodal Fusion | Qian Gao {Qian Gao Dblpigxdbgd}; Weijia Feng {Weijia Feng Dblpbbhxbdcj}; Jia Guo {Jia Guo Dblpfhxebec}; Jiayi An {Jiayi An Dblpdijxbhhe}; Xiaofeng Wang {Xiaofeng Wang Dblpjjxcehj}; Yuanxu Chen {Yuanxu Chen Dblpchgxdfga}
+DIANet: A Phase-Aware Dual-Stream Network for Micro-Expression Recognition via Dynamic Images | Vu Tram Anh Khuong {Vu Tram Anh Khuong Dblpebhxbbab}; Luu Tu Nguyen {Luu Tu Nguyen Dblpebhxbdig}; Thi Bich Phuong Man {Thi Bich Phuong Man Dblpebbxeaci}; Thanh Ha Le {Thanh Ha Le Dblpaixjibc}; Thi Duyen Ngo {Thi Duyen Ngo Dblpgaxfgjb}
+Inference-Time Gaze Refinement for Micro-Expression Reconition Enhancing Event-Based Eye Tracking with Motion-Aware Post-Processing | Nuwan Bandara {Nuwan Bandara Dblpeafxeiai}; Thivya Kandappu {Thivya Kandappu Dblpbbjxdihi}; Archan Misra {Archan Misra Dblpcexefha}
+Temporal Related Transformer with Depth Information for 4D Micro Expression Recognition | Jinsheng Wei {Jinsheng Wei Dblpcecxhfej}; Jialiang Sun {Jialiang Sun Dblpcfhxbjfa}; Guanming Lu {Guanming Lu Dblphcxgabf}; Jingjie Yan {Jingjie Yan Dblpijxbadad}
+Leveraging Foundation Models and 3D Facial Reconstruction for Micro-Expression Classification | Cong Thuong Le {Cong Thuong Le Dblpdgaxhcgd}; Hai-Chau Nguyen-Le {Hai-Chau Nguyen-Le Dblpedexcfja}; Tu Nguyen Luu {Tu Nguyen Luu Dblpedexcdgg}; Thi Duyen Ngo {Thi Duyen Ngo Dblpgaxfgjb}; Thanh Ha Le {Thanh Ha Le Dblpaixjibc}
+Three-Stream Region-Aware Residual Attention Network for Facial Depression Recognition | Muhammad Turyalai Khan {Muhammad Turyalai Khan Dblpdehxjjde}; Faisal Shafait {Faisal Shafait Dblpigxdhi}; Pradorn Sureephong {Pradorn Sureephong Dblpeexcgf}
+Impact of Trial-wise and Test Data Leakage on EEG-Based Emotion Classification | Peihong Lei {Peihong Lei Dblpedexcbci}; Mengyao Wu {Mengyao Wu Dblpcegxbiih}; Wenjun Yig {Wenjun Yig Dblpedexccfa}; Hanlin Mo {Hanlin Mo Dblpcaaxhigj}
+A Conceptual Framework for Emotion-Aware Monitoring of Sundown Syndrome | Qianru Xu {Qianru Xu Dblpdhdxbccd}; Penglan Liu {Penglan Liu Dblpdjjxfagh}; Chaoxiong Ye {Chaoxiong Ye Dblpchcxaahi}
+@session Organizers |
+@talk Organizing committee | Yante Li {Yante Li Dblpbhixfabi} [organizer]; Xiaobai Li {Xiaobai Li Dblpijxgai} [organizer]; Hui Yu {Hui Yu Dblpcgxgbjayb} [organizer]; Patrick Le Callet {Patrick Le Callet Dblpdixgggg} [organizer]

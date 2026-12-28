@@ -1,0 +1,21 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,DeepFaceLIFT: Interpretable Personalized Models for Automatic Estimation of Self-Reported Pain,Dianbo Liu; Fengjiao Peng; Ognjen (Oggi) Rudovic; Rosalind W. Picard,,,affcomp2017.txt
+1,2017,paper,"Predicting Tomorrow's Mood, Health, and Stress Level using Personalized Multitask Learning and Domain Adaptation",Natasha Jaques; Ognjen (Oggi) Rudovic; Sara Taylor; Akane Sano; Rosalind W. Picard,,,affcomp2017.txt
+1,2017,paper,Gaussian Process Regression for Continuous Emotion Recognition with Global Temporal Invariance,Mia Atcheson; Vidhyasaharan Sethu; Julien Epps,,,affcomp2017.txt
+1,2017,paper,Affective State Prediction of Contextualized Concepts,Minglei Li; Qin Lu; Yunfei Long; Lin Gui,,,affcomp2017.txt
+1,2017,paper,Arousal Detection for Biometric Data in Built Environments using Machine Learning,Heath Yates; Brent C. Chamberlain; Greg Norman; William H. Hsu,,,affcomp2017.txt
+1,2017,session,Organizers,,,,affcomp2017.txt
+1,2017,talk,Organizing committee,Heath Yates (organizer); William H. Hsu (organizer); Brent C. Chamberlain (organizer); Joshua Weese (organizer),Organizers,,affcomp2017.txt
+2,2018,paper,Learning via Social Awareness: Improving a Deep Generative Sketching Model with Facial Feedback,Natasha Jaques; Jennifer McCleary; Jesse H. Engel; David Ha; Fred Bertsch; Douglas Eck; Rosalind W. Picard,,,affcomp2018.txt
+2,2018,paper,Facial Expression and Peripheral Physiology Fusion to Decode Individualized Affective Experience,Yu Yin; Mohsen Nabian; Sarah Ostadabbas,,,affcomp2018.txt
+2,2018,paper,A Study on Affect Model Validity: Nominal vs Ordinal Labels,David Melhart; Konstantinos Sfikas; Giorgos A. Giannakakis; Georgios N. Yannakakis; Antonios Liapis,,,affcomp2018.txt
+2,2018,paper,Binary Classification of Arousal in Built Environments using Machine Learning,Heath Yates; Brent C. Chamberlain; William H. Hsu,,,affcomp2018.txt
+2,2018,paper,Deep Ensembles for Inter-Domain Arousal Recognition,Martin Gjoreski; Hristijan Gjoreski; Mitja Lustrek; Matjaz Gams,,,affcomp2018.txt
+2,2018,session,Organizers,,,,affcomp2018.txt
+2,2018,talk,Organizing committee,William H. Hsu (organizer); Heath Yates (organizer),Organizers,,affcomp2018.txt
+3,2019,paper,Sequential Dependence and Non-linearity in Affective Responses: a Skin Conductance Example,Jennifer Healey,,,affcomp2019.txt
+3,2019,paper,Measuring Two-People Communication from Omnidirectional Video,Yui Niibori; Shigang Li,,,affcomp2019.txt
+3,2019,paper,Persuasion: What Jane Austin Would Have Written,Moumita Sinha; Jennifer Healey; Faran Ahmad; Varun Gupta; Niloy Ganguly,,,affcomp2019.txt
+3,2019,paper,Learning Discriminative Features using Center Loss and Reconstruction as Regularizer for Speech Emotion Recognition,Suraj Tripathi; Abhiram Ramesh; Abhay Kumar; Chirag Singh; Promod Yenigalla,,,affcomp2019.txt
+3,2019,session,Organizers,,,,affcomp2019.txt
+3,2019,talk,Organizing committee,William H. Hsu (organizer),Organizers,,affcomp2019.txt

@@ -1,0 +1,13 @@
+# STRL 2025, held with IJCAI 2025
+# source: https://ceur-ws.org/Vol-4102 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Multi-Level Pose-Guidance with Cross-Modality Fusion for Long-Term Spatio-Temporal Person Re-Identification | Qingyuan Deng {Qingyuan Deng Dblpabxjcfh}; Keyu Zhu {Keyu Zhu Dblpcbgxicdg}; Jindan Wu {Jindan Wu Dblpeddxjjda}; Xiaoning Li {Xiaoning Li Dblpdbxfdjf}; Xinxin Li {Xinxin Li Dblpbdxcigh}; Shihai He {Shihai He Dblpcdcxghca}; Lin Feng {Lin Feng Dblpgcxgha}
+HexaClus: Interpretable Hexagonal Supervised Spatial Clustering | Yameng Guo {Yameng Guo Dblpcabxeccg}; Seppe vanden Broucke {Seppe vanden Broucke Dblpbbhxbfih}
+LoGo: Local-Global Context Modeling and Cross-Level Regression for Temporal Action Localization | Xinxin Li {Xinxin Li Dblpbdxcigh}; Zhe Yang {Zhe Yang Dblpbibxcihg}
+Building the Foundations of Temporal Graph Learning: Visualization, Evaluation, and Applications | Reihaneh Rabbany {Reihaneh Rabbany Dblpjexjace}
+Multimodal Spatio-Temporal Vehicle Speed Prediction Using Hexagonal Grids in Santiago, Chile | Diego Silva {Diego Silva Dblpdccxicbf}; Billy Peralta {Billy Peralta Dblpcfxbaegb}; Orietta Nicolis {Orietta Nicolis Dblphjxdfjc}; Andrés Bronfman {Andrés Bronfman Dblpbfexbiab}; Luis Caro {Luis Caro Dblpciexiije}; Hans Lobel {Hans Lobel Dblpbeaxhidh}
+Exploring Spatial Language Grounding Through Referring Expressions | Akshar Tumu {Akshar Tumu Dblpdjjxejfh}; Parisa Kordjamshidi {Parisa Kordjamshidi Dblphdxdecd}
+Rule-Based Error Detection and Correction to Operationalize Movement Trajectory Classification | Bowen Xi {Bowen Xi Dblpdffxeecc}; Kevin Scaria {Kevin Scaria Dblpddbxcied}; Divyagna Bavikadi {Divyagna Bavikadi Dblpdcaxjbde}; Paulo Shakarian {Paulo Shakarian Dblphdxicjc}
+Spectral-spatial-temporal Modelling for Hyperspectral Object Tracking | Jun Zhou {Jun Zhou Dblpjjxdieh}
+@session Organizers |
+@talk Organizing committee | Parisa Kordjamshidi {Parisa Kordjamshidi Dblphdxdecd} [organizer]; Jae Hee Lee {Jae Hee Lee Dblpjexhghg} [organizer]; Mehul Bhatt {Mehul Bhatt Dblpdixgicj} [organizer]; Michael Sioutis {Michael Sioutis Dblpbbhxfjha} [organizer]; Xun Gong {Xun Gong Dblpfixfjabyc} [organizer]; Zhiguo Long {Zhiguo Long Dblpbdfxhdjh} [organizer]

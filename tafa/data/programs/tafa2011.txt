@@ -1,0 +1,21 @@
+# TAFA 2011, held with IJCAI 2011
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Probabilistic Argumentation Frameworks | Hengfei Li {Hengfei Li Dblpijxbbbdb}; Nir Oren {Nir Oren Dblpjdxcjdd}; Timothy J. Norman {Timothy J. Norman Dblpcdxbabi}
+Splitting Argumentation Frameworks: An Empirical Evaluation | Ringo Baumann {Ringo Baumann Dblpdexicbj}; Gerhard Brewka {Gerhard Brewka Dblpbxgerhardbrewka}; Renata Wong {Renata Wong Dblpiexbbbdb}
+On the Complexity of Computing the Justification Status of an Argument | Wolfgang Dvorák {Wolfgang Dvorák Dblpjaxhdhf}
+Arguments over Co-operative Plans | Rolando Medellin-Gasque {Rolando Medellin-Gasque Dblpifxbbbdb}; Katie Atkinson {Katie Atkinson Dblpbhxggha}; Peter McBurney {Peter McBurney Dblpmxpetermcburney}; Trevor J. M. Bench-Capon {Trevor J. M. Bench-Capon Dblpbxtjmbenchcapon}
+An Implemented Dialogue System for Inquiry and Persuasion | Luke Riley {Luke Riley Dblpiaxbbbdb}; Katie Atkinson {Katie Atkinson Dblpbhxggha}; Terry R. Payne {Terry R. Payne Dblppxterryrpayne}; Elizabeth Black {Elizabeth Black Dblpcbxgbdh}
+An Argumentation Framework for Qualitative Multi-criteria Preferences | Wietske Visser {Wietske Visser Dblpgaxhbbe}; Koen V. Hindriks {Koen V. Hindriks Dblpghxccbc}; Catholijn M. Jonker {Catholijn M. Jonker Dblpebxgdb}
+Modeling and Solving AFs with a Constraint-Based Tool: ConArg | Stefano Bistarelli {Stefano Bistarelli Dblpfdxgdia}; Francesco Santini {Francesco Santini Dblpjfxeiig}
+Resource Boundedness and Argumentation | Nicolás D. Rotstein {Nicolás D. Rotstein Dblpdhxgfgj}; Nir Oren {Nir Oren Dblpjdxcjdd}; Timothy J. Norman {Timothy J. Norman Dblpcdxbabi}
+An Empirical Study of a Deliberation Dialogue System | Elizabeth Black {Elizabeth Black Dblpcbxgbdh}; Katie Bentley {Katie Bentley Dblpehxebid}
+Selective Revision by Deductive Argumentation | Patrick Krümpelmann {Patrick Krümpelmann Dblpaexddag}; Matthias Thimm {Matthias Thimm Dblpahxbdbh}; Marcelo A. Falappa {Marcelo A. Falappa Dblpgaxgedc}; Alejandro Javier García {Alejandro Javier García Dblpjcxdeif}; Gabriele Kern-Isberner {Gabriele Kern-Isberner Dblpkxgabrielekernisberner}; Guillermo Ricardo Simari {Guillermo Ricardo Simari Dblpsxguillermoricardosimari}
+A Three-Layer Argumentation Framework | Paulo Maio {Paulo Maio Dblpehxbbbi}; Nuno Silva {Nuno Silva Dblpbjxegdcyb}
+Stable Extensions in Timed Argumentation Frameworks | Maria Laura Cobo {Maria Laura Cobo Dblpjbxbjjj}; Diego C. Martínez {Diego C. Martínez Dblpidxcajc}; Guillermo Ricardo Simari {Guillermo Ricardo Simari Dblpsxguillermoricardosimari}
+Computing with Infinite Argumentation Frameworks: The Case of AFRAs | Pietro Baroni {Pietro Baroni Dblpccxdicg}; Federico Cerutti {Federico Cerutti Dblpjhxbi}; Paul E. Dunne {Paul E. Dunne Dblpdxpauledunne}; Massimiliano Giacomin {Massimiliano Giacomin Dblphhxbbcb}
+Multi-sorted Argumentation | Tjitze Rienstra {Tjitze Rienstra Dblpibxbbbdb}; Alan Perotti {Alan Perotti Dblpehxjidc}; Serena Villata {Serena Villata Dblpiexfaaj}; Dov M. Gabbay {Dov M. Gabbay Dblpgxdovmgabbay}; Leendert W. N. van der Torre {Leendert W. N. van der Torre Dblptxleendertwnvandertorre}
+Conditional Labelling for Abstract Argumentation | Guido Boella {Guido Boella Dblpfdxggae}; Dov M. Gabbay {Dov M. Gabbay Dblpgxdovmgabbay}; Alan Perotti {Alan Perotti Dblpehxjidc}; Leendert W. N. van der Torre {Leendert W. N. van der Torre Dblptxleendertwnvandertorre}; Serena Villata {Serena Villata Dblpiexfaaj}
+Bottom-Up Argumentation | Francesca Toni {Francesca Toni Dblptxfrancescatoni}; Paolo Torroni {Paolo Torroni Dblptxpaolotorroni}
+A First Step towards Argumentation Dialogues for Discovery | Xiuyi Fan {Xiuyi Fan Dblpdfxgiad}; Francesca Toni {Francesca Toni Dblptxfrancescatoni}
+@session Organizers |
+@talk Organizing committee | Sanjay Modgil {Sanjay Modgil Dblpaixbgij} [organizer]; Nir Oren {Nir Oren Dblpjdxcjdd} [organizer]; Francesca Toni {Francesca Toni Dblptxfrancescatoni} [organizer]

@@ -1,0 +1,11 @@
+# STAI 2024, held with IJCAI 2024
+# source: https://ceur-ws.org/Vol-3951/ (read 2026-12-28)
+Analyzing Decades-Long Environmental Changes in Namibia Using Archival Aerial Photography and Deep Learning | Girmaw Abebe Tadesse {Girmaw Abebe Tadesse Dblpbicxigfg}; Caleb Robinson {Caleb Robinson Dblpbjexhhcj}; Gilles Quentin Hacheme {Gilles Quentin Hacheme Dblpdghxafgi}; Akram Zaytar {Akram Zaytar Dblpdghxagdf}; Rahul Dodhia {Rahul Dodhia Dblpchexfeje}; Tsering Wangyal Shawa {Tsering Wangyal Shawa Dblpbcexibhc}; Juan M. Lavista Ferres {Juan M. Lavista Ferres Dblpbjaxheeh}; Emmanuel H. Kreike {Emmanuel H. Kreike Dblpdhfxdcfa}
+Analytical Methodology and a Simulator for ESG-Financial Indicators Based on Causal Hypothesis Graphs | Hiroaki Ozaki {Hiroaki Ozaki Dblpgaxchja}; Naoya Tanahashi {Naoya Tanahashi Dblpdaaxbdhj}; Norio Masuda {Norio Masuda Dblpfdxghc}; Kazuo Yamada {Kazuo Yamada Dblpbfhxfjig}; Masahito Kato {Masahito Kato Dblpeahxaeih}; Nobuyuki Isagawa {Nobuyuki Isagawa Dblpeahxaici}
+HeASe: An AI-powered Framework to Promote Healthy and Sustainable Eating | Alessandro Petruzzelli {Alessandro Petruzzelli Dblpdhdxjeii}; Cataldo Musto {Cataldo Musto Dblpibxhecc}; Michele Ciro Di Carlo {Michele Ciro Di Carlo Dblpdihxcfac}; Giovanni Tempesta {Giovanni Tempesta Dblpdihxbhgf}; Giovanni Semeraro {Giovanni Semeraro Dblpebxeeg}
+Planetary Boundaries Meet Future Engineers: An AI-Driven Exploration | Sanghyeon Han {Sanghyeon Han Dblpeahxaiih}; Sruthi Viswanathan {Sruthi Viswanathan Dblpcdjxfbfg}
+@session Talks and panels |
+@invited The Role of Artificial Intelligence in Shaping Sustainable Finance | Markus Leippold {Markus Leippold Dblpfdxjehg}
+@invited Fintech, Financial Inclusion, and Financial Literacy in Asia | Peter Morgan {Peter Morgan Dblpaexjje}
+@session Organizers |
+@talk Organizing committee | Gaku Morio {Gaku Morio Dblpcbixagib} [organizer]; Soh Young In {Soh Young In Dblpdhfxibce} [organizer]; Young Joon Lee {Young Joon Lee Dblpdfjxcdce} [organizer]; Christopher D. Manning {Christopher D. Manning Dblpmxchristopherdmanning} [organizer]

@@ -1,0 +1,26 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adel-jaouen-dblpccfxfeaf, dblp: "225/5405"}
+  - {id: name:benjamin-negrevergne-dblpbbxhidc, dblp: "11/7832"}
+  - {id: name:chiara-f-sironi-dblpbjfxgbec, dblp: "195/6142"}
+  - {id: name:erwan-le-merrer-dblpegxebdg, dblp: "46/4136"}
+  - {id: name:florian-sikora-dblpdcxgbcb, dblp: "32/6121"}
+  - {id: name:jean-baptiste-sevestre-dblpcidxehea, dblp: "283/4740"}
+  - {id: name:johannes-furnkranz-dblpfxjohannesfurnkranz, dblp: "f/JohannesFurnkranz"}
+  - {id: name:mark-h-m-winands-dblpdcxedg, dblp: "32/436"}
+  - {id: name:matthieu-toulemont-dblpcidxecgi, dblp: "283/4268"}
+  - {id: name:olivier-teytaud-dblpfdxcfie, dblp: "53/2584"}
+  - {id: name:thomas-fournier-dblpbgxdbhj, dblp: "16/3179"}
+  - {id: name:tobias-joppen-dblpccdxfied, dblp: "223/5843"}
+  - {id: name:tristan-cazenave-dblpcxtristancazenave, dblp: "c/TristanCazenave"}
+  - {id: name:veronique-ventos-dblpijxeafc, dblp: "89/4052"}

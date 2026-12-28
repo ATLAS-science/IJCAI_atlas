@@ -1,0 +1,10 @@
+# BAI 2017, held with IJCAI 2017
+# source: https://ceur-ws.org/Vol-1942 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Sequence Clustering Methods and Completeness of Biological Database Search | Qingyu Chen {Qingyu Chen Dblpcixfgjbyb}; Xiuzhen Zhang {Xiuzhen Zhang Dblpcaxcjebyb}; Yu Wan {Yu Wan Dblpagxgdciyb}; Justin Zobel {Justin Zobel Dblpzxjzobel}; Karin Verspoor {Karin Verspoor Dblpahxgegf}
+Breaking the Curse of Dimensionality for Machine Learning on Genomic Data | Aidan O'Brien {Aidan O'Brien Dblpbfaxcjdi}; Piotr Szul {Piotr Szul Dblpbdbxeiic}; Oscar Luo {Oscar Luo Dblpcbfxdagf}; Andrew George {Andrew George Dblpccdxdbah}; Robert Dunne {Robert Dunne Dblpbhjxeghh}; Denis C. Bauer {Denis C. Bauer Dblpfexghbj}
+A De Novo Robust Clustering Approach for Amplicon-Based Sequence Data | Alexandre Bazin {Alexandre Bazin Dblpbdgxcgdd}; Didier Debroas {Didier Debroas Dblpgaxbadgi}; Engelbert Mephu Nguifo {Engelbert Mephu Nguifo Dblpbaxdidc}
+JSI Sound - a Machine-Learning Tool in Orange for Simple Biosound Classification | Borut Budna {Borut Budna Dblpcfcxefdh}; Martin Gjoreski {Martin Gjoreski Dblpbfhxejcj}; Anton Gradisek {Anton Gradisek Dblpbgxfhgb}; Matjaz Gams {Matjaz Gams Dblpedxbdbc}
+Feature Selection for Survival Analysis in Bioinformatics | Isabelle Bichindaritz {Isabelle Bichindaritz Dblpbxisabellebichindaritz}; Thomas Quinn {Thomas Quinn Dblpfbxehcd}
+@session Organizers |
+@talk Organizing committee | Wajdi Dhifli {Wajdi Dhifli Dblpjaxhidd} [organizer]; Abdoulaye Baniré Diallo {Abdoulaye Baniré Diallo Dblpbbxbehi} [organizer]; Engelbert Mephu Nguifo {Engelbert Mephu Nguifo Dblpbaxdidc} [organizer]; Mohammed Javeed Zaki {Mohammed J. Zaki Dblpzxmohammedjaveedzaki} [organizer]

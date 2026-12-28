@@ -1,0 +1,12 @@
+# SocInf 2016, held with IJCAI 2016
+# source: https://ceur-ws.org/Vol-1622 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Mining Twitter for an Explanatory Model of Social Influence | Jan Hauffa {Jan Hauffa Dblpbjxbagja}; Benjamin Koster {Benjamin Koster Dblpghxjfai}; Florian Hartl {Florian Hartl Dblpjexbaaaj}; Valeria Köllhofer {Valeria Köllhofer Dblpbdexideg}; Georg Groh {Georg Groh Dblpajxfddf}
+Social Influence Analysis based on Facial Emotions | Pankaj Mishra {Pankaj Mishra Dblpeixihfh}; Rafik Hadfi {Rafik Hadfi Dblpbbgxjdei}; Takayuki Ito {Takayuki Ito Dblpcexbfdfyb}
+Pinpointing Influence in Pinterest | Panagiotis Liakos {Panagiotis Liakos Dblpbcaxjfjf}; Katia Papakonstantinopoulou {Katia Papakonstantinopoulou Dblpbbgxehge}; Michael Sioutis {Michael Sioutis Dblpbbhxfjha}; Konstantinos Tsakalozos {Konstantinos Tsakalozos Dblpicxeeab}; Alex Delis {Alex Delis Dblpdxalexdelis}
+HEMI: Hyperedge Majority Influence Maximization | Varun Gangal {Varun Gangal Dblpbhixifhg}; Balaraman Ravindran {Balaraman Ravindran Dblpgjxccib}; Ramasuri Narayanam {Ramasuri Narayanam Dblpfgxddhi}
+Location Based Services Recommendation with Budget Constraints | Bei Shi {Bei Shi Dblpiaxjbac}; Hao Wei {Hao Wei Dblpjgxbdd}
+Cold-Start Solution for Entity Shop Recommender Systems using Online Sales Records | Yichen Yao {Yichen Yao Dblpbhixhcih}; Zhongjie Li {Zhongjie Li Dblpdfxbggf}
+Cold Start Purchase Prediction with Budgets Constraints | Ke Hu {Ke Hu Dblpcexgice}; Xiangyang Li {Xiangyang Li Dblpiaxefhj}; Chaotian Wu {Chaotian Wu Dblpbiexgfee}
+@session Organizers |
+@talk Organizing committee | Marcelo Gabriel Armentano {Marcelo Gabriel Armentano Dblpiixdab} [organizer]; Ariel Monteserin {Ariel Monteserin Dblpebxhidg} [organizer]; Jie Tang {Jie Tang Dblptxjietang} [organizer]; Virginia Yannibelli {Virginia Yannibelli Dblpfixjdee} [organizer]

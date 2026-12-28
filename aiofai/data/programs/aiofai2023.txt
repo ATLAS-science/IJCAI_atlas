@@ -1,0 +1,11 @@
+# AIofAI 2023, held with IJCAI 2023
+# source: https://ceur-ws.org/Vol-3593 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+From Hype to Reality: Transformer-Based Models for Fake News Detection Performance and Robustness Revealed | Dorsaf Sallami {Dorsaf Sallami Dblpdccxffdg}; Ahmed Gueddiche {Ahmed Gueddiche Dblpdeaxeaje}; Esma Aïmeur {Esma Aïmeur Dblpjbxcggb}
+Disincentivizing Polarization in Social Networks | Christian Borgs {Christian Borgs Dblpbxchristianborgs}; Jennifer T. Chayes {Jennifer T. Chayes Dblpcxjennifertchayes}; Christian Ikeokwu {Christian Ikeokwu Dblpcjexbfbe}; Ellen Vitercik {Ellen Vitercik Dblpbgaxijaa}
+On the Importance to Study Fringe Social Networks and Their Impending Use of GenAI to Promote Mal-Info: Gab as a Case Study | Florian Barbaro {Florian Barbaro Dblpdbfxdbgb}; Andy Skumanich {Andy Skumanich Dblpdefxiadj}
+AI in Healthcare: Impacts, Risks and Regulation to Mitigate Adverse Impacts | Retno Larasati {Retno Larasati Dblpcahxfcab}
+A GPT-based Practical Architecture for Conversational Human Digital Twins | Shahan Mehtab Iqbal {Shahan Mehtab Iqbal Dblpdgdxdedi}; Matias Volonte {Matias Volonte Dblpbhhxgcbg}; Bart P. Knijnenburg {Bart P. Knijnenburg Dblpbhxhefh}; Nina C. Hubig {Nina C. Hubig Dblpcbxbbfdd}
+The Role of AI in the Misinformation Ecosystem: Virtuous or Vicious? | Claudia Baptista Claros {Claudia Baptista Claros Dblpdgdxdedh}; Kimiz Dalkir {Kimiz Dalkir Dblpdbxiggi}
+@session Organizers |
+@talk Organizing committee | Esma Aïmeur {Esma Aïmeur Dblpjbxcggb} [organizer]; Nicolás E. Díaz Ferreyra {Nicolás E. Díaz Ferreyra Dblpbhhxfjib} [organizer]

@@ -1,0 +1,19 @@
+# TAFA 2015, held with IJCAI 2015
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Comparing and Integrating Argumentation-Based with Matrix-Based Decision Support in Arg&Dec | Marco Aurisicchio {Marco Aurisicchio Dblpgdxgfdf}; Pietro Baroni {Pietro Baroni Dblpccxdicg}; Dario Pellegrini {Dario Pellegrini Dblpbhdxiddj}; Francesca Toni {Francesca Toni Dblptxfrancescatoni}
+Reasons and Options for Updating an Opponent Model in Persuasion Dialogues | Elizabeth Black {Elizabeth Black Dblpcbxgbdh}; Anthony Hunter {Anthony Hunter Dblpcdxefda}
+Abstract Solvers for Dung's Argumentation Frameworks | Rémi Brochenin {Rémi Brochenin Dblpdjxejfc}; Thomas Linsbichler {Thomas Linsbichler Dblpbeexhehd}; Marco Maratea {Marco Maratea Dblpmxmarcomaratea}; Johannes Peter Wallner {Johannes Peter Wallner Dblpbfxbaajd}; Stefan Woltran {Stefan Woltran Dblpdjxgbda}
+A Discussion Game for Grounded Semantics | Martin Caminada {Martin Caminada Dblpijxcjj}
+An Axiomatic Approach to Support in Argumentation | Claudette Cayrol {Claudette Cayrol Dblpcxclaudettecayrol}; Marie-Christine Lagasquie-Schiex {Marie-Christine Lagasquie-Schiex Dblplxmclagasquieschiex}
+Non-Monotonic Inference Properties for Assumption-Based Argumentation | Kristijonas Cyras {Kristijonas Cyras Dblpbhdxicij}; Francesca Toni {Francesca Toni Dblptxfrancescatoni}
+On Explanations for Non-Acceptable Arguments | Xiuyi Fan {Xiuyi Fan Dblpdfxgiad}; Francesca Toni {Francesca Toni Dblptxfrancescatoni}
+Building Support-Based Opponent Models in Persuasion Dialogues | Christos Hadjinikolis {Christos Hadjinikolis Dblpbcaxcjab}; Sanjay Modgil {Sanjay Modgil Dblpaixbgij}; Elizabeth Black {Elizabeth Black Dblpcbxgbdh}
+The Hidden Power of Abstract Argumentation Semantics | Thomas Linsbichler {Thomas Linsbichler Dblpbeexhehd}; Christof Spanring {Christof Spanring Dblpbbixchhg}; Stefan Woltran {Stefan Woltran Dblpdjxgbda}
+Argument Mining: A Machine Learning Perspective | Marco Lippi {Marco Lippi Dblpibxbdhg}; Paolo Torroni {Paolo Torroni Dblptxpaolotorroni}
+Arguing from Similar Positions: An Empirical Analysis | Josh Murphy {Josh Murphy Dblpbhdxihgb}; Elizabeth Black {Elizabeth Black Dblpcbxgbdh}; Michael Luck {Michael Luck Dblpajxggeb}
+ArgP2P: An Argumentative Approach for Intelligent Query Routing in P2P Networks | Ana Lucía Nicolini {Ana Lucía Nicolini Dblpbhdxidaa}; Ana Gabriela Maguitman {Ana Gabriela Maguitman Dblpffxcegf}; Carlos Iván Chesñevar {Carlos Iván Chesñevar Dblpcxcarlosivanchesnevar}
+Persistence and Monotony Properties of Argumentation Semantics | Tjitze Rienstra {Tjitze Rienstra Dblpibxbbbdb}; Chiaki Sakama {Chiaki Sakama Dblpsxchiakisakama}; Leendert W. N. van der Torre {Leendert W. N. van der Torre Dblptxleendertwnvandertorre}
+Argumentation-based Normative Practical Reasoning | Zohreh Shams {Zohreh Shams Dblpbfdxfffh}; Marina De Vos {Marina De Vos Dblpihxiif}; Nir Oren {Nir Oren Dblpjdxcjdd}; Julian A. Padget {Julian A. Padget Dblpafxgijg}; Ken Satoh {Ken Satoh Dblpsxkensatoh}
+The Matrix Approach for Abstract Argumentation Frameworks | Yuming Xu {Yuming Xu Dblphfxfigj}; Claudette Cayrol {Claudette Cayrol Dblpcxclaudettecayrol}
+@session Organizers |
+@talk Organizing committee | Elizabeth Black {Elizabeth Black Dblpcbxgbdh} [organizer]; Sanjay Modgil {Sanjay Modgil Dblpaixbgij} [organizer]; Nir Oren {Nir Oren Dblpjdxcjdd} [organizer]

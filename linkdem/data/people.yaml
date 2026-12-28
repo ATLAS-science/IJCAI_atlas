@@ -1,0 +1,37 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aaron-lane-dblpcafxbjcb, dblp: "205/1921"}
+  - {id: name:allen-lavoie-dblpfgxidjh, dblp: "56/8397"}
+  - {id: name:chris-berg-dblpcbxhgbe, dblp: "21/7614"}
+  - {id: name:darcy-allen-dblpcafxbjed, dblp: "205/1943"}
+  - {id: name:enric-plaza-dblppxenricplaza, dblp: "p/EnricPlaza"}
+  - {id: name:felipe-meneguzzi-dblpbaxjif, dblp: "10/985"}
+  - {id: name:guilherme-krzisch-dblpcafxbjii, dblp: "205/1988"}
+  - {id: name:hao-yan-dblphhxgdba, dblp: "77/6310"}
+  - {id: name:jason-potts-dblpbbfxiidi, dblp: "115/8838"}
+  - {id: name:jeb-webb-dblpbehxeeic, dblp: "147/4482"}
+  - {id: name:karin-clark-dblpcafxbjef, dblp: "205/1945"}
+  - {id: name:liam-lander-dblpcafxbjeb, dblp: "205/1941"}
+  - {id: name:louis-de-koker-dblpcafxbjhc, dblp: "205/1972"}
+  - {id: name:markus-stumptner-dblpsxmarkusstumptner, dblp: "s/MarkusStumptner"}
+  - {id: name:marta-poblet-dblpdixhie, dblp: "38/784"}
+  - {id: name:megan-richardson-dblphjxgddgyb, dblp: "79/6336-1"}
+  - {id: name:nichola-cooper-dblpcafxbjgf, dblp: "205/1965"}
+  - {id: name:nir-oren-dblpjdxcjdd, dblp: "93/2933"}
+  - {id: name:patrick-keyzer-dblpcafxbjce, dblp: "205/1924"}
+  - {id: name:pompeu-casanovas-dblpddxbfje, dblp: "33/1594"}
+  - {id: name:rachelle-bosua-dblpgexbba, dblp: "64/110"}
+  - {id: name:sanmay-das-dblpdaxcchh, dblp: "30/2277"}
+  - {id: name:sean-golz-dblpcafxbjff, dblp: "205/1955"}
+  - {id: name:sue-ann-yap-dblpcafxbjgi, dblp: "205/1968"}
+  - {id: name:wolfgang-mayer-dblpfaxfdbf, dblp: "50/5315"}

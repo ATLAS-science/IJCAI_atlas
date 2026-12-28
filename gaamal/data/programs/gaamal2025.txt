@@ -1,0 +1,7 @@
+# GAAMAL 2025, held with IJCAI 2025
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Large Batch Sharing | Thibault Lahire {Thibault Lahire Dblpdadxejid}
+Diversified Experience Replay for Multi-agent Reinforcement Learning | Guangchong Zhou {Guangchong Zhou Dblpdccxbbhd}; Feng Hong {Feng Hong Dblpgixbcga}; Zeren Zhang {Zeren Zhang Dblpdccxbbah}; Guoliang Fan {Guoliang Fan Dblpdgjxfgfe}
+Making Mahjong Agents Interpretable: A Parameterized Search Approach | Lingfeng Li {Lingfeng Li Dblpahxfifh}; Yunlong Lu {Yunlong Lu Dblpbccxfbbd}; Yongyi Wang {Yongyi Wang Dblpcaxibib}; Qifan Zheng {Qifan Zheng Dblpdfjxgaae}; Wenxin Li {Wenxin Li Dblpccxcaba}
+@session Organizers |
+@talk Organizing committee | Wenxin Li {Wenxin Li Dblpccxcaba} [organizer]; Xingbo Wang {Xingbo Wang Dblpeaxeiig} [organizer]; Yunlong Lu {Yunlong Lu Dblpbccxfbbd} [organizer]

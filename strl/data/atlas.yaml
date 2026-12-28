@@ -1,0 +1,23 @@
+# Settings of the STRL atlas. It has no repository of its own: it lives in
+# the folder strl/ of this conference atlas, and its page is docs/strl/
+# (build: ATLAS_SUB=strl). Made by tools/import_workshops.py.
+id: strl
+short: "STRL"
+name: "International Workshop on Spatio-Temporal Reasoning and Learning"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/IJCAI_atlas
+site: https://atlas-science.github.io/IJCAI_atlas/strl/
+intro: >-
+  Every circle is a person who took part in STRL (International Workshop on Spatio-Temporal Reasoning and Learning).
+  It is about thinking about space and time: left of, inside, before, during.
+  It was held together with IJCAI, the International Joint Conference on Artificial Intelligence (2022-2025), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,23 @@
+# Settings of the 4DMR atlas. It has no repository of its own: it lives in
+# the folder fdmr4/ of this conference atlas, and its page is docs/fdmr4/
+# (build: ATLAS_SUB=fdmr4). Made by tools/import_workshops.py.
+id: fdmr4
+short: "4DMR"
+name: "Challenge and Workshop for 4D Micro-Expression Recognition for Mind Reading"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/IJCAI_atlas
+site: https://atlas-science.github.io/IJCAI_atlas/fdmr4/
+intro: >-
+  Every circle is a person who took part in 4DMR (Challenge and Workshop for 4D Micro-Expression Recognition for Mind Reading).
+  It is about very short changes of a face, seen in three dimensions and in time.
+  It was held together with IJCAI, the International Joint Conference on Artificial Intelligence (2025), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

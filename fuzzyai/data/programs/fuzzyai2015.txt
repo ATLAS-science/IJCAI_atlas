@@ -1,0 +1,12 @@
+# Fuzzy Logic in AI 2015, held with IJCAI 2015
+# source: https://ceur-ws.org/Vol-1424 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Decision-Theoretic Planning with Linguistic Terms in Golog | Stefan Schiffer {Stefan Schiffer Dblpddxfgbbyc}; Alexander Ferrein {Alexander Ferrein Dblpcdxehbc}
+Building a Fuzzy System for Opinion Classification Across Different Domains | Matheus Cardoso {Matheus Cardoso Dblpbghxfcce}; Angelo C. Loula {Angelo C. Loula Dblpehxedcc}; Giovanni Pires {Giovanni Pires Dblpfhxdbaf}
+Fuzzy Logic Models in some Categories | Jirí Mockor {Jirí Mockor Dblpaaxdfed}
+Type-2 Fuzzy Uncertainty in Goal Programming | Juan S. Patino-Callejas {Juan S. Patino-Callejas Dblpbghxfahg}; Krisna Y. Espinosa-Ayala {Krisna Y. Espinosa-Ayala Dblpbghxfcdb}; Juan Carlos Figueroa García {Juan Carlos Figueroa García Dblpgfxdddj}
+Rough-Fuzzy Granularity in the Study of Optical Phenomena | Ana Lucía Dai Pra {Ana Lucía Dai Pra Dblphgxgjbg}; Lucía Isabel Passoni {Lucía Isabel Passoni Dblpbedxfahh}
+Preliminary Study Towards a Fuzzy Model for Visual Attention | Anca L. Ralescu {Anca L. Ralescu Dblpacxbfea}; Isabelle Bloch {Isabelle Bloch Dblpddxbggi}; Roberto M. Cesar {Roberto M. Cesar Dblpcxrobertomarcondescesarjunior}
+Deep Color Semantics for E-commerce Content-based Image Retrieval | Pakizar Shamoi {Pakizar Shamoi Dblpbegxjeci}; Atsushi Inoue {Atsushi Inoue Dblpafxecea}; Hiroharu Kawanaka {Hiroharu Kawanaka Dblpbgxgfd}
+@session Organizers |
+@talk Organizing committee | Irene Díaz {Irene Díaz Dblpabxcabe} [organizer]; Anca L. Ralescu {Anca L. Ralescu Dblpacxbfea} [organizer]; Stefan Schiffer {Stefan Schiffer Dblpddxfgbbyc} [organizer]
