@@ -1,0 +1,21 @@
+edition,year,kind,title,people,session,track,programme
+1,1991,paper,The Next Generation of Information Systems - From Intelligence to Distribution and Cooperation,Mike P. Papazoglou; John Zeleznikow,,,nextis911991.txt
+1,1991,paper,A Data and Operation Model for Advanced Database Systems,Scott Danforth; Eric Simon,,,nextis911991.txt
+1,1991,paper,An Object-Oriented Data Model to Represent Uncertainty in Coupled Artificial Intelligence-Database Systems,Roy George; Bill P. Buckles; Frederick E. Petry,,,nextis911991.txt
+1,1991,paper,Common Architectures for Databases and Knowledge-Based Systems,Innes Jelly; Jonathan Gray,,,nextis911991.txt
+1,1991,paper,The Construction of Maintainable Knowledge Bases,John K. Debenham,,,nextis911991.txt
+1,1991,paper,Adding Qualitative Reasoning to an Organizational Database for Management Decision Support,H. S. Yuen; S. Ho; John Zeleznikow,,,nextis911991.txt
+1,1991,paper,Building Human-Centred Intelligent Cooperative Information Systems with IKEA,Markus Stolze; Matthias Gutknecht; Rolf Pfeifer,,,nextis911991.txt
+1,1991,paper,Database Organization for Qualitative Analysis: The NUDIST System,Tom Richards; Lyn Richards,,,nextis911991.txt
+1,1991,paper,Using a Prolog Engine to Integrate Multiple Knowledge Sources: The KCM/Help-Desk Project,Richard Bland; James R. Cowie; Tom Kane; Charles Rattray; Ian Wilson,,,nextis911991.txt
+1,1991,paper,From Relations to Objects: A Translation Methodology for an Object-Oriented Front-End to RDBMSs,Louis Marinos; R. A. Smit,,,nextis911991.txt
+1,1991,paper,A Framework for Cooperative Adaptable Information Systems,John Vittal; Bernard Silver; William J. Frawley; Glenn A. Iba; Tom Fawcett; Susan Dusseault; John Doleac,,,nextis911991.txt
+1,1991,paper,Problem Solving in Federative Environments: The FRESCO Concept of Cooperative Agents,Stefan Kirn; Andreas Scherer; Gunter Schlageter,,,nextis911991.txt
+1,1991,paper,Heterogeneous Database Integration Architecture Based on a Conversation Theoretic Skeleton,Peter Bernus,,,nextis911991.txt
+1,1991,paper,Coarse-Grained Distributed Agents for Transparent Access to Remote Systems,Steve Laufmann,,,nextis911991.txt
+1,1991,paper,A Forward-Chaining Information Framework,Jay C. Weber,,,nextis911991.txt
+1,1991,paper,Using Negotiation and Coordination in Multi-Agent Intelligent Cooperative Information Systems,Keith J. Werkman,,,nextis911991.txt
+1,1991,paper,A Distributed Cooperative Agents Architecture for Software Development,Jeffrey J. P. Tsai; Ray-Yuan Sheu,,,nextis911991.txt
+1,1991,paper,Knowledge Selection in Large Knowledge Bases,Dimitris Karagiannis; Franz J. Kurfess; Heinz W. Schmidt,,,nextis911991.txt
+1,1991,session,Organizers,,,,nextis911991.txt
+1,1991,talk,Organizing committee,Mike P. Papazoglou (organizer); John Zeleznikow (organizer),Organizers,,nextis911991.txt

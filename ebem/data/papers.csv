@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,The Relevance of Non-Human Errors in Machine Learning,Ricardo Baeza-Yates; Marina Estévez-Almenzar,,,ebem2022.txt
+1,2022,paper,"On Young Children's Exploration, Aha! Moments and Explanations in Model Building for Self-Regulated Problem-Solving",Vicky Charisi; Natalia Díaz Rodríguez; Barbara Mawhin; Luis Merino,,,ebem2022.txt
+1,2022,paper,A Framework for Categorising AI Evaluation Instruments,Anthony G. Cohn; José Hernández-Orallo; Julius Sechang Mboli; Yael Moros-Daval; Zhiliang Xiang; Lexin Zhou,,,ebem2022.txt
+1,2022,paper,"Evaluating Sports Analytics Models: Challenges, Approaches, and Lessons Learned",Jesse Davis; Lotte Bransen; Laurens Devos; Wannes Meert; Pieter Robberechts; Jan Van Haaren; Maaike Van Roy,,,ebem2022.txt
+1,2022,paper,Robustness Testing of Machine Learning Families using Instance-Level IRT-Difficulty,Raül Fabra-Boluda; Cèsar Ferri; Fernando Martínez-Plumed; María José Ramírez-Quintana,,,ebem2022.txt
+1,2022,paper,FERM: A FEature-space Representation Measure for Improved Model Evaluation,Yeu-Shin Fu; Wenbo Ge; Jo Plested,,,ebem2022.txt
+1,2022,paper,Evaluating Understanding on Conceptual Abstraction Benchmarks,Victor Vikram Odouard; Melanie Mitchell,,,ebem2022.txt
+1,2022,paper,Item Response Theory to Evaluate Speech Synthesis: Beyond Synthetic Speech Difficulty,Chaina Santos Oliveira; Ricardo B. C. Prudêncio,,,ebem2022.txt
+1,2022,paper,Evaluating Object Permanence in Embodied Agents using the Animal-AI Environment,Konstantinos Voudouris; Niall Donnelly; Danaja Rutar; Ryan Burnell; John Burden; José Hernández-Orallo; Lucy Cheke,,,ebem2022.txt
+1,2022,paper,Reject Before You Run: Small Assessors Anticipate Big Language Models,Lexin Zhou; Fernando Martínez-Plumed; José Hernández-Orallo; Cèsar Ferri; Wout Schellaert,,,ebem2022.txt
+1,2022,session,Organizers,,,,ebem2022.txt
+1,2022,talk,Organizing committee,José Hernández-Orallo (organizer); Lucy Cheke (organizer); Joshua B. Tenebaum (organizer); Tomer D. Ullman (organizer); Fernando Martínez-Plumed (organizer); Danaja Rutar (organizer); John Burden (organizer); Ryan Burnell (organizer); Wout Schellaert (organizer),Organizers,,ebem2022.txt

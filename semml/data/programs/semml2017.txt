@@ -1,0 +1,14 @@
+# SML 2017, held with IJCAI 2017
+# source: https://ceur-ws.org/Vol-1986 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Long-Term Memory Networks for Question Answering | Fenglong Ma {Fenglong Ma Dblpifxbaifg}; Radha Chitta {Radha Chitta Dblpibxiabh}; Saurabh Kataria {Saurabh Kataria Dblpccxgejbyd}; Jing Zhou {Jing Zhou Dblpabxcdfg}; Palghat Ramesh {Palghat Ramesh Dblpbjjxccii}; Tong Sun {Tong Sun Dblpjjxfaiiyb}; Jing Gao {Jing Gao Dblpghxeideye}
+A Simple Neural Network For Evaluating Semantic Textual Similarity | Yang Shao {Yang Shao Dblpacxcfef}
+Topical Sentence Embedding for Query Focused Document Summarization | Yang Gao {Yang Gao Dblpijxeeacybg}; Linjing Wei {Linjing Wei Dblpcaexccfg}; Heyan Huang {Heyan Huang Dblpchxigig}; Qian Liu {Qian Liu Dblpddxifybc}
+Enhancing Topical Word Semantic for Relevance Feature Selection | Abdullah Semran Alharbi {Abdullah Semran Alharbi Dblpcacxijfa}; Yuefeng Li {Yuefeng Li Dblphexefibyb}; Yue Xu {Yue Xu Dblpcjxdjcfyb}
+Semantic Extraction of Named Entities From Bank Wire Text | Ritesh Ratti {Ritesh Ratti Dblpgbxided}; Himanshu Kapoor {Himanshu Kapoor Dblpaaxfbcd}; Shikhar Sharma {Shikhar Sharma Dblpbghxbjje}; Anshul Solanki {Anshul Solanki Dblpcbhxeiec}; Pankaj Sachdeva {Pankaj Sachdeva Dblpbffxfiaa}
+Data Driven Concept Refinement to Support Avionics Maintenance | Luis Palacios Medinacelli {Luis Palacios Medinacelli Dblpcddxiejg}; Yue Ma {Yue Ma Dblpaixghjeyj}; Gaëlle Lortal {Gaëlle Lortal Dblpeexgjc}; Claire Laudy {Claire Laudy Dblphgxfbd}; Chantal Reynaud {Chantal Reynaud Dblpbfxdbfi}
+Convolutional Neural Networks for Sentiment Classification on Business Reviews | Andreea Salinca {Andreea Salinca Dblpbixbbecj}
+A Hybrid Agent for Automatically Determining and Extracting the 5Ws of Filipino News Articles | Evan Dennison S. Livelo {Evan Dennison S. Livelo Dblpcgbxacij}; Andrea Nicole O. Ver {Andrea Nicole O. Ver Dblpcgaxjiic}; Jedrick L. Chua {Jedrick L. Chua Dblpcgbxabgg}; John Paul S. Yao {John Paul S. Yao Dblpcgbxaeai}; Charibeth K. Cheng {Charibeth K. Cheng Dblpjhxiagd}
+Construction of Viral Hepatitis Bilingual Bibliographic Database with Protein Text Mining and Information Integration Functions | Heng Chen {Heng Chen Dblpaaxija}; Yongjuan Zhang {Yongjuan Zhang Dblpbbixdeci}; Chunhong Lin {Chunhong Lin Dblpcgbxaahh}; Liwen Zhang {Liwen Zhang Dblpjexjaf}; Tao Chen {Tao Chen Dblpgjxfba}
+@session Organizers |
+@talk Organizing committee | Rajaraman Kanagasabai {Rajaraman Kanagasabai Dblprxkanagasabairajaraman} [organizer]; Ahsan Morshed {Ahsan Morshed Dblpbbixajdj} [organizer]; Hemant Purohit {Hemant Purohit Dblphhxdjaeohio} [organizer]

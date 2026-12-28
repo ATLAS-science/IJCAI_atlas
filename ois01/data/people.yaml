@@ -1,0 +1,68 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alan-flett-dblpiaxbgae, dblp: "80/1604"}
+  - {id: name:aldo-gangemi-dblpcixgfae, dblp: "28/6504"}
+  - {id: name:alessandro-oltramari-dblpcdxcdfa, dblp: "23/2350"}
+  - {id: name:alexander-maedche-dblpdexfja, dblp: "34/590"}
+  - {id: name:alexandre-delteil-dblpgixddgd, dblp: "68/3363"}
+  - {id: name:asuncion-gomez-perez-dblpidxfdbc, dblp: "83/5312"}
+  - {id: name:bogdan-stanescu-dblpcbxbebd, dblp: "21/1413"}
+  - {id: name:carole-a-goble-dblpgxcaroleagoble, dblp: "g/CaroleAGoble"}
+  - {id: name:catalin-balan-dblpfixcchd, dblp: "58/2273"}
+  - {id: name:catherine-faron-zucker-dblpfxcatherinefaronzucker, dblp: "f/CatherineFaronZucker"}
+  - {id: name:claudio-masolo-dblpghxdgbe, dblp: "67/3614"}
+  - {id: name:dean-m-jones-dblpjgxiae, dblp: "96/804"}
+  - {id: name:didier-mousseau-dblpjgxcide, dblp: "96/2834"}
+  - {id: name:elena-popovici-dblpecxebcf, dblp: "42/4125"}
+  - {id: name:enrico-motta-dblpmxenricomotta, dblp: "m/EnricoMotta"}
+  - {id: name:fabien-gandon-dblpgxfabienlgandon, dblp: "g/FabienLGandon"}
+  - {id: name:gerd-stumme-dblpsxgerdstumme, dblp: "s/GerdStumme"}
+  - {id: name:gerhard-schuster-dblpjfxghee, dblp: "95/6744"}
+  - {id: name:gheorghe-tecuci-dblpacxdbji, dblp: "02/3198"}
+  - {id: name:heiner-stuckenschmidt-dblpfaxfijf, dblp: "50/5895"}
+  - {id: name:helena-sofia-pinto-dblppxhelenasofiapinto, dblp: "p/HelenaSofiaPinto"}
+  - {id: name:holger-neumann-dblpbijxjjje, dblp: "189/9994"}
+  - {id: name:holger-wache-dblpgdxbhfd, dblp: "63/1753"}
+  - {id: name:ian-horrocks-dblphxianhorrocks, dblp: "h/IanHorrocks"}
+  - {id: name:jerome-euzenat-dblpifxbjc, dblp: "85/192"}
+  - {id: name:joanna-golebiowska-dblpaaxghfb, dblp: "00/6751"}
+  - {id: name:joao-pavao-martins-dblpeixdchj, dblp: "48/3279"}
+  - {id: name:john-domingue-dblpdxjohndomingue, dblp: "d/JohnDomingue"}
+  - {id: name:maria-vargas-vera-dblpfbxebfb, dblp: "51/4151"}
+  - {id: name:mark-a-musen-dblpjbxfcbi, dblp: "91/5218"}
+  - {id: name:michael-erdmann-dblpejxbcf, dblp: "49/125"}
+  - {id: name:michael-gruninger-dblpcjxecch, dblp: "29/4227"}
+  - {id: name:michael-uschold-dblpijxgibh, dblp: "89/6817"}
+  - {id: name:michel-klein-dblpgixjfbg, dblp: "68/9516"}
+  - {id: name:mihai-boicu-dblphcxecdc, dblp: "72/4232"}
+  - {id: name:mike-brown-dblpbhxfebf, dblp: "17/5415"}
+  - {id: name:natalya-fridman-noy-dblpnxnatalyafridmannoy, dblp: "n/NatalyaFridmanNoy"}
+  - {id: name:nicola-guarino-dblpgfxghhi, dblp: "65/6778"}
+  - {id: name:noriaki-izumi-dblpeaxecca, dblp: "40/4220"}
+  - {id: name:olivier-corby-dblpcxoliviercorby, dblp: "c/OlivierCorby"}
+  - {id: name:oscar-corcho-dblpfaxdbdi, dblp: "50/3138"}
+  - {id: name:paul-o-brien-dblpcdexeeff, dblp: "234/4455"}
+  - {id: name:robert-stevens-dblpsxrobertstevens, dblp: "s/RobertStevens"}
+  - {id: name:rose-dieng-kuntz-dblpdxrosedieng, dblp: "d/RoseDieng"}
+  - {id: name:sean-bechhofer-dblphixfigg, dblp: "78/5866"}
+  - {id: name:sebastian-hubner-dblpjfxfeid, dblp: "95/5483"}
+  - {id: name:simon-buckingham-shum-dblpjfxdbie, dblp: "95/3184"}
+  - {id: name:steffen-staab-dblpsxsteffenstaab, dblp: "s/SteffenStaab"}
+  - {id: name:takahira-yamaguchi-dblpdfxcadf, dblp: "35/2035"}
+  - {id: name:thomas-vogele-dblpvxthomasjvogele, dblp: "v/ThomasJVogele"}
+  - {id: name:trevor-j-m-bench-capon-dblpbxtjmbenchcapon, dblp: "b/TJMBenchCapon"}
+  - {id: name:ubbo-visser-dblpjfxggif, dblp: "95/6685"}
+  - {id: name:valentina-a-m-tamma-dblpegxehdf, dblp: "46/4735"}
+  - {id: name:wolfgang-wohner-dblpgdxcaf, dblp: "63/205"}
+  - {id: name:yannis-kalfoglou-dblpdexgeah, dblp: "34/6407"}
+  - {id: name:zhan-cui-dblpgexccij, dblp: "64/2289"}

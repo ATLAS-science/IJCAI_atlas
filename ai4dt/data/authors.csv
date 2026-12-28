@@ -1,0 +1,32 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:felix-theusch-dblpdffxcbbh,Felix Theusch,,1,0,0,0,0,1,0,2023,2024,2023 2024,4,1,high,one spelling of the name
+name:achim-guldner-dblpbdexeegb,Achim Guldner,,1,0,0,0,0,0,0,2023,2023,2023,4,1,high,one spelling of the name
+name:ana-roxin-dblpfcxjjic,Ana Roxin,,1,0,0,0,0,0,0,2024,2024,2024,2,3,high,one spelling of the name
+name:anthony-dumas-dblpdhbxhahf,Anthony Dumas,,1,0,0,0,0,0,0,2024,2024,2024,2,3,high,one spelling of the name
+name:bruno-giunta-dblpdijxfdaa,Bruno Giunta,,1,0,0,0,0,0,0,2024,2024,2024,6,0,high,one spelling of the name
+name:christopher-j-seebregts-dblpfixfdfi,Christopher J. Seebregts,,1,0,0,0,0,0,0,2023,2023,2023,1,5,high,one spelling of the name
+name:deshendran-moodley-dblpiaxdbb,Deshendran Moodley,,1,0,0,0,0,0,0,2023,2023,2023,1,5,high,one spelling of the name
+name:do-van-nguyen-dblpbdgxidib,Do-Van Nguyen,,1,0,0,0,0,0,0,2024,2024,2024,2,4,high,one spelling of the name
+name:gayo-diallo-dblpchxceih,Gayo Diallo,,1,0,0,0,0,0,0,2023,2023,2023,0,7,high,one spelling of the name
+name:gianni-bagni-dblpdbxeiee,Gianni Bagni,,1,0,0,0,0,0,0,2024,2024,2024,6,0,high,one spelling of the name
+name:giovanni-tonno-dblpdijxfcjc,Giovanni Tonno,,1,0,0,0,0,0,0,2024,2024,2024,6,0,high,one spelling of the name
+name:hangdong-bu-dblpdijxfdad,Hangdong Bu,,1,0,0,0,0,0,0,2024,2024,2024,1,6,high,one spelling of the name
+name:kanika-goyal-dblpdbjxcjbb,Kanika Goyal,,1,0,0,0,0,0,0,2024,2024,2024,6,0,high,one spelling of the name
+name:koji-zettsu-dblpegxbie,Koji Zettsu,,1,0,0,0,0,0,0,2024,2024,2024,2,4,high,one spelling of the name
+name:krishna-sai-sudhir-aripirala-dblpdgdxbjic,Krishna Sai Sudhir Aripirala,,1,0,0,0,0,0,0,2023,2023,2023,3,2,high,one spelling of the name
+name:lukas-seemann-dblpdeaxeede,Lukas Seemann,,1,0,0,0,0,0,0,2023,2023,2023,4,1,high,one spelling of the name
+name:minh-son-dao-dblpbcxgdca,Minh-Son Dao,,1,0,0,0,0,0,0,2024,2024,2024,2,4,high,one spelling of the name
+name:ralph-bergmann-dblpbxralphbergmann,Ralph Bergmann,,1,0,0,0,0,0,0,2023,2023,2023,4,1,high,one spelling of the name
+name:riccardo-carta-dblpbfhxhgbe,Riccardo Carta,,1,0,0,0,0,0,0,2024,2024,2024,6,0,high,one spelling of the name
+name:sakhinana-sagar-srinivas-dblpdacxahdbyb,Sakhinana Sagar Srinivas,,1,0,0,0,0,0,0,2023,2023,2023,3,2,high,one spelling of the name
+name:sheng-bao-dblpjcxdaej,Sheng Bao,,1,0,0,0,0,0,0,2024,2024,2024,1,6,high,one spelling of the name
+name:shivam-gupta-dblpcjxiida,Shivam Gupta,,1,0,0,0,0,0,0,2023,2023,2023,3,2,high,one spelling of the name
+name:stefan-naumann-dblpaixbdbd,Stefan Naumann,,1,0,0,0,0,0,0,2023,2023,2023,4,1,high,one spelling of the name
+name:stephane-reynaud-dblpahxiaeg,Stéphane Reynaud,,1,0,0,0,0,0,0,2024,2024,2024,2,3,high,one spelling of the name
+name:tiziano-roma-dblpdijxfdac,Tiziano Roma,,1,0,0,0,0,0,0,2024,2024,2024,6,0,high,one spelling of the name
+name:valentina-gori-dblpdbbxdhie,Valentina Gori,,1,0,0,0,0,0,0,2024,2024,2024,6,0,high,one spelling of the name
+name:venkataramana-runkana-dblpahxiiad,Venkataramana Runkana,,1,0,0,0,0,0,0,2023,2023,2023,3,2,high,one spelling of the name
+name:diego-reforgiato-recupero-dblprxdiegoreforgiatorecupero,Diego Reforgiato Recupero,,0,0,0,0,0,2,0,2023,2024,2023 2024,0,-1,medium,"speaker or session chair only, known by name"
+name:gianfranco-lombardo-dblpcbfxidfg,Gianfranco Lombardo,,0,0,0,0,0,2,0,2023,2024,2023 2024,0,-1,medium,"speaker or session chair only, known by name"
+name:giuseppe-vizzari-dblpbjxbgfa,Giuseppe Vizzari,,0,0,0,0,0,2,0,2023,2024,2023 2024,0,-1,medium,"speaker or session chair only, known by name"
+name:marco-picone-dblpgcxhefhyb,Marco Picone,,0,0,0,0,0,2,0,2023,2024,2023 2024,0,-1,medium,"speaker or session chair only, known by name"

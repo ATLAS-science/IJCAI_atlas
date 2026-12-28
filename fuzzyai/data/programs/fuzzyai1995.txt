@@ -1,0 +1,24 @@
+# Fuzzy Logic in AI 1995, held with IJCAI 1995
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Constructing Prioritized Fuzzy Models | Ronald R. Yager {Ronald R. Yager Dblpyxronaldryager}
+Integrating Activities with Neurofuzzy Distributed Systems | Adriane Beatriz de Souza Serapião {Adriane Beatriz de Souza Serapião Dblpjgxegec}; A. F. Rocha {A. F. Rocha Dblpabxbhah}
+The Use of Fuzzy Representation in a CBR System for Mesh Design | Neil Hurley {Neil Hurley Dblpigxchhi}
+FLIP++: A Fuzzy Logic Inference Processor Library | Markus Bonner {Markus Bonner Dblpfaxcjhc}; Stefan Mayer {Stefan Mayer Dblphjxfbja}; Andreas Raggl {Andreas Raggl Dblpefxgaeh}; Wolfgang Slany {Wolfgang Slany Dblpsxwolfgangslany}
+Fuzzy Reasoning and Applications for Intelligent Scheduling of Robots | Eugene Levner {Eugene Levner Dblpfgxgeic}; Leonid K. Meyzin {Leonid K. Meyzin Dblpgaxief}; Alexander Ptuskin {Alexander Ptuskin Dblpbixfadg}
+Fuzzy Logic as Interfacing Technique in Hybrid AI-Systems | Christoph S. Herrmann {Christoph S. Herrmann Dblpjhxbbcd}
+Extracting Knowledge from Data Using an Intelligent Fuzzy Data Browser | James F. Baldwin {James F. Baldwin Dblpgfxgafi}; Trevor P. Martin {Trevor P. Martin Dblpmxtrevorpmartin}
+Fuzzy Systems with Learning Capability | Shigeo Abe {Shigeo Abe Dblpafxfeaa}
+Automatic Knowledge Base Tuning | Les M. Sztandera {Les M. Sztandera Dblpcixbcdg}
+A Fuzzy-Based Approach to the Analysis of Financial Investments | Vincenzo Loia {Vincenzo Loia Dblpdfxdccc}; Sergio Scandizzo {Sergio Scandizzo Dblpdjxefce}
+Searching for the Organizational Memory Using Fuzzy Modeling | Alessandro Cannavacciuolo {Alessandro Cannavacciuolo Dblpgixbjde}; Guido Capaldo {Guido Capaldo Dblpijxbhci}; Aldo G. S. Ventre {Aldo G. S. Ventre Dblpihxhdhf}; Antonio Volpe {Antonio Volpe Dblpcfxebgg}; Giuseppe Zollo {Giuseppe Zollo Dblphdxcgei}
+Fuzzy Geodesic Distance in Images | Isabelle Bloch {Isabelle Bloch Dblpddxbggi}
+Using Fuzzy Information in Knowledge Guided Segmentation of Brain Tumors | Matthew C. Clark {Matthew C. Clark Dblpejxceee}; Lawrence O. Hall {Lawrence O. Hall Dblpfcxbaf}; Dmitry B. Goldgof {Dmitry B. Goldgof Dblpgxdmitrybgoldgof}; Martin L. Silbiger {Martin L. Silbiger Dblpgfxdcfb}
+FEDGE - Fuzzy Edge Detection by Fuzzy Categorization and Classification of Edges | Kenneth H. L. Ho {Kenneth H. L. Ho Dblpcgxdih}; Noboru Ohmishi {Noboru Ohmishi Dblpfbxffdc}
+Towards Hybrid Spatial Reasoning | Hans W. Guesgen {Hans W. Guesgen Dblpjbxfbga}
+Mobile Robot Localization Using Fuzzy Maps | Jorge Gasós {Jorge Gasós Dblpejxgigb}; Alejandro Martín {Alejandro Martín Dblphaxcagc}
+Structure Cognition from Images | Anca L. Ralescu {Anca L. Ralescu Dblpacxbfea}; James G. Shanahan {James G. Shanahan Dblpiixfgcc}
+Towards Possibilistic Decision Theory | Didier Dubois {Didier Dubois Dblpdxdidierdubois}; Henri Prade {Henri Prade Dblppxhenriprade}
+Measurement-Theoretic Frameworks for Fuzzy Set Theory | Taner Bilgiç {Taner Bilgiç Dblpcgxgdge}; I. Burhan Türksen {I. Burhan Türksen Dblpgcxcifa}
+A Resemblance Approach to Analogical Reasoning Functions | Bernadette Bouchon-Meunier {Bernadette Bouchon-Meunier Dblpbxbernadettebouchonmeunier}; Llorenç Valverde {Llorenç Valverde Dblphjxbgfe}
+@session Organizers |
+@talk Organizing committee | Trevor P. Martin {Trevor P. Martin Dblpmxtrevorpmartin} [organizer]; Anca L. Ralescu {Anca L. Ralescu Dblpacxbfea} [organizer]

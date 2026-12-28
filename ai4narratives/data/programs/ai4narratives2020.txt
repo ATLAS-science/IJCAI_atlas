@@ -1,0 +1,16 @@
+# AI4Narratives 2020, held with IJCAI 2020
+# source: https://ceur-ws.org/Vol-2794 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+The Ants Have Megaphones Now: Text Mining and Summarization for News and Social Media Streams | Georgiana Ifrim {Georgiana Ifrim Dblpbbxgbej}
+Comixify: turning videos into comics | Tomasz Trzcinski {Tomasz Trzcinski Dblpafxbbeai}
+IdeaNet: Potential Opportunity Discovery for Business Innovation | O-Joun Lee {O-Joun Lee Dblpbgaxbfhj}; Sung Youn Park {Sung Youn Park Dblpdacxgigc}; Jin-Taek Kim {Jin-Taek Kim Dblpcbaxjeca}
+THEaiTRE: Artificial Intelligence to Write a Theatre Play | Rudolf Rosa {Rudolf Rosa Dblpbbhxcifb}; Ondrej Dusek {Ondrej Dusek Dblpbcgxihdj}; Tom Kocmi {Tom Kocmi Dblpbifxbddd}; David Marecek {David Marecek Dblpcdxhcei}; Tomás Musil {Tomás Musil Dblpcafxjabj}; Patrícia Schmidtová {Patrícia Schmidtová Dblpcgixfhhg}; Dominik Jurko {Dominik Jurko Dblpcgixfjdd}; Ondrej Bojar {Ondrej Bojar Dblphdxdajh}; Daniel Hrbek {Daniel Hrbek Dblpcgixfjdi}; David Kosták {David Kosták Dblpcfdxbefa}; Martina Kinská {Martina Kinská Dblpcgixfigc}; Josef Dolezal {Josef Dolezal Dblpcgixfjig}; Klára Vosecká {Klára Vosecká Dblpcgixfhbe}
+Finite State Machines and Live Emergent Narrative Theatre | Craig Paul Green {Craig Paul Green Dblpchhxbhic}
+Storytelling AI: A Generative Approach to Story Narration | Sonali Fotedar {Sonali Fotedar Dblpcifxahch}; Koen Vannisselroij {Koen Vannisselroij Dblpcifxahhd}; Shama Khalil {Shama Khalil Dblpcifxahfh}; Bas Ploeg {Bas Ploeg Dblpcifxahci}
+Relation Clustering in Narrative Knowledge Graphs | Simone Mellace {Simone Mellace Dblpcefxdfbc}; Vani Kanjirangat {Vani Kanjirangat Dblpciaxjbhd}; Alessandro Antonucci {Alessandro Antonucci Dblpgixdadb}
+Mastering the Media Hype: Methods for Deduplication of Conflict Events from News Reports | Vanni Zavarella {Vanni Zavarella Dblpdaxdbjf}; Jakub Piskorski {Jakub Piskorski Dblphbxbjec}; Camelia Ignat {Camelia Ignat Dblphgxdeea}; Hristo Tanev {Hristo Tanev Dblpfcxcibj}; Martin Atkinson {Martin Atkinson Dblpaaxbhde}
+A Rule-Based Model of Emotion Appraisal for Narratives | Vincenzo Lombardo {Vincenzo Lombardo Dblpdcxdfii}; Beatrice Osella {Beatrice Osella Dblpcifxahcc}
+Confirming the Generalizability of a Chain-Based Animacy Detector | Labiba Jahan {Labiba Jahan Dblpccexgaeh}; W. Victor H. Yarlott {W. Victor H. Yarlott Dblpbjbxidch}; Rahul Mittal {Rahul Mittal Dblpciaxadec}; Mark A. Finlayson {Mark A. Finlayson Dblpchxiiif}
+Story Fragment Stitching: The Case of the Story of Moses | Mohammed Aldawsari {Mohammed Aldawsari Dblpcefxigfg}; Ehsaneddin Asgari {Ehsaneddin Asgari Dblpbchxbcfh}; Mark A. Finlayson {Mark A. Finlayson Dblpchxiiif}
+@session Organizers |
+@talk Organizing committee | Alípio Mário Jorge {Alípio Mário Jorge Dblpjxalipiomariojorge} [organizer]; Ricardo Campos {Ricardo Campos Dblpdixcjgdyb} [organizer]; Adam Jatowt {Adam Jatowt Dblpjxadamjatowt} [organizer]; Akiko Aizawa {Akiko Aizawa Dblpgdxbgaa} [organizer]

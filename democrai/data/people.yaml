@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aaditya-bhatia-dblpdbexcdij, dblp: "314/2389"}
+  - {id: name:alan-ruth-dblpeebxcebf, dblp: "441/2415"}
+  - {id: name:anastasija-nikiforova-dblpccgxbdib, dblp: "226/1381"}
+  - {id: name:christopher-ong-dblpcjxfdib, dblp: "29/5381"}
+  - {id: name:djallel-bouneffouf-dblpefxbbceayb, dblp: "45/11240-1"}
+  - {id: name:eduardo-alonso-dblpfgxhaah, dblp: "56/7007"}
+  - {id: name:gita-sukthankar-dblpfexbjbj, dblp: "54/1919"}
+  - {id: name:isaac-robinson-dblpcfixfabd, dblp: "258/5013"}
+  - {id: name:jawad-ahmad-haqbeen-dblpcbjxdhic, dblp: "219/3782"}
+  - {id: name:lukasz-przysucha-dblpbjixfcii, dblp: "198/5288"}
+  - {id: name:marc-antoine-parent-dblphixfeej, dblp: "78/5449"}
+  - {id: name:marc-serramia-dblpbifxeiic, dblp: "185/4882"}
+  - {id: name:mie-tsujimoto-dblpdjhxgbea, dblp: "397/6140"}
+  - {id: name:nowayer-alrashidi-dblpddfxcjcb, dblp: "335/2921"}
+  - {id: name:qinglin-cui-dblpdjhxgcgd, dblp: "397/6263"}
+  - {id: name:rafik-hadfi-dblpbbgxjdei, dblp: "116/9348"}
+  - {id: name:ratip-emin-berker-dblpdbfxiiah, dblp: "315/8807"}
+  - {id: name:sara-migliorini-dblpdbfxajjfyc, dblp: "315/0995-2"}
+  - {id: name:shichao-liu-dblpbdexfggbyb, dblp: "134/5661-1"}
+  - {id: name:shun-shiramatsu-dblpedxgddg, dblp: "43/6336"}
+  - {id: name:silvia-casacuberta-dblpcicxhbcf, dblp: "282/7125"}
+  - {id: name:susumu-ohnuma-dblpciixhgcb, dblp: "288/7621"}
+  - {id: name:takayuki-ito-dblpcexbfdfyb, dblp: "24/1535-1"}
+  - {id: name:tomohiro-hara-dblpbcaxfeah, dblp: "120/5407"}
+  - {id: name:victor-abia-alonso-dblpdgaxejih, dblp: "360/4987"}
+  - {id: name:yukihide-shibata-dblpdjhxfjdc, dblp: "397/5932"}
+  - {id: name:yume-souma-dblpdjhxgcch, dblp: "397/6227"}

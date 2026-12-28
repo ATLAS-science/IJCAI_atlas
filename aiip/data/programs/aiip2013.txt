@@ -1,0 +1,10 @@
+# AIIP 2013, held with IJCAI 2013
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Demand-driven power saving by multiagent negotiation for HVAC control | Yi-Ting Tsao {Yi-Ting Tsao Dblpgfxfjgb}; Jane Yung-jen Hsu {Jane Yung-jen Hsu Dblpffxigg}
+Interdependent multi-issue negotiation for energy exchange in remote communities | Muddasser Alam {Muddasser Alam Dblpbchxgeaa}; Alex Rogers {Alex Rogers Dblpdhxeiej}; Sarvapali D. Ramchurn {Sarvapali D. Ramchurn Dblpibxbhbj}
+A motion detection system for video surveillance | Andrea Moio {Andrea Moio Dblpbccxcgae}; Lorenza Saitta {Lorenza Saitta Dblpsxlorenzasaitta}; Attilio Giordana {Attilio Giordana Dblpgxattiliogiordana}
+A framework for short-term activity-aware load forecasting | Yong Ding {Yong Ding Dblpefxefajyb}; Martin Alexander Neumann {Martin Alexander Neumann Dblpbfxbaceh}; Per Goncalves da Silva {Per Goncalves da Silva Dblpdjxjghh}; Michael Beigl {Michael Beigl Dblpjhxebhi}
+@session Talks and panels |
+@invited Real-life activity recognition: recognizing reading activities | Kai Kunze {Kai Kunze Dblpeexfbaj}
+@session Organizers |
+@talk Organizing committee | Sebastian Bader {Sebastian Bader Dblpaaxdbfayb} [organizer]; Anika Schumann {Anika Schumann Dblpeaxdaih} [organizer]; Stephan Sigg {Stephan Sigg Dblpicxfbff} [organizer]

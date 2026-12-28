@@ -1,0 +1,17 @@
+# All Fuzzy Logic in AI workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 1991, dates: "August 24-30, 1991", place: "Sydney, Australia", web: "https://doi.org/10.1007/3-540-58279-7", program: "fuzzyai1991.txt", checked: true, host: ijcai}
+- {n: 2, year: 1993, dates: "August 28 - September 3, 1993", place: "Chambéry, France", web: "https://doi.org/10.1007/3-540-58409-9", program: "fuzzyai1993.txt", checked: true, host: ijcai}
+- {n: 3, year: 1995, dates: "August 20-25, 1995", place: "Montreal, Canada", web: "https://doi.org/10.1007/3-540-62474-0", program: "fuzzyai1995.txt", checked: true, host: ijcai}
+- {n: 4, year: 1997, dates: "August 23-29, 1997", place: "Nagoya, Japan", web: "https://doi.org/10.1007/BFb0095066", program: "fuzzyai1997.txt", checked: true, host: ijcai}
+- {n: 5, year: 2015, dates: "July 25-31, 2015", place: "Buenos Aires, Argentina", web: "https://ceur-ws.org/Vol-1424", program: "fuzzyai2015.txt", checked: true, host: ijcai}

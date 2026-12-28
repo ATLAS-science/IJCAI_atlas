@@ -1,0 +1,21 @@
+# ODS 2003, held with IJCAI 2003
+# source: https://ceur-ws.org/Vol-71/ (read 2026-12-28)
+On Ontology-based Querying | Troels Andreasen {Troels Andreasen Dblpecxcfig}; Henrik Bulskov {Henrik Bulskov Dblpjcxcdfa}; Rasmus Knappe {Rasmus Knappe Dblpegxdgdb}
+Context Matching for Electronic Marketplaces - A Case Study | Matteo Bonifacio {Matteo Bonifacio Dblpecxdhgd}; Antonia Donà {Antonia Donà Dblphjxcjie}; Alessandra Molani {Alessandra Molani Dblpifxecdg}; Luciano Serafini {Luciano Serafini Dblpsxlucianoserafini}
+Statistics Gathering for Learning from Distributed, Heterogeneous and Autonomous Data Sources | Doina Caragea {Doina Caragea Dblpeaxcaji}; Jaime Reinoso {Jaime Reinoso Dblphixbccf}; Adrian Silvescu {Adrian Silvescu Dblpbfxdeee}; Vasant G. Honavar {Vasant G. Honavar Dblphxvasanthonavar}
+An Ontology for Context-Aware Pervasive Computing Environments | Harry Chen {Harry Chen Dblpbgxgjdgyb}; Tim Finin {Tim Finin Dblpfxtwfinin}; Anupam Joshi {Anupam Joshi Dblpjxanupamjoshi}
+An Environment for Development of Semantic Web Services | Óscar Corcho {Óscar Corcho Dblpfaxdbdi}; Mariano Fernández-López {Mariano Fernández-López Dblpcfxgidb}; Asunción Gómez-Pérez {Asunción Gómez-Pérez Dblpidxfdbc}; Manuel Lama {Manuel Lama Dblpfixehae}
+OntoVote: A Scalable Distributed Votes Collecting Mechanism for Ontology Drift of P2P Platforms | Yanfeng Ge {Yanfeng Ge Dblpcixifej}; Yong Yu {Yong Yu Dblpedxfgifyb}; Xing Zhu; Shen Huang {Shen Huang Dblpjaxidj}; Min Xu {Min Xu Dblpajxayb}
+Semantic Matching | Fausto Giunchiglia {Fausto Giunchiglia Dblpgxfaustogiunchiglia}; Pavel Shvaiko {Pavel Shvaiko Dblpjhxegad}
+A Component-Based Framework for Ontology Evolution | Michel C. A. Klein {Michel C. A. Klein Dblpkxmcaklein}; Natalya Fridman Noy {Natalya Fridman Noy Dblpnxnatalyafridmannoy}
+Human Centred Ontology Management with HCONE | Konstantinos Kotis {Konstantinos Kotis Dblpejxfccj}; George A. Vouros {George A. Vouros Dblpvxgeorgeavouros}
+Engaging Prolog with RDF | Borys Omelayenko {Borys Omelayenko Dblpejxghia}
+The Sigma Ontology Development Environment | Adam Pease {Adam Pease Dblpcgxgcgi}
+A Target-Centric Ontology for Intrusion Detection | John Pinkston {John Pinkston Dblphfxfejh}; Jeffrey Undercoffer {Jeffrey Undercoffer Dblpdaxddfg}; Anupam Joshi {Anupam Joshi Dblpjxanupamjoshi}; Tim Finin {Tim Finin Dblpfxtwfinin}
+Ontologies in a Pervasive Computing Environment | Anand Ranganathan {Anand Ranganathan Dblphdxgdcd}; Robert E. McGrath {Robert E. McGrath Dblpddxfagc}; Roy H. Campbell {Roy H. Campbell Dblpcxroyhcampbell}; M. Dennis Mickunas
+Engineering a Complex Ontology with Time | Jorge Santos {Jorge Santos Dblpejxdjafyb}; Steffen Staab {Steffen Staab Dblpsxsteffenstaab}
+Ontologies for Learning Agents: Problems, Solutions and Directions | Bogdan Stanescu {Bogdan Stanescu Dblpcbxbebd}; Cristina Boicu {Cristina Boicu Dblpggxfefj}; Gabriel Balan {Gabriel Balan Dblpbcixgiaa}; Marcel Barbulescu {Marcel Barbulescu Dblpejxbfga}; Mihai Boicu {Mihai Boicu Dblphcxecdc}; Gheorghe Tecuci {Gheorghe Tecuci Dblpacxdbji}
+Compiling Complex Terminologies for Query Processing | Heiner Stuckenschmidt {Heiner Stuckenschmidt Dblpfaxfijf}
+Ontologies for World Modeling in Autonomous Vehicles | Michael Uschold {Michael Uschold Dblpijxgibh}; Ron Provine {Ron Provine Dblpchxbici}; Scott Smith {Scott Smith Dblpgaxcahh}; Craig Schlenoff {Craig Schlenoff Dblpjdxfica}; Stephen B. Balakirsky {Stephen B. Balakirsky Dblpaaxgggg}
+@session Organizers |
+@talk Organizing committee | Fausto Giunchiglia {Fausto Giunchiglia Dblpgxfaustogiunchiglia} [organizer]; Asunción Gómez-Pérez {Asunción Gómez-Pérez Dblpidxfdbc} [organizer]; Adam Pease {Adam Pease Dblpcgxgcgi} [organizer]; Heiner Stuckenschmidt {Heiner Stuckenschmidt Dblpfaxfijf} [organizer]; York Sure {York Sure Dblpsxyorksure} [organizer]; Steven Willmott {Steven Willmott Dblphgxddga} [organizer]

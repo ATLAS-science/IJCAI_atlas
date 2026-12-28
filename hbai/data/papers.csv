@@ -1,0 +1,61 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,EEGNAS: Neural Architecture Search for Electroencephalography Data Analysis and Decoding,Elad Rapaport; Oren Shriki; Rami Puzis,,,hbai2019.txt
+1,2019,paper,Multi-task Dictionary Learning Based on Convolutional Neural Networks for Longitudinal Clinical Score Predictions in Alzheimer's Disease,Qunxi Dong; Jie Zhang; Qingyang Li; Paul M. Thompson; Richard J. Caselli; Jieping Ye; Yalin Wang,,,hbai2019.txt
+1,2019,paper,A Robust Automated Pipeline for Localizing SEEG Electrode Contacts,Zefan Lin; Guofu Wang; Jiaru Cheng; Yaoxin Lin; Jianping Liu; Jiayin Lin; Guomin Luan; Jie Luo,,,hbai2019.txt
+1,2019,paper,Early Diagnosis of Alzheimer's Disease Based on Deep Learning and GWAS,Dan Pan; Yin Huang; An Zeng; Longfei Jia; Xiaowei Song,,,hbai2019.txt
+1,2019,paper,Trends and Features of Human Brain Research Using Artificial Intelligence Techniques: A Bibliometric Approach,Xieling Chen; Xinxin Zhang; Haoran Xie; Fu Lee Wang; Jun Yan; Tianyong Hao,,,hbai2019.txt
+1,2019,paper,Investigating Lexical and Semantic Cognition by Using Neural Network to Encode and Decode Brain Imaging,Lu Cao; Yue Zhang,,,hbai2019.txt
+1,2019,paper,Applying Attention Mechanism and Deep Neural Network for Medical Object Segmentation and Classification in X-Ray Fluoroscopy Images,Yong Zhang; Jun Yan; Haitao Huang; Christopher Yencha,,,hbai2019.txt
+1,2019,paper,Effect of Age on Postural Balance and Control: Graph Based Connectivity Analysis on Brain Network,Oishee Mazumder; Kingshuk Chakravarty; Debatri Chatterjee; Soumya Jyoti Banerjee; Aniruddha Sinha,,,hbai2019.txt
+1,2019,paper,Intraoperative Accurate Automatic Modeling of Skull Defects with Neuronavigation System,Yangjie Xie; Rongqian Yang,,,hbai2019.txt
+1,2019,paper,Task-Nonspecific and Modality-Nonspecific AI,Juyang Weng; Juan L. Castro-Garcia; Zejia Zheng; Xiang Wu,,,hbai2019.txt
+1,2019,paper,Brain Research and Arbitrary Multiscale Quantum Uncertainty,Rodolfo A. Fiorini,,,hbai2019.txt
+1,2019,paper,Implicit Cognition and Understanding Unobserved Human Mind States by Machines,Amy Wenxuan Ding,,,hbai2019.txt
+1,2019,paper,Learning Preferences in a Cognitive Decision Model,Taher Rahgooy; K. Brent Venable,,,hbai2019.txt
+1,2019,paper,Neural Networks as Model Selection with Incremental MDL Normalization,Baihan Lin,,,hbai2019.txt
+1,2019,paper,Tensor Super-Resolution with Generative Adversarial Nets: A Large Image Generation Approach,Zihan Ding; Xiao-Yang Liu; Miao Yin; Linghe Kong,,,hbai2019.txt
+1,2019,paper,"Avoiding Implementation Pitfalls of ""Matrix Capsules with EM Routing"" by Hinton et al",Ashley Daniel Gritzman,,,hbai2019.txt
+1,2019,paper,Adaptive Joint Attention with Reinforcement Training for Convolutional Image Caption,Ruoyu Chen; Zhongnian Li; Daoqiang Zhang,,,hbai2019.txt
+1,2019,paper,Visualizing Emotional States: A Method Based on Human Brain Activity,Yanfang Long; Wanzeng Kong; Xuanyu Jin; Jili Shang; Can Yang,,,hbai2019.txt
+1,2019,paper,Unified Image Aesthetic Prediction via Scanpath-Guided Feature Aggregation Network,Xiaodan Zhang; Xinbo Gao; Wen Lu; Ying Yu; Lihuo He,,,hbai2019.txt
+1,2019,paper,Consistent and Specific Multi-view Relative-Transform Classification,Siyuan Ping; Long Zhang; Xing Wang; Guoxian Yu,,,hbai2019.txt
+1,2019,paper,Affinity Propagation Clustering Using Centroid-Deviation-Distance Based Similarity,Yifan Xie; Xing Wang; Long Zhang; Guoxian Yu,,,hbai2019.txt
+1,2019,paper,Model and Simulation of Microwave Ablation with Single Antennas on Irregular Hepatic Cancerous Tissue,Yonghua Lao; Tianqi Zhang; Jinhua Huang; R. Yang,,,hbai2019.txt
+1,2019,paper,A Two-Stage Overlapping Community Detection Based on Structure and Node Attributes in Online Social Networks,Xinmeng Zhang; Xinguang Li; Shengyi Jiang; Xia Li; Bolin Xie,,,hbai2019.txt
+1,2019,paper,Balance Rule in Artificial Intelligence,Wenwei Li; Guangsheng Luo; Fei Dai; Rong Li,,,hbai2019.txt
+1,2019,session,Organizers,,,,hbai2019.txt
+1,2019,talk,Organizing committee,An Zeng (organizer); Dan Pan (organizer); Tianyong Hao (organizer); Daoqiang Zhang (organizer); Yiyu Shi (organizer); Xiaowei Song (organizer),Organizers,,hbai2019.txt
+2,2020,paper,ARLIF: A Flexible and Efficient Recurrent Neuronal Model for Sequential Tasks,Daiheng Gao; Zhenzhi Wu; Yujie Wu; Guoqi Li; Jing Pei,,,hbai2020.txt
+2,2020,paper,"Models of Human Behavioral Agents in Bandits, Contextual Bandits and RL",Baihan Lin; Guillermo A. Cecchi; Djallel Bouneffouf; Jenna M. Reinen; Irina Rish,,,hbai2020.txt
+2,2020,paper,Machines Develop Consciousness Through Autonomous Programming for General Purposes (APFGP),Juyang Weng,,,hbai2020.txt
+2,2020,paper,Incorporating Task-Related Information in Dimensionality Reduction of Neural Population Using Autoencoders,Qi Lian; Yunzhu Liu; Yu Zhao; Yu Qi,,,hbai2020.txt
+2,2020,paper,Effective and Efficient ROI-wise Visual Encoding Using an End-to-End CNN Regression Model and Selective Optimization,Kai Qiao; Chi Zhang; Jian Chen; Linyuan Wang; Li Tong; Bin Yan,,,hbai2020.txt
+2,2020,paper,Deep Insights into Graph Adversarial Learning: An Empirical Study Perspective,Jintang Li; Zishan Gu; Qibiao Peng; Kun Xu; Liang Chen; Zibin Zheng,,,hbai2020.txt
+2,2020,paper,Brain-Controlled Robotic Arm Based on Adaptive FBCCA,Dong Zhang; Banghua Yang; Shouwei Gao; Xuelin Gu,,,hbai2020.txt
+2,2020,paper,Automatic Sleep Spindle Detection and Analysis in Patients with Sleep Disorders,Chao Chen; Xuequan Zhu; Abdelkader Nasreddine Belkacem; Lin Lu; Long Hao; Jia You; Duk Shin; Wenjun Tan; Zhaoyang Huang; Dong Ming,,,hbai2020.txt
+2,2020,paper,Diagnosing Parkinson's Disease Using Multimodal Physiological Signals,Guoxin Guo; Shujie Wang; Shuaibin Wang; Zhiyu Zhou; Guangying Pei; Tianyi Yan,,,hbai2020.txt
+2,2020,paper,Emotion Recognition Using Multi-core Tensor Learning and Multimodal Physiological Signal,Hongyan Xu; Jiajia Tang; Jianhai Zhang; Li Zhu,,,hbai2020.txt
+2,2020,paper,A Review of Transfer Learning for EEG-Based Driving Fatigue Detection,Jin Cui; Yong Peng; Kenji Ozawa; Wanzeng Kong,,,hbai2020.txt
+2,2020,session,Organizers,,,,hbai2020.txt
+2,2020,talk,Organizing committee,Yueming Wang (organizer),Organizers,,hbai2020.txt
+3,2022,paper,Classification of EEG Signals Based on GA-ELM Optimization Algorithm,Weiguo Zhang; Lin Lu; Abdelkader Nasreddine Belkacem; Jiaxin Zhang; Penghai Li; Jun Liang; Changming Wang; Chao Chen,,,hbai2022.txt
+3,2022,paper,Delving into Temporal-Spectral Connections in Spike-LFP Decoding by Transformer Networks,Huaqin Sun; Yu Qi; Yueming Wang,,,hbai2022.txt
+3,2022,paper,A Mask Image Recognition Attention Network Supervised by Eye Movement,Rongkai Zhang; Libin Hou; Runnan Lu; Linyuan Wang; Li Tong; Ying Zeng; Bin Yan,,,hbai2022.txt
+3,2022,paper,DFC-SNN: A New Approach for the Recognition of Brain States by Fusing Brain Dynamics and Spiking Neural Network,Yan Cui; Wuque Cai; Tianyao Long; Hongze Sun; Dezhong Yao; Daqing Guo,,,hbai2022.txt
+3,2022,paper,DSNet: EEG-Based Spatial Convolutional Neural Network for Detecting Major Depressive Disorder,Min Xia; Yihan Wu; Daqing Guo; Yangsong Zhang,,,hbai2022.txt
+3,2022,paper,SE-1DCNN-LSTM: A Deep Learning Framework for EEG-Based Automatic Diagnosis of Major Depressive Disorder and Bipolar Disorder,Ziyu Zhao; Hui Shen; Dewen Hu; Kerang Zhang,,,hbai2022.txt
+3,2022,paper,Emotion Recognition from EEG Using All-Convolution Residual Neural Network,Hongyuan Xuan; Jing Liu; Penghui Yang; Guanghua Gu; Dong Cui,,,hbai2022.txt
+3,2022,paper,Salient Object Detection with Fusion of RGB Image and Eye Tracking Data,Yage Wu; Yadi Chen; Rui Zhang,,,hbai2022.txt
+3,2022,paper,Multi-source Domain Adaptation Based on Data Selector with Soft Actor-Critic,Qiquan Cui; Xuanyu Jin; Weichen Dai; Wanzeng Kong,,,hbai2022.txt
+3,2022,paper,Transfer Learning to Decode Brain States Reflecting the Relationship Between Cognitive Tasks,Youzhi Qu; Xinyao Jian; Wenxin Che; Penghui Du; Kai Fu; Quanying Liu,,,hbai2022.txt
+3,2022,paper,Brain Network Analysis of Hand Motor Execution and Imagery Based on Conditional Granger Causality,Yuqing He; Bin Hao; Abdelkader Nasreddine Belkacem; Jiaxin Zhang; Penghai Li; Jun Liang; Changming Wang; Chao Chen,,,hbai2022.txt
+3,2022,paper,A Hybrid Brain-Computer Interface for Smart Car Control,Nianming Ban; Chao Qu; Daqin Feng; Jiahui Pan,,,hbai2022.txt
+3,2022,paper,A Spiking Neural Network for Brain-Computer Interface of Four Classes Motor Imagery,Yulin Li; Hui Shen; Dewen Hu,,,hbai2022.txt
+3,2022,paper,Virtual Drone Control Using Brain-Computer Interface Based on Motor Imagery Brain Magnetic Fields,Gaobo Tan; Jinming Gai; Ruihan Guo; Guiying Zhang; Qiang Lin; Zhenghui Hu,,,hbai2022.txt
+3,2022,paper,Brain Controlled Manipulator System Based on Improved Target Detection and Augmented Reality Technology,Yiling Huang; Banghua Yang; Zhaokun Wang; Yuan Yao; Mengdie Xu; Xinxing Xia,,,hbai2022.txt
+3,2022,paper,Optimization of Stimulus Color for SSVEP-Based Brain-Computer Interfaces in Mixed Reality,Feng He; Jieyu Wu; Xiaolin Xiao; Runyuan Gao; Weibo Yi; Yuanfang Chen; Minpeng Xu; Tzyy-Ping Jung; Dong Ming,,,hbai2022.txt
+3,2022,paper,White Matter Maturation and Hemispheric Asymmetry During Childhood Based on Chinese Population,Xuelian Ge; Jian Weng; Xiao Han; Feiyan Chen,,,hbai2022.txt
+3,2022,paper,A Digital Gaming Intervention Combing Multitasking and Alternating Attention for ADHD: A Preliminary Study,Jiaheng Wang; Mengyi Bao; Wenyu Li; Ji Wang; Kewen Jiang; Lin Yao; Yueming Wang,,,hbai2022.txt
+3,2022,paper,A BCI Speller with 120 Commands Encoded by Hybrid P300 and SSVEP Features,Xiaolin Xiao; Shengfu Wen; Jin Han; Man Yang; Erwei Yin; Minpeng Xu; Dong Ming,,,hbai2022.txt
+3,2022,session,Organizers,,,,hbai2022.txt
+3,2022,talk,Organizing committee,Xiaomin Ying (organizer),Organizers,,hbai2022.txt

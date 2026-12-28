@@ -1,0 +1,16 @@
+# MAMUS 2003, held with IJCAI 2003
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Mass User Support by Social Coordination among Citizens in a Real Environment | Koichi Kurumatani {Koichi Kurumatani Dblpcaxcbe}
+Toward a New Principle of Agent Engineering in Multiagent Systems: Computational Equivalence | Shu-Heng Chen {Shu-Heng Chen Dblpihxbgeh}; Chung-Ching Tai {Chung-Ching Tai Dblpihxdggh}
+Market-Based Resource Allocation for Information-Collection Scenarios | Shih-Fen Cheng {Shih-Fen Cheng Dblpifxhjg}; Michael P. Wellman {Michael P. Wellman Dblpwxmichaelpwellman}; Dennis G. Perry {Dennis G. Perry Dblpjbxedie}
+Modeling of Theme Park Problem with Multiagent for Mass User Support | Hidenori Kawamura {Hidenori Kawamura Dblphixfiig}; Koichi Kurumatani {Koichi Kurumatani Dblpcaxcbe}; Azuma Ohuchi {Azuma Ohuchi Dblpjcxbibc}
+Story-Based Planning in Theme Park | Yutaka Matsuo {Yutaka Matsuo Dblpmxymatsuo}; Shigeyoshi Hiratsuka {Shigeyoshi Hiratsuka Dblpdixbaee}; Tomohisa Yamashita {Tomohisa Yamashita Dblpeexbedh}; Akira Takagi {Akira Takagi Dblpehxcaga}; Naoaki Okazaki {Naoaki Okazaki Dblpejxeabi}; Takuji Tokiwa {Takuji Tokiwa Dblpjexcdbb}; Koichi Kurumatani {Koichi Kurumatani Dblpcaxcbe}
+Effect of Using Route Information Sharing to Reduce Traffic Congestion | Tomohisa Yamashita {Tomohisa Yamashita Dblpeexbedh}; Kiyoshi Izumi {Kiyoshi Izumi Dblpbaxdhgf}; Koichi Kurumatani {Koichi Kurumatani Dblpcaxcbe}
+Is Dial-a-Ride Bus Reasonable in Large Scale Towns? Evaluation of Usability of Dial-a-Ride Systems by Simulation | Kousuke Shinoda {Kousuke Shinoda Dblpeaxfijj}; Itsuki Noda {Itsuki Noda Dblpiaxfcch}; Masayuki Ohta {Masayuki Ohta Dblpajxgdbe}; Yoichiro Kumada {Yoichiro Kumada Dblpjbxbbca}; Hideyuki Nakashima {Hideyuki Nakashima Dblpgbxffhf}
+Effects of Conflict between Emergent Charging Agents in Social Dilemma | Keiji Suzuki {Keiji Suzuki Dblpdhxfeie}
+Investigation of Mutual Choice Metanorm in Group Dynamics for Solving Social Dilemmas | Tomohisa Yamashita {Tomohisa Yamashita Dblpeexbedh}; Robert L. Axtell {Robert L. Axtell Dblpeexecgi}; Koichi Kurumatani {Koichi Kurumatani Dblpcaxcbe}; Azuma Ohuchi {Azuma Ohuchi Dblpjcxbibc}
+Individual Digital Rights Management in Multi-agent Information Trading Societies | Makoto Amamiya {Makoto Amamiya Dblpaxmakotoamamiya}; Keith L. Clark {Keith L. Clark Dblpcxkeithlclark}; Tadashige Iwao {Tadashige Iwao Dblpcbxgccf}; Frank G. McCabe {Frank G. McCabe Dblpbixfhai}; Makoto Okada {Makoto Okada Dblpeexfced}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+Fairy Wing: Distributed Information Service with RFID Tags | Eiji Murakami {Eiji Murakami Dblpigxfieb}; Takao Terano {Takao Terano Dblpbaxeegd}
+CONSORTS: A Multiagent Architecture for Service Coordination in Ubiquitous Computing | Akio Sashima {Akio Sashima Dblpbaxejeh}; Noriaki Izumi {Noriaki Izumi Dblpeaxecca}; Koichi Kurumatani {Koichi Kurumatani Dblpcaxcbe}
+@session Organizers |
+@talk Organizing committee | Koichi Kurumatani {Koichi Kurumatani Dblpcaxcbe} [organizer]; Shu-Heng Chen {Shu-Heng Chen Dblpihxbgeh} [organizer]; Azuma Ohuchi {Azuma Ohuchi Dblpjcxbibc} [organizer]

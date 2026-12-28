@@ -1,0 +1,21 @@
+# AISafety 2020, held with IJCAI 2020
+# source: https://ceur-ws.org/Vol-2640 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+A Comparison of Uncertainty Estimation Approaches in Deep Learning Components for Autonomous Vehicle Applications | Fabio Arnez {Fabio Arnez Dblpcgixfgic}; Huáscar Espinoza {Huáscar Espinoza Dblpaexejdb}; Ansgar Radermacher {Ansgar Radermacher Dblpjfxdihh}; François Terrier {François Terrier Dblpbgxcieh}
+Towards Safe and Reliable Robot Task Planning | Snehasis Banerjee {Snehasis Banerjee Dblpfdxbbcag}
+DeepSmartFuzzer: Reward Guided Test Generation For Deep Learning | Samet Demir {Samet Demir Dblpcfexbief}; Hasan Ferit Eniser {Hasan Ferit Eniser Dblpbgcxfffg}; Alper Sen {Alper Sen Dblpfjxdgacyb}
+Safety Augmentation in Decision Trees | Sumanta Dey {Sumanta Dey Dblpbhcxgcjd}; Pallab Dasgupta {Pallab Dasgupta Dblpdjxcefc}; Briti Gangopadhyay {Briti Gangopadhyay Dblpcfexgeia}
+Aligning with Heterogenous Preferences for Kidney Exchange | Rachel Freedman {Rachel Freedman Dblpcbixhbji}
+Choice Set Misspecification in Reward Inference | Rachel Freedman {Rachel Freedman Dblpcbixhbji}; Rohin Shah {Rohin Shah Dblpbefxbaaj}; Anca D. Dragan {Anca D. Dragan Dblpdbxjjgj}
+Robustness as Inherent Property of Datapoints | Catalin-Andrei Ilie {Catalin-Andrei Ilie Dblpchexadeh}; Marius Popescu {Marius Popescu Dblphhxdaah}; Alin Stefanescu {Alin Stefanescu Dblpbhxfbc}
+Evolving Robust Neural Architectures to Defend from Adversarial Attacks | Shashank Kotyan {Shashank Kotyan Dblpcdexagaa}; Danilo Vasconcellos Vargas {Danilo Vasconcellos Vargas Dblpeaxjdfi}
+Safety of Artificial Intelligence: A Collaborative Model | John A. McDermid {John A. McDermid Dblpaexbhhh}; Yan Jia {Yan Jia Dblpcdaxdcgcyi}
+Bayesian Model for Trustworthiness Analysis of Deep Learning Classifiers | Andrey Morozov {Andrey Morozov Dblpcixbded}; Emil Valiev {Emil Valiev Dblpcibxehii}; Michael Beyer {Michael Beyer Dblpfcxggfa}; Kai Ding {Kai Ding Dblpeexcijbyb}; Lydia Gauerhof {Lydia Gauerhof Dblpbiexchge}; Christoph Schorn {Christoph Schorn Dblpbjaxhcaj}
+Extracting Money from Causal Decision Theorists | Caspar Oesterheld {Caspar Oesterheld Dblpbgcxaaaa}; Vincent Conitzer {Vincent Conitzer Dblpcxvincentconitzer}
+Is Uncertainty Quantification in Deep Learning Sufficient for Out-of-Distribution Detection? | Adrian Schwaiger {Adrian Schwaiger Dblpcegxccbc}; Poulami Sinhamahapatra {Poulami Sinhamahapatra Dblpcgdxcdbf}; Jens Gansloser {Jens Gansloser Dblpcibxfbfh}; Karsten Roscher {Karsten Roscher Dblpbedxjdaf}
+Increasing the Trustworthiness of Deep Neural Networks via Accuracy Monitoring | Zhihui Shao {Zhihui Shao Dblpcdgxcfgh}; Jianyi Yang {Jianyi Yang Dblpbcexbdbfyb}; Shaolei Ren {Shaolei Ren Dblpgaxefei}
+Ethically Compliant Planning in Moral Autonomous Systems | Justin Svegliato {Justin Svegliato Dblpbddxfagh}; Samer B. Nashed {Samer B. Nashed Dblpbjaxigcd}; Shlomo Zilberstein {Shlomo Zilberstein Dblpzxshlomozilberstein}
+Error-Silenced Quantization: Bridging Robustness and Compactness | Zhicong Tang {Zhicong Tang Dblpcibxfccg}; Yinpeng Dong {Yinpeng Dong Dblpbidxajia}; Hang Su {Hang Su Dblpcgxfdhbyg}
+Understanding the One Pixel Attack: Propagation Maps and Locality Analysis | Danilo Vasconcellos Vargas {Danilo Vasconcellos Vargas Dblpeaxjdfi}; Jiawei Su {Jiawei Su Dblpbedxcgdf}
+@session Organizers |
+@talk Organizing committee | Huáscar Espinoza {Huáscar Espinoza Dblpaexejdb} [organizer]; John A. McDermid {John A. McDermid Dblpaexbhhh} [organizer]; Xiaowei Huang {Xiaowei Huang Dblpgaxfebeyb} [organizer]; Mauricio Castillo-Effen {Mauricio Castillo-Effen Dblpecxecah} [organizer]; Xin Cynthia Chen {Xin Cynthia Chen Dblpcfjxfggf} [organizer]; José Hernández-Orallo {José Hernández-Orallo Dblphxjosehernandezorallo} [organizer]; Seán Ó hÉigeartaigh {Seán Ó hÉigeartaigh Dblpbeixhcad} [organizer]; Richard Mallah {Richard Mallah Dblpcegxcbbb} [organizer]

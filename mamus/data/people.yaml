@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:akio-sashima-dblpbaxejeh, dblp: "10/4947"}
+  - {id: name:akira-takagi-dblpehxcaga, dblp: "47/2060"}
+  - {id: name:azuma-ohuchi-dblpjcxbibc, dblp: "92/1812"}
+  - {id: name:chung-ching-tai-dblpihxdggh, dblp: "87/3667"}
+  - {id: name:dennis-g-perry-dblpjbxedie, dblp: "91/4384"}
+  - {id: name:eiji-murakami-dblpigxfieb, dblp: "86/5841"}
+  - {id: name:frank-g-mccabe-dblpbixfhai, dblp: "18/5708"}
+  - {id: name:hidenori-kawamura-dblphixfiig, dblp: "78/5886"}
+  - {id: name:hideyuki-nakashima-dblpgbxffhf, dblp: "61/5575"}
+  - {id: name:itsuki-noda-dblpiaxfcch, dblp: "80/5227"}
+  - {id: name:jeremy-pitt-dblppxjeremyvpitt, dblp: "p/JeremyVPitt"}
+  - {id: name:keiji-suzuki-dblpdhxfeie, dblp: "37/5484"}
+  - {id: name:keith-l-clark-dblpcxkeithlclark, dblp: "c/KeithLClark"}
+  - {id: name:kiyoshi-izumi-dblpbaxdhgf, dblp: "10/3765"}
+  - {id: name:koichi-kurumatani-dblpcaxcbe, dblp: "20/214"}
+  - {id: name:kousuke-shinoda-dblpeaxfijj, dblp: "40/5899"}
+  - {id: name:makoto-amamiya-dblpaxmakotoamamiya, dblp: "a/MakotoAmamiya"}
+  - {id: name:makoto-okada-dblpeexfced, dblp: "44/5243"}
+  - {id: name:masayuki-ohta-dblpajxgdbe, dblp: "09/6314"}
+  - {id: name:michael-p-wellman-dblpwxmichaelpwellman, dblp: "w/MichaelPWellman"}
+  - {id: name:naoaki-okazaki-dblpejxeabi, dblp: "49/4018"}
+  - {id: name:noriaki-izumi-dblpeaxecca, dblp: "40/4220"}
+  - {id: name:robert-l-axtell-dblpeexecgi, dblp: "44/4268"}
+  - {id: name:shigeyoshi-hiratsuka-dblpdixbaee, dblp: "38/1044"}
+  - {id: name:shih-fen-cheng-dblpifxhjg, dblp: "85/796"}
+  - {id: name:shu-heng-chen-dblpihxbgeh, dblp: "87/1647"}
+  - {id: name:tadashige-iwao-dblpcbxgccf, dblp: "21/6225"}
+  - {id: name:takao-terano-dblpbaxeegd, dblp: "10/4463"}
+  - {id: name:takuji-tokiwa-dblpjexcdbb, dblp: "94/2311"}
+  - {id: name:tomohisa-yamashita-dblpeexbedh, dblp: "44/1437"}
+  - {id: name:yoichiro-kumada-dblpjbxbbca, dblp: "91/1120"}
+  - {id: name:yutaka-matsuo-dblpmxymatsuo, dblp: "m/YMatsuo"}

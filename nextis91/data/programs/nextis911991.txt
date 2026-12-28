@@ -1,0 +1,22 @@
+# Next Generation of IS 1991, held with IJCAI 1991
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+The Next Generation of Information Systems - From Intelligence to Distribution and Cooperation | Mike P. Papazoglou {Mike P. Papazoglou Dblppxmppapazoglou}; John Zeleznikow {John Zeleznikow Dblpjgxfjga}
+A Data and Operation Model for Advanced Database Systems | Scott Danforth {Scott Danforth Dblpcaxbgah}; Eric Simon {Eric Simon Dblpsxericsimon}
+An Object-Oriented Data Model to Represent Uncertainty in Coupled Artificial Intelligence-Database Systems | Roy George {Roy George Dblpgcxdbac}; Bill P. Buckles {Bill P. Buckles Dblpbxbillpbuckles}; Frederick E. Petry {Frederick E. Petry Dblpcdxdhjd}
+Common Architectures for Databases and Knowledge-Based Systems | Innes Jelly {Innes Jelly Dblpfjxegac}; Jonathan Gray {Jonathan Gray Dblpehxbhig}
+The Construction of Maintainable Knowledge Bases | John K. Debenham {John K. Debenham Dblpdxjohnkdebenham}
+Adding Qualitative Reasoning to an Organizational Database for Management Decision Support | H. S. Yuen {H. S. Yuen Dblpfcxbgjj}; S. Ho {S. Ho Dblpfcxccgf}; John Zeleznikow {John Zeleznikow Dblpjgxfjga}
+Building Human-Centred Intelligent Cooperative Information Systems with IKEA | Markus Stolze {Markus Stolze Dblpcexbegb}; Matthias Gutknecht {Matthias Gutknecht Dblpbexeghb}; Rolf Pfeifer {Rolf Pfeifer Dblppxrolfpfeifer}
+Database Organization for Qualitative Analysis: The NUDIST System | Tom Richards {Tom Richards Dblpdexeeeh}; Lyn Richards {Lyn Richards Dblphdxdccj}
+Using a Prolog Engine to Integrate Multiple Knowledge Sources: The KCM/Help-Desk Project | Richard Bland {Richard Bland Dblpbcxfehh}; James R. Cowie {James R. Cowie Dblpeixdbbd}; Tom Kane {Tom Kane Dblpebxdabb}; Charles Rattray {Charles Rattray Dblpecxfbbi}; Ian Wilson {Ian Wilson Dblpiexbcaiyf}
+From Relations to Objects: A Translation Methodology for an Object-Oriented Front-End to RDBMSs | Louis Marinos {Louis Marinos Dblpacxghba}; R. A. Smit {R. A. Smit Dblpicxgddf}
+A Framework for Cooperative Adaptable Information Systems | John Vittal {John Vittal Dblpjdxchej}; Bernard Silver {Bernard Silver Dblpaexdbag}; William J. Frawley {William J. Frawley Dblpeaxgefi}; Glenn A. Iba {Glenn A. Iba Dblpidxecf}; Tom Fawcett {Tom Fawcett Dblpfxtomfawcett}; Susan Dusseault {Susan Dusseault Dblpgcxgeic}; John Doleac {John Doleac Dblpfaxegdd}
+Problem Solving in Federative Environments: The FRESCO Concept of Cooperative Agents | Stefan Kirn {Stefan Kirn Dblpkxstefankirn}; Andreas Scherer {Andreas Scherer Dblpibxghdj}; Gunter Schlageter {Gunter Schlageter Dblpbjxeggd}
+Heterogeneous Database Integration Architecture Based on a Conversation Theoretic Skeleton | Peter Bernus {Peter Bernus Dblpidxfjhc}
+Coarse-Grained Distributed Agents for Transparent Access to Remote Systems | Steve Laufmann {Steve Laufmann Dblpjexecgg}
+A Forward-Chaining Information Framework | Jay C. Weber {Jay C. Weber Dblphcxfcbf}
+Using Negotiation and Coordination in Multi-Agent Intelligent Cooperative Information Systems | Keith J. Werkman {Keith J. Werkman Dblpjdxgiea}
+A Distributed Cooperative Agents Architecture for Software Development | Jeffrey J. P. Tsai {Jeffrey J. P. Tsai Dblptxjeffreyjptsai}; Ray-Yuan Sheu {Ray-Yuan Sheu Dblpjcxfihb}
+Knowledge Selection in Large Knowledge Bases | Dimitris Karagiannis {Dimitris Karagiannis Dblpefxbgci}; Franz J. Kurfess {Franz J. Kurfess Dblpfjxbbfa}; Heinz W. Schmidt {Heinz W. Schmidt Dblpsxheinzwschmidt}
+@session Organizers |
+@talk Organizing committee | Mike P. Papazoglou {Mike P. Papazoglou Dblppxmppapazoglou} [organizer]; John Zeleznikow {John Zeleznikow Dblpjgxfjga} [organizer]

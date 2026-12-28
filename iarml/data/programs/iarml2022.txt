@@ -1,0 +1,11 @@
+# IARML 2022, held with IJCAI 2022
+# source: https://ceur-ws.org/Vol-3174 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Masked Prompt Learning for Formal Analogies beyond Words | Liyan Wang {Liyan Wang Dblpiaxeeaf}; Yves Lepage {Yves Lepage Dblpfbxbda}
+Theoretical Study and Empirical Investigation of Sentence Analogies | Stergos D. Afantenos {Stergos D. Afantenos Dblpdexdcib}; Suryani Lim {Suryani Lim Dblpdbxhgh}; Henri Prade {Henri Prade Dblppxhenriprade}; Gilles Richard {Gilles Richard Dblpeexbccb}
+Solving Morphological Analogies Through Generation | Kevin Chan {Kevin Chan Dblpfbxbcai}; Shane P. Kaszefski-Yaschuk {Shane P. Kaszefski-Yaschuk Dblpdcfxffci}; Camille Saran {Camille Saran Dblpdcfxfdjd}; Esteban Marquer {Esteban Marquer Dblpcgdxceab}; Miguel Couceiro {Miguel Couceiro Dblpjaxdjga}
+Exploring Analogical Inference in Healthcare | Safa Alsaidi {Safa Alsaidi Dblpcjjxbfie}; Miguel Couceiro {Miguel Couceiro Dblpjaxdjga}; Sophie Quennelle {Sophie Quennelle Dblpcjixbhfd}; Anita Burgun {Anita Burgun Dblpbaxbadj}; Nicolas Garcelon {Nicolas Garcelon Dblpcfxhdag}; Adrien Coulet {Adrien Coulet Dblpicxefbd}
+A Galois Framework for the Study of Analogical Classifiers | Miguel Couceiro {Miguel Couceiro Dblpjaxdjga}; Erkko Lehtonen {Erkko Lehtonen Dblpbjxdegb}
+Measuring the Feasibility of Analogical Transfer using Complexity | Pierre-Alexandre Murena {Pierre-Alexandre Murena Dblpbijxegab}
+@session Organizers |
+@talk Organizing committee | Miguel Couceiro {Miguel Couceiro Dblpjaxdjga} [organizer]; Pierre-Alexandre Murena {Pierre-Alexandre Murena Dblpbijxegab} [organizer]

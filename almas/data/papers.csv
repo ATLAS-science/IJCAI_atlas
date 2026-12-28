@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,1995,paper,Adaptation and Learning in Multi-Agent Systems: Some Remarks and a Bibliography,Gerhard Weiß,,,almas1995.txt
+1,1995,paper,Refinement in Agent Groups,Ciara Byrne; Peter Edwards,,,almas1995.txt
+1,1995,paper,Opponent Modeling in Multi-Agent Systems,David Carmel; Shaul Markovitch,,,almas1995.txt
+1,1995,paper,A Multi-Agent Environment for Department of Defense Distribution,Laurence Glicoes; Richard Staats; Michael N. Huhns,,,almas1995.txt
+1,1995,paper,Mutually Supervised Learning in Multiagent Systems,Claudia V. Goldman; Jeffrey S. Rosenschein,,,almas1995.txt
+1,1995,paper,A Framework for Distributed Reinforcement Learning,Pan Gu; Anthony B. Maddox,,,almas1995.txt
+1,1995,paper,Evolving Beharioral Strategies in Predators and Prey,Thomas Haynes; Sandip Sen,,,almas1995.txt
+1,1995,paper,To Learn or Not do Learn,Anupam Joshi,,,almas1995.txt
+1,1995,paper,A User-Adaptive Interface Agency for Interaction with a Virtual Environment,Britta Lenzmann; Ipke Wachsmuth,,,almas1995.txt
+1,1995,paper,Learning in Multi-Robot Systems,Maja J. Mataric,,,almas1995.txt
+1,1995,paper,Learn Your Opponent's Strategy (in Polynominal Time)!,Yishay Mor; Claudia V. Goldman; Jeffrey S. Rosenschein,,,almas1995.txt
+1,1995,paper,Learning to Reduce Communication Cost on Task Negotiation among Multiple Autonomous Mobile Robots,Takuya Ohko; Kazuo Hiraki; Yuichiro Anzai,,,almas1995.txt
+1,1995,paper,On Multiagent Q-Learning in a Semi-Competitive Domain,Tuomas Sandholm; Robert H. Crites,,,almas1995.txt
+1,1995,paper,Using Reciprocity to Adapt to Others,Sandip Sen; Mahendra Sekaran,,,almas1995.txt
+1,1995,paper,Multiagent Coordination with Learning Classifier Systems,Sandip Sen; Mahendra Sekaran,,,almas1995.txt
+1,1995,session,Organizers,,,,almas1995.txt
+1,1995,talk,Organizing committee,Gerhard Weiß (organizer); Sandip Sen (organizer),Organizers,,almas1995.txt

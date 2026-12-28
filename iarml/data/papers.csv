@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Masked Prompt Learning for Formal Analogies beyond Words,Liyan Wang; Yves Lepage,,,iarml2022.txt
+1,2022,paper,Theoretical Study and Empirical Investigation of Sentence Analogies,Stergos D. Afantenos; Suryani Lim; Henri Prade; Gilles Richard,,,iarml2022.txt
+1,2022,paper,Solving Morphological Analogies Through Generation,Kevin Chan; Shane P. Kaszefski-Yaschuk; Camille Saran; Esteban Marquer; Miguel Couceiro,,,iarml2022.txt
+1,2022,paper,Exploring Analogical Inference in Healthcare,Safa Alsaidi; Miguel Couceiro; Sophie Quennelle; Anita Burgun; Nicolas Garcelon; Adrien Coulet,,,iarml2022.txt
+1,2022,paper,A Galois Framework for the Study of Analogical Classifiers,Miguel Couceiro; Erkko Lehtonen,,,iarml2022.txt
+1,2022,paper,Measuring the Feasibility of Analogical Transfer using Complexity,Pierre-Alexandre Murena,,,iarml2022.txt
+1,2022,session,Organizers,,,,iarml2022.txt
+1,2022,talk,Organizing committee,Miguel Couceiro (organizer); Pierre-Alexandre Murena (organizer),Organizers,,iarml2022.txt
+2,2023,paper,Formulae for the solution of an analogical equation between Booleans using the Sheffer stroke (NAND) or the Pierce arrow (NOR),Yves Lepage,,,iarml2023.txt
+2,2023,paper,Some Perspectives on Similarity Learning for Case-Based Reasoning and Analogical Transfer,Fadi Badra; Marie-Jeanne Lesot; Esteban Marquer; Miguel Couceiro,,,iarml2023.txt
+2,2023,paper,Can LLMs solve generative visual analogies?,Shrey Pandit; Gautam Shroff; Ashwin Srinivasan; Lovekesh Vig,,,iarml2023.txt
+2,2023,paper,Some Preliminary Results on Analogies Between Sentences Using Contextual and Non-Contextual Embeddings,Thomas Barbero; Stergos D. Afantenos,,,iarml2023.txt
+2,2023,paper,A Framework for Neural Machine Translation by Fuzzy Analogies,Liyan Wang; Bartholomäus Wloka; Yves Lepage,,,iarml2023.txt
+2,2023,session,Organizers,,,,iarml2023.txt
+2,2023,talk,Organizing committee,Miguel Couceiro (organizer); Stergos D. Afantenos (organizer); Pierre-Alexandre Murena (organizer),Organizers,,iarml2023.txt

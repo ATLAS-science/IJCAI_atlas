@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,session,Organizers,,,,bioai2015.txt
+1,2015,talk,Organizing committee,Abdoulaye Baniré Diallo (organizer); Engelbert Mephu Nguifo (organizer); Rabie Saidi (organizer); Mohammed J. Zaki (organizer),Organizers,,bioai2015.txt
+2,2016,paper,A Framework for Scalable Inference of Temporal Gene Regulatory Networks based on Clustering and Multivariate Analysis,Ricardo de Souza Jacomini; David Correa Martins Jr.; Felipe Leno da Silva; Anna Helena Reali Costa,,,bioai2016.txt
+2,2016,paper,Deep-Deep Neural Network Language Models for Predicting Mild Cognitive Impairment,Sylvester Olubolu Orimaye; Jojo Sze-Meng Wong; Judyanne Sharmini Gilbert Fernandez,,,bioai2016.txt
+2,2016,paper,"Biological Web Services: Integration, Optimization, and Reasoning",Michael Benedikt; Rodrigo Lopez-Serrano; Efthymia Tsamoura,,,bioai2016.txt
+2,2016,paper,SL - FII: Syntactic and Lexical Constraints with Frequency based Iterative Improvement for Disease Mention Recognition in News Headlines,Sidak Pal Singh; Sopan Khosla; Sajal Rustagi; Manisha Patel; Dhaval Patel,,,bioai2016.txt
+2,2016,paper,Design of a Extraction System for Definitional Contexts from Biomedical Corpora,César Antonio Aguilar; Olga Acosta,,,bioai2016.txt
+2,2016,paper,Extracting Protein-Reaction Information from Tables of Unpredictable Format and Content in the Molecular Biology Literature,Sam Sloate; Vincent Hsiao; Nina Charness; Ethan Lowman; Chris Maxey; Guannan Ren; Nathan Fields; Leora Morgenstern,,,bioai2016.txt
+2,2016,session,Organizers,,,,bioai2016.txt
+2,2016,talk,Organizing committee,Abdoulaye Baniré Diallo (organizer); Engelbert Mephu Nguifo (organizer); Mohammed J. Zaki (organizer),Organizers,,bioai2016.txt
+3,2017,paper,Sequence Clustering Methods and Completeness of Biological Database Search,Qingyu Chen; Xiuzhen Zhang; Yu Wan; Justin Zobel; Karin Verspoor,,,bioai2017.txt
+3,2017,paper,Breaking the Curse of Dimensionality for Machine Learning on Genomic Data,Aidan O'Brien; Piotr Szul; Oscar Luo; Andrew George; Robert Dunne; Denis C. Bauer,,,bioai2017.txt
+3,2017,paper,A De Novo Robust Clustering Approach for Amplicon-Based Sequence Data,Alexandre Bazin; Didier Debroas; Engelbert Mephu Nguifo,,,bioai2017.txt
+3,2017,paper,JSI Sound - a Machine-Learning Tool in Orange for Simple Biosound Classification,Borut Budna; Martin Gjoreski; Anton Gradisek; Matjaz Gams,,,bioai2017.txt
+3,2017,paper,Feature Selection for Survival Analysis in Bioinformatics,Isabelle Bichindaritz; Thomas Quinn,,,bioai2017.txt
+3,2017,session,Organizers,,,,bioai2017.txt
+3,2017,talk,Organizing committee,Wajdi Dhifli (organizer); Abdoulaye Baniré Diallo (organizer); Engelbert Mephu Nguifo (organizer); Mohammed J. Zaki (organizer),Organizers,,bioai2017.txt

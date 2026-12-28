@@ -1,0 +1,80 @@
+# IJCAI 1969
+# source: https://dblp.org/db/conf/ijcai/ (dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# source: https://www.ijcai.org/proceedings/1969 (the contents page with the sections, read 2026-12-28)
+# GAP: no session chairs.
+A Statistical Study of Visual Resolution Thresholds | B. L. Hills {B. L. Hills Dblpbaxgab}; R. L. Beurle {R. L. Beurle Dblpdjxgcba}; M. V. Daniels {M. V. Daniels Dblpigxece}
+@session Man-machine Symbiosis in Problem Solving |
+Toward a Programming Laboratory | Warren Teitelman {Warren Teitelman Dblpadxefif}
+On the Implementation of AMBIT/G: A Graphical Programming Language | Paul Rovner {Paul Rovner Dblphfxcbei}; D. Austin Henderson Jr. {D. Austin Henderson Jr. Dblphxauhenderson}
+Search for a Solution: A Case Study | Robert Balzer {Robert Balzer Dblpjjxeae}
+A Tablet Input Facility for an Interactive Graphics System | James E. Curry {James E. Curry Dblpjdxdbcf}
+An Attack on the Problems of Speech Analysis and Synthesis with the Power of an On-Line System | Glen J. Culler {Glen J. Culler Dblpfgxbhhe}
+@session Pattern Recognition: Signal Processing |
+Multiple Antenna Array Signal Collecting and Processing | B. Boverie {B. Boverie Dblpadxdeeb}; William D. Gregg {William D. Gregg Dblpbdexdihd}
+A Generalization of the k-Nearest Neighbor Rule | Edward A. Patrick {Edward A. Patrick Dblpgdxfcdi}; Frederic P. Fischer II {Frederic P. Fischer II Dblpbhixheah}
+Geometrical Pattern Feature Extraction by Projection on Haar Orthonormal Basis | Lucien A. Gerardin {Lucien A. Gerardin Dblpjexcbhb}; Jacques Flament {Jacques Flament Dblpcbxdggd}
+Optimizing a Video Preprocessor for OCR | M. R. Hartz {M. R. Hartz Dblpibxehcf}
+The Effect of Noise on Visual Pattern Recognition | R. L. Beurle {R. L. Beurle Dblpdjxgcba}; M. V. Daniels {M. V. Daniels Dblpigxece}; B. L. Hills {B. L. Hills Dblpbaxgab}
+@session Pictorial Pattern Recognition |
+Conic Sections in Chromosome Analysis | Keith A. Paton {Keith A. Paton Dblpigxeah}
+Recognizing Convex Blobs | Jack Sklansky {Jack Sklansky Dblpddxdgfe}
+Gestalt Pattern Recognition with Arrays of Predetermined Neural Functions | William D. Rowe {William D. Rowe Dblpbixbfbc}
+A Dynamic Pattern Recognition Method Using the Preview Controlled Saccadic Movement of the Detector | Masahiro Mori {Masahiro Mori Dblphixfafi}; Kunikatsu Takase {Kunikatsu Takase Dblpaixjdi}; Harukazu Nishio {Harukazu Nishio Dblpajxgfge}
+Computer-Aided Design for a Reader of Hand-Printed Characters | T. Hoshino {T. Hoshino Dblpfhxgabi}; K. Kiji {K. Kiji Dblpcaxegj}
+Recognition of Handwritten Numerals Using a Decision Graph | Sumio Katsuragi {Sumio Katsuragi Dblpfbxdhch}; Hiroshi Genchi {Hiroshi Genchi Dblpgexdijf}; Ken-ichi Mori {Ken-ichi Mori Dblpdaxdeg}; Sadakazu Watanabe {Sadakazu Watanabe Dblpiexfbid}
+A Recognition System Using Probabilistic Decisions Based on Extracted Features | P. Murden {P. Murden Dblpjjxhach}; M. Symons {M. Symons Dblpeaxcgia}
+Character Recognition Using a Log-Autocorrelation Function | R. L. Beurle {R. L. Beurle Dblpdjxgcba}; A. J. Crawford {A. J. Crawford Dblpgexejbd}; R. B. Guy {R. B. Guy Dblpibxdjcj}
+Adaptive Pattern Recognition | P. Hauff {P. Hauff Dblpfbxfab}; E. Neidhart {E. Neidhart Dblpdixchdi}
+@session Heuristic Problem Solving |
+A Task-Independent Experience-Gathering Scheme for a Problem Solver | J. Ross Quinlan {J. Ross Quinlan Dblpqxjrquinlan}
+Concepts and Methods for Heuristic Search | Erik Sandewall {Erik Sandewall Dblpsxeriksandewall}
+Application of Theorem Proving to Problem Solving | C. Cordell Green {C. Cordell Green Dblpgjxcejc}
+PROW: A Step Toward Automatic Program Writing | Richard J. Waldinger {Richard J. Waldinger Dblpeixbiab}; Richard C. T. Lee {Richard C. T. Lee Dblplxrichardctlee}
+@session Programming Systems and Models for Artificial Intelligence |
+An Introduction to the Heuristic Programming System | David K. Jefferson {David K. Jefferson Dblpffxbhb}
+On a Tool in Artificial Intelligence Research: An Associative Memory, Parallel Language, AMPPL-II | Nicholas V. Findler {Nicholas V. Findler Dblpfxnvfindler}; Wiley R. McKinzie {Wiley R. McKinzie Dblpdhxeedj}
+A Lifelike Model for Associative Relevance | Paul B. Post {Paul B. Post Dblpchxdih}
+@session Theorem Proving |
+Completeness Theorems for Semantic Resolution in Consequence-Finding | James R. Slagle {James R. Slagle Dblpgbxfaaf}; Chin-Liang Chang {Chin-Liang Chang Dblpjbxfhfa}; Richard C. T. Lee {Richard C. T. Lee Dblplxrichardctlee}
+E-Resolution: Extension of Resolution to Include the Equality Relation | James B. Morris {James B. Morris Dblpejxdcci}
+PLANNER: A Language for Proving Theorems in Robots | Carl Hewitt {Carl Hewitt Dblphxcarlhewitt}
+@session Question-answering Systems and Computer Understanding |
+Computer Solution of Calculus Word Problems | Eugene Charniak {Eugene Charniak Dblpcxecharniak}
+Theorem Provers as Question Answerers | Jared L. Darlington {Jared L. Darlington Dblpddxbhdf}
+Dialogues Between Humans and an Artificial Belief System | Kenneth Mark Colby {Kenneth Mark Colby Dblpjhxcdih}; David Canfield Smith {David Canfield Smith Dblpfcxcicg}
+A Net Structure Based Relational Question Answerer: Description and Examples | Stuart C. Shapiro {Stuart C. Shapiro Dblpsxstuartcshapiro}; George H. Woodmansee {George H. Woodmansee Dblpadxgcdf}
+@session Self-organizing Systems |
+Cyclic Behavior of Randomly Growing Digital Structures in Finite Random Environment | Konrad R. Fialkowski {Konrad R. Fialkowski Dblpgjxeecc}
+Characteristics and Organizing Capability of Statistical Organizer | Shoichi Noguchi {Shoichi Noguchi Dblpeexbahi}; Juro Oizumi {Juro Oizumi Dblpgbxcbcg}
+Learning Technique and the Stochastic Approximation Method | Fridrich Sloboda {Fridrich Sloboda Dblpahxffbi}; Jaroslav Fogel {Jaroslav Fogel Dblpjbxdcji}
+The Learning of Parameters for Generating Compound Characterizers for Pattern Recognition | Leonard Uhr {Leonard Uhr Dblpjaxfcia}; Sara Jordan {Sara Jordan Dblpdgxdeag}
+@session Physiological Modeling |
+A Pattern Classification by the Time-Varying Threshold Method | Shuhei Aida {Shuhei Aida Dblpgjxfib}; Gen-ichiro Kinoshita {Gen-ichiro Kinoshita Dblpabxbgje}
+Some Properties of Small Networks of Randomly Connected Artificial Neurons | R. B. Guy {R. B. Guy Dblpibxdjcj}; R. L. Beurle {R. L. Beurle Dblpdjxgcba}
+Computer Simulation of Articulatory Activity in Speech Production | Paul Mermelstein {Paul Mermelstein Dblpjixcceg}
+Remarks on the Problem of the Logical Design of the Vertebrate Visual System | Richard E. Warren {Richard E. Warren Dblpcaxgffh}
+@session Integrated Artificial Intelligence Systems |
+Human Control of Remote Computer-Manipulators | Thomas B. Sheridan {Thomas B. Sheridan Dblpbhxghcd}; William R. Ferrell {William R. Ferrell Dblpjcxbchf}
+State Space Models of Remote Manipulation Tasks | Daniel E. Whitney {Daniel E. Whitney Dblpigxchee}
+A Mobile Automaton: An Application of Artificial Intelligence Techniques | Nils J. Nilsson {Nils J. Nilsson Dblpjgxgeda}
+The Stanford Hand-Eye Project | Jerome A. Feldman {Jerome A. Feldman Dblpfxjeromeafeldman}; Gary M. Feldman {Gary M. Feldman Dblpcgfxifhg}; Gilbert Falk {Gilbert Falk Dblpbbxbecc}; Gunnar Grape {Gunnar Grape Dblpcgfxiieb}; J. Pearlman {J. Pearlman Dblpjaxcbhf}; Irwin Sobel {Irwin Sobel Dblpjaxcjgj}; Jay M. Tenenbaum {Jay M. Tenenbaum Dblpibxghd}
+Robot Control Strategy | Leonard Friedman {Leonard Friedman Dblpigxgcfh}
+MIKROKOSMS and Robots | Leonard Uhr {Leonard Uhr Dblpjaxfcia}; Manfred Kochen {Manfred Kochen Dblpdbxeffd}
+@session Linguistic Research Relevant to Artificial Intelligence |
+An Augmented State Transition Network Analysis Procedure | Daniel G. Bobrow {Daniel G. Bobrow Dblpbxdgbobrow}; J. Bruce Fraser {J. Bruce Fraser Dblphbxdeaf}
+A Conceptual Parser for Natural Language | Roger C. Schank {Roger C. Schank Dblphexgaef}; Lawrence G. Tesler {Lawrence G. Tesler Dblpcexfdf}
+Using Relational Operators to Structure Long-Term Memory | Alan L. Tharp {Alan L. Tharp Dblpejxdeag}; Gilbert K. Krulee {Gilbert K. Krulee Dblphgxgdc}
+Talking with a Robot in English | L. Stephen Coles {L. Stephen Coles Dblpfdxbjfh}
+@session Linguistic and Contextual Methods in Pattern Recognition |
+A Contextual Recognition System for Formal languages | Stephen C. Darden {Stephen C. Darden Dblpeexbfca}
+Web Grammars | John L. Pfaltz {John L. Pfaltz Dblppxjohnlpfaltz}; Azriel Rosenfeld {Azriel Rosenfeld Dblprxazrielrosenfeld}
+A Formal Description for Two-Dimensional Patterns | Charles T. Zahn Jr. {Charles T. Zahn Jr. Dblpfhxecae}
+Machine Perception and Description of Pictorial Data | Martin A. Fischler {Martin A. Fischler Dblpabxjji}
+@session Psychological Modeling |
+Implicational Molecules: A Method for Extracting Meaning from Input Sentences | Robert P. Abelson {Robert P. Abelson Dblpdbxecgb}; Carol M. Reich {Carol M. Reich Dblpibxdjej}
+Experiments with a Search Algorithm for the Data Base of a Human Belief System | Kenneth Mark Colby {Kenneth Mark Colby Dblpjhxcdih}; Lawrence G. Tesler {Lawrence G. Tesler Dblpcexfdf}; Horace J. Enea {Horace J. Enea Dblpbaxgage}
+The Modeling of Simple Analogic and Inductive Processes in a Semantic Memory System | Joseph D. Becker {Joseph D. Becker Dblpfjxcjgb}
+Cognitive Processes and III-Defined Problems: A Case Study from Design | Charles M. Eastman {Charles M. Eastman Dblpexcharlesmeastman}
+Explorations with a Simulation Model of Short-Term Memory | Kenneth R. Laughery {Kenneth R. Laughery Dblphfxibg}; Allen L. Pinkus {Allen L. Pinkus Dblpdgxdcci}
+A Computer Model for Certain Classes of Verbal Behavior | George R. Kiss {George R. Kiss Dblpfdxfgaa}
+Analogy Between Sequential Errors in Aphasia and the Behavior of a Cybernetic System (SARF) | Daniel Bertaux {Daniel Bertaux Dblpahxdegj}; André-Roch Lecours {André-Roch Lecours Dblpebxehcb}; François Lhermitte {François Lhermitte Dblpihxceic}

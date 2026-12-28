@@ -1,0 +1,11 @@
+# LNSAI 2024, held with IJCAI 2024
+# source: https://ceur-ws.org/Vol-3819 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Neuro-Symbolic AI in 2024: A Systematic Review | Brandon Curtis Colelough {Brandon Curtis Colelough Dblpdhcxgahb}; William Regli {William Regli Dblpbjixgchi}
+Investigating Symbolic Capabilities of Large Language Models | Neisarg Dave {Neisarg Dave Dblpccaxdhbh}; Daniel Kifer {Daniel Kifer Dblpiexbbe}; C. Lee Giles {C. Lee Giles Dblpgxcleegiles}; Ankur Mali {Ankur Mali Dblpddbxbahc}
+On The Expressivity of Recurrent Neural Cascades (Extended Abstract) | Nadezda A. Knorozova {Nadezda A. Knorozova Dblpddexeefh}; Alessandro Ronca {Alessandro Ronca Dblpbggxbedd}
+Formal Verification of Parameterised Neural-symbolic Multi-agent Systems (Extended Abstract) | Panagiotis Kouvaros {Panagiotis Kouvaros Dblpbcfxcbji}; Elena Botoeva {Elena Botoeva Dblpjhxieca}; Cosmo De Bonis-Campbell {Cosmo De Bonis-Campbell Dblpdiixcbag}
+Abductive Symbolic Solver on Abstraction and Reasoning Corpus | Mintaek Lim {Mintaek Lim Dblpdejxeihf}; Seokki Lee {Seokki Lee Dblpbiaxiefe}; Liyew Woletemaryam Abitew {Liyew Woletemaryam Abitew Dblpdjbxcbdj}; Sundong Kim {Sundong Kim Dblpbgexbebb}
+What makes Models Compositional? A Neuro-Symbolic Theoretical View (Extended Abstract) | Parikshit Ram {Parikshit Ram Dblpjjxidbe}; Tim Klinger {Tim Klinger Dblpdfxgccd}; Alexander G. Gray {Alexander G. Gray Dblpifxbba}
+@session Organizers |
+@talk Organizing committee | Gianluca Cima {Gianluca Cima Dblpcaaxihgb} [organizer]; Marco Console {Marco Console Dblpbbgxbecf} [organizer]; Víctor Gutiérrez-Basulto {Víctor Gutiérrez-Basulto Dblpdgxieig} [organizer]; Pascal Hitzler {Pascal Hitzler Dblphxpascalhitzler} [organizer]; Maurizio Lenzerini {Maurizio Lenzerini Dblplxmlenzerini} [organizer]

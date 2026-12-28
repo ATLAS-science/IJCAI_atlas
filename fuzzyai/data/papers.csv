@@ -1,0 +1,76 @@
+edition,year,kind,title,people,session,track,programme
+1,1991,paper,Basic Issues on Fuzzy Rules and Their Application to Fuzzy Control,Didier Dubois; Henri Prade,,,fuzzyai1991.txt
+1,1991,paper,Algebraic Structures of Truth Values in Fuzzy Logic,Masao Mukaidono,,,fuzzyai1991.txt
+1,1991,paper,A Theory of Mass Assignments for Artificial Intelligence,James F. Baldwin,,,fuzzyai1991.txt
+1,1991,paper,Fuzzy Dynamic Systems,Witold Pedrycz,,,fuzzyai1991.txt
+1,1991,paper,"Handling Uncertainty, Context, Vague Predicates, and Partial Inconsistency in Possibilistic Logic",Didier Dubois; Jérôme Lang; Henri Prade,,,fuzzyai1991.txt
+1,1991,paper,An Adaptive Fuzzy Model-Based Controller,Bruce Graham; Robert B. Newell,,,fuzzyai1991.txt
+1,1991,paper,Fuzzy Representations in Neural Nets,James Franklin,,,fuzzyai1991.txt
+1,1991,paper,A Method to Implement Qualitative Knowledge in Multi-Layered Neural Networks,Hiroshi Narazaki; Anca L. Ralescu,,,fuzzyai1991.txt
+1,1991,paper,Fuzzy Control and Neural Networks: Applications for Consumer Products,Noboru Wakami,,,fuzzyai1991.txt
+1,1991,paper,Case-Based Reasoning for Action Planning by Representing Situations at the Abstract Layers,Toshihiko Yokogawa; Takefumi Sakurai; Akira Nukuzuma; Tomohiro Takagi; Shigenobu Kobayashi,,,fuzzyai1991.txt
+1,1991,paper,A Unified Formalism for Landmark-Based Representation of Maps and Navigation Plans,Svetha Venkatesh; Dorota H. Kieronska,,,fuzzyai1991.txt
+1,1991,paper,Using Fuzzy Logic in a Mobile Robot Path Controller,John Yen; Nathan Pfluger,,,fuzzyai1991.txt
+1,1991,paper,Fundamentals of Fuzzy Logical Circuits,Kaoru Hirota,,,fuzzyai1991.txt
+1,1991,session,Organizers,,,,fuzzyai1991.txt
+1,1991,talk,Organizing committee,Dimiter Driankov (organizer); Peter W. Eklund (organizer); Anca L. Ralescu (organizer),Organizers,,fuzzyai1991.txt
+2,1993,paper,Fuzzy Reinforcement Learning and Dynamic Programming,Hamid R. Berenji,,,fuzzyai1993.txt
+2,1993,paper,"Fuzzy Sets, Fuzzy Clustering and Fuzzy Rules in AI",James F. Baldwin,,,fuzzyai1993.txt
+2,1993,paper,Robust Execution of Robot Plans Using Fuzzy Logic,Alessandro Saffiotti; Enrique H. Ruspini; Kurt Konolige,,,fuzzyai1993.txt
+2,1993,paper,"Fuzzy Logic, Inductive and Analogical Reasoning",Bernadette Bouchon-Meunier; Mohammed Ramdani; Llorenç Valverde,,,fuzzyai1993.txt
+2,1993,paper,"Possibility Theory, Belief Revision and Nonmonotonic Logic",Didier Dubois; Henri Prade,,,fuzzyai1993.txt
+2,1993,paper,Querying a Database with Fuzzy Attribute Values by Iterativ Updating of the Selection Criteria,James F. Baldwin; Mark R. Coyne; Trevor P. Martin,,,fuzzyai1993.txt
+2,1993,paper,Learning Fuzzy Membership Functions in a Function-Based Object Recognition System,Kevin S. Woods; Diane J. Cook; Lawrence O. Hall; Louise Stark; Kevin W. Bowyer,,,fuzzyai1993.txt
+2,1993,paper,A Factor Space Approach to Concept Representation,Foong Sew Bun; Pei-Zhuang Wang,,,fuzzyai1993.txt
+2,1993,paper,Connectionist Fuzzy Production Systems,Nikola K. Kasabov,,,fuzzyai1993.txt
+2,1993,session,Organizers,,,,fuzzyai1993.txt
+2,1993,talk,Organizing committee,Anca L. Ralescu (organizer),Organizers,,fuzzyai1993.txt
+3,1995,paper,Constructing Prioritized Fuzzy Models,Ronald R. Yager,,,fuzzyai1995.txt
+3,1995,paper,Integrating Activities with Neurofuzzy Distributed Systems,Adriane Beatriz de Souza Serapião; A. F. Rocha,,,fuzzyai1995.txt
+3,1995,paper,The Use of Fuzzy Representation in a CBR System for Mesh Design,Neil Hurley,,,fuzzyai1995.txt
+3,1995,paper,FLIP++: A Fuzzy Logic Inference Processor Library,Markus Bonner; Stefan Mayer; Andreas Raggl; Wolfgang Slany,,,fuzzyai1995.txt
+3,1995,paper,Fuzzy Reasoning and Applications for Intelligent Scheduling of Robots,Eugene Levner; Leonid K. Meyzin; Alexander Ptuskin,,,fuzzyai1995.txt
+3,1995,paper,Fuzzy Logic as Interfacing Technique in Hybrid AI-Systems,Christoph S. Herrmann,,,fuzzyai1995.txt
+3,1995,paper,Extracting Knowledge from Data Using an Intelligent Fuzzy Data Browser,James F. Baldwin; Trevor P. Martin,,,fuzzyai1995.txt
+3,1995,paper,Fuzzy Systems with Learning Capability,Shigeo Abe,,,fuzzyai1995.txt
+3,1995,paper,Automatic Knowledge Base Tuning,Les M. Sztandera,,,fuzzyai1995.txt
+3,1995,paper,A Fuzzy-Based Approach to the Analysis of Financial Investments,Vincenzo Loia; Sergio Scandizzo,,,fuzzyai1995.txt
+3,1995,paper,Searching for the Organizational Memory Using Fuzzy Modeling,Alessandro Cannavacciuolo; Guido Capaldo; Aldo G. S. Ventre; Antonio Volpe; Giuseppe Zollo,,,fuzzyai1995.txt
+3,1995,paper,Fuzzy Geodesic Distance in Images,Isabelle Bloch,,,fuzzyai1995.txt
+3,1995,paper,Using Fuzzy Information in Knowledge Guided Segmentation of Brain Tumors,Matthew C. Clark; Lawrence O. Hall; Dmitry B. Goldgof; Martin L. Silbiger,,,fuzzyai1995.txt
+3,1995,paper,FEDGE - Fuzzy Edge Detection by Fuzzy Categorization and Classification of Edges,Kenneth H. L. Ho; Noboru Ohmishi,,,fuzzyai1995.txt
+3,1995,paper,Towards Hybrid Spatial Reasoning,Hans W. Guesgen,,,fuzzyai1995.txt
+3,1995,paper,Mobile Robot Localization Using Fuzzy Maps,Jorge Gasós; Alejandro Martín,,,fuzzyai1995.txt
+3,1995,paper,Structure Cognition from Images,Anca L. Ralescu; James G. Shanahan,,,fuzzyai1995.txt
+3,1995,paper,Towards Possibilistic Decision Theory,Didier Dubois; Henri Prade,,,fuzzyai1995.txt
+3,1995,paper,Measurement-Theoretic Frameworks for Fuzzy Set Theory,Taner Bilgiç; I. Burhan Türksen,,,fuzzyai1995.txt
+3,1995,paper,A Resemblance Approach to Analogical Reasoning Functions,Bernadette Bouchon-Meunier; Llorenç Valverde,,,fuzzyai1995.txt
+3,1995,session,Organizers,,,,fuzzyai1995.txt
+3,1995,talk,Organizing committee,Trevor P. Martin (organizer); Anca L. Ralescu (organizer),Organizers,,fuzzyai1995.txt
+4,1997,paper,Some Reflections on the Relationship between AI and Fuzzy Logic (FL) - A Heretical View,Lotfi A. Zadeh,,,fuzzyai1997.txt
+4,1997,paper,The Place of Fuzzy Logic in AI,Didier Dubois; Henri Prade,,,fuzzyai1997.txt
+4,1997,paper,Mass Assignment Fundamentals for Computing with Words,James F. Baldwin,,,fuzzyai1997.txt
+4,1997,paper,A Method to Use Uncertain Domain Knowledge in the Induction of Classification Knowledge Based on ID3,Hiroshi Narazaki; Ichiro Shigaki,,,fuzzyai1997.txt
+4,1997,paper,FRIL++ a Language for Object-Oriented Programming with Uncertainty,James F. Baldwin; Trevor P. Martin; Maria Vargas-Vera,,,fuzzyai1997.txt
+4,1997,paper,Case-Based Reasoning: A Fuzzy Approach,Didier Dubois; Francesc Esteva; Pere Garcia; Lluís Godo; Ramón López de Mántaras; Henri Prade,,,fuzzyai1997.txt
+4,1997,paper,System Identification of Fuzzy Cartesian Granules Feature Models Using Genetic Programming,James F. Baldwin; Trevor P. Martin; James G. Shanahan,,,fuzzyai1997.txt
+4,1997,paper,Deep Fusion of Symbolic and Computational Processing for Next Generation User Interface,Shun'ichi Tano,,,fuzzyai1997.txt
+4,1997,paper,Reasoning with Words about Geographic Information,Hans W. Guesgen,,,fuzzyai1997.txt
+4,1997,paper,Fuzzy Morphology and Fuzzy Distances: New Definitions and Links in both Euclidean and Geodesic Cases,Isabelle Bloch,,,fuzzyai1997.txt
+4,1997,paper,An Application of Possibility Theory Information Fusion to Satellite Image Classification,Ludovic Roux,,,fuzzyai1997.txt
+4,1997,paper,Pattern Recognition of Strong Graphs Based on Possibilistic c-means and k-formulae Matching,Laurent Wendling; Jacky Desachy,,,fuzzyai1997.txt
+4,1997,paper,A Fuzzy-Neural Model for Co-ordination in Air Traffic Flow Management,Leïla Zerrouki; Bernadette Bouchon-Meunier; Rémy Fondacci,,,fuzzyai1997.txt
+4,1997,paper,From Numerical Interpolation to Constructing Intelligent Behaviors,Jianwei Zhang; Alois C. Knoll,,,fuzzyai1997.txt
+4,1997,paper,A Brief Logopedics for the Data Used in a Neuro-Fuzzy Milieu,Vesa A. Niskanen,,,fuzzyai1997.txt
+4,1997,paper,Evaluation of Fuzzy Quantified Expressions,Anca L. Ralescu; Dan A. Ralescu; Kaoru Hirota,,,fuzzyai1997.txt
+4,1997,session,Organizers,,,,fuzzyai1997.txt
+4,1997,talk,Organizing committee,Anca L. Ralescu (organizer); James G. Shanahan (organizer),Organizers,,fuzzyai1997.txt
+5,2015,paper,Decision-Theoretic Planning with Linguistic Terms in Golog,Stefan Schiffer; Alexander Ferrein,,,fuzzyai2015.txt
+5,2015,paper,Building a Fuzzy System for Opinion Classification Across Different Domains,Matheus Cardoso; Angelo C. Loula; Giovanni Pires,,,fuzzyai2015.txt
+5,2015,paper,Fuzzy Logic Models in some Categories,Jirí Mockor,,,fuzzyai2015.txt
+5,2015,paper,Type-2 Fuzzy Uncertainty in Goal Programming,Juan S. Patino-Callejas; Krisna Y. Espinosa-Ayala; Juan Carlos Figueroa García,,,fuzzyai2015.txt
+5,2015,paper,Rough-Fuzzy Granularity in the Study of Optical Phenomena,Ana Lucía Dai Pra; Lucía Isabel Passoni,,,fuzzyai2015.txt
+5,2015,paper,Preliminary Study Towards a Fuzzy Model for Visual Attention,Anca L. Ralescu; Isabelle Bloch; Roberto M. Cesar,,,fuzzyai2015.txt
+5,2015,paper,Deep Color Semantics for E-commerce Content-based Image Retrieval,Pakizar Shamoi; Atsushi Inoue; Hiroharu Kawanaka,,,fuzzyai2015.txt
+5,2015,session,Organizers,,,,fuzzyai2015.txt
+5,2015,talk,Organizing committee,Irene Díaz (organizer); Anca L. Ralescu (organizer); Stefan Schiffer (organizer),Organizers,,fuzzyai2015.txt

@@ -1,0 +1,12 @@
+# MiGA 2024, held with IJCAI 2024
+# source: https://ceur-ws.org/Vol-3848 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+The 2nd Challenge on Micro-gesture Analysis for Hidden Emotion Understanding (MiGA) 2024: Dataset and Results | Haoyu Chen {Haoyu Chen Dblpbegxibhayb}; Björn W. Schuller {Björn W. Schuller Dblpfexejde}; Ehsan Adeli {Ehsan Adeli Dblpjdxcjeb}; Guoying Zhao {Guoying Zhao Dblpdfxibe}
+Prototype Learning for Micro-gesture Classification | Guoliang Chen {Guoliang Chen Dblpcihxjihg}; Fei Wang {Fei Wang Dblpfcxdbjeygh}; Kun Li {Kun Li Dblphfxbefiyi}; Zhiliang Wu {Zhiliang Wu Dblpbbhxdbag}; Hehe Fan {Hehe Fan Dblpbiexfhcc}; Yi Yang {Yi Yang Dblpddxeifeyb}; Meng Wang {Meng Wang Dblpjdxghgfyb}; Dan Guo {Dan Guo Dblpeexgfhayb}
+Multi-modal Micro-gesture Classification via Multi-scale Heterogeneous Ensemble Network | Hexiang Huang {Hexiang Huang Dblpdddxbajb}; Yuhan Wang {Yuhan Wang Dblpgaxgaij}; Kerui Linghu {Kerui Linghu Dblpdjcxahcg}; Zhaoqiang Xia {Zhaoqiang Xia Dblpbccxcgbe}
+Micro-gesture Online Recognition using Learnable Query Points | Pengyu Liu {Pengyu Liu Dblphdxhhidyf}; Fei Wang {Fei Wang Dblpfcxdbjeygh}; Kun Li {Kun Li Dblphfxbefiyi}; Guoliang Chen {Guoliang Chen Dblpcihxjihg}; Yanyan Wei {Yanyan Wei Dblpibxhiah}; Shengeng Tang {Shengeng Tang Dblpcegxdaia}; Zhiliang Wu {Zhiliang Wu Dblpbbhxdbag}; Dan Guo {Dan Guo Dblpeexgfhayb}
+A Multimodal Micro-gesture Classification Model Based on CLIP | Yiwen Wang {Yiwen Wang Dblpaaxejbi}; Zhenyang Dong {Zhenyang Dong Dblpdhfxfffa}; Pengxia Li {Pengxia Li Dblpdjcxahci}; Yuejie Liu {Yuejie Liu Dblpdjcxahgc}
+Micro-gesture Online Recognition with Dual-stream Multi-scale Transformer in Long Videos | Yuhan Wang {Yuhan Wang Dblpgaxgaij}; Kerui Linghu {Kerui Linghu Dblpdjcxahcg}; Hexiang Huang {Hexiang Huang Dblpdddxbajb}; Zhaoqiang Xia {Zhaoqiang Xia Dblpbccxcgbe}
+A Spatio-temporal Event Transformer on Versatile Tasks for Human Behavior Analysis | Kejing Xia {Kejing Xia Dblpdjcxahdj}; Lixuan Wei {Lixuan Wei Dblpdgdxaica}; Lei Yu {Lei Yu Dblpabxchhfyg}
+@session Organizers |
+@talk Organizing committee | Haoyu Chen {Haoyu Chen Dblpbegxibhayb} [organizer]; Björn W. Schuller {Björn W. Schuller Dblpfexejde} [organizer]; Ehsan Adeli {Ehsan Adeli Dblpjdxcjeb} [organizer]; Guoying Zhao {Guoying Zhao Dblpdfxibe} [organizer]

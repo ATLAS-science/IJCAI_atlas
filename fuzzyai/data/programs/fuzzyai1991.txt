@@ -1,0 +1,17 @@
+# Fuzzy Logic in AI 1991, held with IJCAI 1991
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Basic Issues on Fuzzy Rules and Their Application to Fuzzy Control | Didier Dubois {Didier Dubois Dblpdxdidierdubois}; Henri Prade {Henri Prade Dblppxhenriprade}
+Algebraic Structures of Truth Values in Fuzzy Logic | Masao Mukaidono {Masao Mukaidono Dblpaaxbdhb}
+A Theory of Mass Assignments for Artificial Intelligence | James F. Baldwin {James F. Baldwin Dblpgfxgafi}
+Fuzzy Dynamic Systems | Witold Pedrycz {Witold Pedrycz Dblppxwitoldpedrycz}
+Handling Uncertainty, Context, Vague Predicates, and Partial Inconsistency in Possibilistic Logic | Didier Dubois {Didier Dubois Dblpdxdidierdubois}; Jérôme Lang {Jérôme Lang Dblpffxfhab}; Henri Prade {Henri Prade Dblppxhenriprade}
+An Adaptive Fuzzy Model-Based Controller | Bruce Graham {Bruce Graham Dblpgxbrucepgraham}; Robert B. Newell {Robert B. Newell Dblphhxgaee}
+Fuzzy Representations in Neural Nets | James Franklin {James Franklin Dblpgjxcjdb}
+A Method to Implement Qualitative Knowledge in Multi-Layered Neural Networks | Hiroshi Narazaki {Hiroshi Narazaki Dblpigxfjee}; Anca L. Ralescu {Anca L. Ralescu Dblpacxbfea}
+Fuzzy Control and Neural Networks: Applications for Consumer Products | Noboru Wakami {Noboru Wakami Dblpedxefed}
+Case-Based Reasoning for Action Planning by Representing Situations at the Abstract Layers | Toshihiko Yokogawa {Toshihiko Yokogawa Dblpfdxeiec}; Takefumi Sakurai {Takefumi Sakurai Dblpdbxcajb}; Akira Nukuzuma {Akira Nukuzuma Dblpidxfghd}; Tomohiro Takagi {Tomohiro Takagi Dblpjaxdcee}; Shigenobu Kobayashi {Shigenobu Kobayashi Dblpfexgfbj}
+A Unified Formalism for Landmark-Based Representation of Maps and Navigation Plans | Svetha Venkatesh {Svetha Venkatesh Dblpibxbjie}; Dorota H. Kieronska {Dorota H. Kieronska Dblpghxbhcd}
+Using Fuzzy Logic in a Mobile Robot Path Controller | John Yen {John Yen Dblpggxdbai}; Nathan Pfluger {Nathan Pfluger Dblpgjxgcgb}
+Fundamentals of Fuzzy Logical Circuits | Kaoru Hirota {Kaoru Hirota Dblpcaxgfaj}
+@session Organizers |
+@talk Organizing committee | Dimiter Driankov {Dimiter Driankov Dblpjdxbdad} [organizer]; Peter W. Eklund {Peter W. Eklund Dblpexpweklund} [organizer]; Anca L. Ralescu {Anca L. Ralescu Dblpacxbfea} [organizer]

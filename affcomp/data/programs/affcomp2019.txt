@@ -1,0 +1,10 @@
+# AffComp 2019, held with IJCAI 2019
+# source: http://proceedings.mlr.press/v122/ (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# listed twice, kept once: Sequential Dependence and Non-linearity in Affective Responses: a Skin Conductance Example
+Sequential Dependence and Non-linearity in Affective Responses: a Skin Conductance Example | Jennifer Healey {Jennifer Healey Dblpcdxgdjc}
+Measuring Two-People Communication from Omnidirectional Video | Yui Niibori {Yui Niibori Dblpciaxegae}; Shigang Li {Shigang Li Dblpcexgbhiyb}
+Persuasion: What Jane Austin Would Have Written | Moumita Sinha {Moumita Sinha Dblpbfbxcbfd}; Jennifer Healey {Jennifer Healey Dblpcdxgdjc}; Faran Ahmad {Faran Ahmad Dblpcadxjaeb}; Varun Gupta {Varun Gupta Dblpbjxebia}; Niloy Ganguly {Niloy Ganguly Dblpfcxgjih}
+Learning Discriminative Features using Center Loss and Reconstruction as Regularizer for Speech Emotion Recognition | Suraj Tripathi {Suraj Tripathi Dblpccgxcadi}; Abhiram Ramesh {Abhiram Ramesh Dblpcedxdecb}; Abhay Kumar {Abhay Kumar Dblpcjxbgjiyb}; Chirag Singh {Chirag Singh Dblpcbjxidjh}; Promod Yenigalla {Promod Yenigalla Dblpcbdxhjjj}
+@session Organizers |
+@talk Organizing committee | William H. Hsu {William H. Hsu Dblpcbxbade} [organizer]

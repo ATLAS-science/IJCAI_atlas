@@ -1,0 +1,10 @@
+# IARML 2023, held with IJCAI 2023
+# source: https://ceur-ws.org/Vol-3492 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Formulae for the solution of an analogical equation between Booleans using the Sheffer stroke (NAND) or the Pierce arrow (NOR) | Yves Lepage {Yves Lepage Dblpfbxbda}
+Some Perspectives on Similarity Learning for Case-Based Reasoning and Analogical Transfer | Fadi Badra {Fadi Badra Dblpfhxgdhi}; Marie-Jeanne Lesot {Marie-Jeanne Lesot Dblpbaxcagd}; Esteban Marquer {Esteban Marquer Dblpcgdxceab}; Miguel Couceiro {Miguel Couceiro Dblpjaxdjga}
+Can LLMs solve generative visual analogies? | Shrey Pandit {Shrey Pandit Dblpchaxjdfa}; Gautam Shroff {Gautam Shroff Dblpfexdcgf}; Ashwin Srinivasan {Ashwin Srinivasan Dblphfxgjdayb}; Lovekesh Vig {Lovekesh Vig Dblpbgxeffj}
+Some Preliminary Results on Analogies Between Sentences Using Contextual and Non-Contextual Embeddings | Thomas Barbero {Thomas Barbero Dblpdfhxeeje}; Stergos D. Afantenos {Stergos D. Afantenos Dblpdexdcib}
+A Framework for Neural Machine Translation by Fuzzy Analogies | Liyan Wang {Liyan Wang Dblpiaxeeaf}; Bartholomäus Wloka {Bartholomäus Wloka Dblpgfxijdg}; Yves Lepage {Yves Lepage Dblpfbxbda}
+@session Organizers |
+@talk Organizing committee | Miguel Couceiro {Miguel Couceiro Dblpjaxdjga} [organizer]; Stergos D. Afantenos {Stergos D. Afantenos Dblpdexdcib} [organizer]; Pierre-Alexandre Murena {Pierre-Alexandre Murena Dblpbijxegab} [organizer]

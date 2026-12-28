@@ -1,0 +1,13 @@
+# ETHAICS 2023, held with IJCAI 2023
+# source: https://ceur-ws.org/Vol-3547 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Automated Moral Decision Making by Learning from Humans: Why and How (invited paper) | Vincent Conitzer {Vincent Conitzer Dblpcxvincentconitzer}
+Value-based Fast and Slow AI Nudging | Marianna Bergamaschi Ganapini {Marianna Bergamaschi Ganapini Dblpcgixfgae}; Francesco Fabiano {Francesco Fabiano Dblpccbxgbbc}; Lior Horesh {Lior Horesh Dblpbexbadie}; Andrea Loreggia {Andrea Loreggia Dblpbchxhddc}; Nicholas Mattei {Nicholas Mattei Dblpfexhbbf}; Keerthiram Murugesan {Keerthiram Murugesan Dblpbhixcihh}; Vishal Pallagani {Vishal Pallagani Dblpcdhxaejc}; Francesca Rossi {Francesca Rossi Dblprxfrancescarossi}; Biplav Srivastava {Biplav Srivastava Dblpddxeebb}; K. Brent Venable {K. Brent Venable Dblpvxkristenbrentvenable}
+Exploring Human-AI Co-Creativity under Human Control: Framing, Reframing, Brainstorming, and Future Challenges (invited paper) | Michael Muller {Michael Muller Dblpihxfei}
+Voluminous yet Vacuous? Semantic Capital in an Age of Large Language Models | Luca Nannini {Luca Nannini Dblpdcdxibbj}
+Unacceptable Risks in Human-AI Collaboration: Legal Prohibitions in Light of Cognition, Trust and Harm | Rostam J. Neuwirth {Rostam J. Neuwirth Dblpdejxbdcc}; Sara Migliorini {Sara Migliorini Dblpdbfxajjfyc}
+"My, my, how can I resist you?" - Examining User Reactions to Bogus Explanations of AI | Laura Spillner {Laura Spillner Dblpbifxcaec}; Rachel Ringe {Rachel Ringe Dblpdgdxbjjg}; Robert Porzel {Robert Porzel Dblppxrobertporzel}; Rainer Malaka {Rainer Malaka Dblpmxrainermalaka}
+Towards Theory-based Moral AI: Moral AI with Aggregating Models Based on Normative Ethical Theory | Masashi Takeshita {Masashi Takeshita Dblpdbfxjbea}; Rafal Rzepka {Rafal Rzepka Dblpbhxdejd}; Kenji Araki {Kenji Araki Dblpacxceed}
+Challenges in Annotating Datasets to Quantify Bias in Under-represented Society | Vithya Yogarajan {Vithya Yogarajan Dblpccixhibj}; Gillian Dobbie {Gillian Dobbie Dblpdxgdobbie}; Timothy Pistotti {Timothy Pistotti Dblpdfhxbifc}; Joshua Bensemann {Joshua Bensemann Dblpdbaxbgdj}; Kobe Knowles {Kobe Knowles Dblpdegxfgag}
+@session Organizers |
+@talk Organizing committee | Marianna Bergamaschi Ganapini {Marianna Bergamaschi Ganapini Dblpcgixfgae} [organizer]; Andrea Loreggia {Andrea Loreggia Dblpbchxhddc} [organizer]; Nicholas Mattei {Nicholas Mattei Dblpfexhbbf} [organizer]; Francesca Rossi {Francesca Rossi Dblprxfrancescarossi} [organizer]; Biplav Srivastava {Biplav Srivastava Dblpddxeebb} [organizer]; K. Brent Venable {K. Brent Venable Dblpvxkristenbrentvenable} [organizer]

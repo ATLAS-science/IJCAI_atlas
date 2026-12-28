@@ -1,0 +1,46 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Knowing Earlier What Right Means to You: A Comprehensive VQA Dataset for Grounding Relative Directions via Multi-task Learning,Kyra Ahrens; Matthias Kerzel; Jae Hee Lee; Cornelius Weber; Stefan Wermter,,,strl2022.txt
+1,2022,paper,Visuospatial Commonsense: On Neurosymbolic Reasoning and Learning about Space and Motion (Abstract),Mehul Bhatt,,,strl2022.txt
+1,2022,paper,Learning and Reasoning with Conceptual Space Representations (Abstract),Zied Bouraoui,,,strl2022.txt
+1,2022,paper,Learning Binary Classification Rules for Sequential Data,Marine Collery; Remy Kusters,,,strl2022.txt
+1,2022,paper,Neat and Scruffy: On Computational Generation and Interpretation of Spatial Descriptions (Abstract),Simon Dobnik,,,strl2022.txt
+1,2022,paper,Uncertainty-aware Evaluation of Time-series Classification for Online Handwriting Recognition with Domain Shift,Andreas Klaß; Sven M. Lorenz; Martin W. Lauer-Schmaltz; David Rügamer; Bernd Bischl; Christopher Mutschler; Felix Ott,,,strl2022.txt
+1,2022,paper,Equivariant Graph Neural Network for Crystalline Materials (Invited Paper),Astrid Klipfel; Zied Bouraoui; Yaël Frégier; Adlane Sayede,,,strl2022.txt
+1,2022,paper,Spatial-temporal Transformer Network with Self-supervised Learning for Traffic Flow Prediction,Zhangzhi Peng; Xiaohui Huang,,,strl2022.txt
+1,2022,paper,Scene Separation & Data Selection: Temporal Segmentation Algorithm for Real-time Video Stream Analysis,Yuelin Xin; Zihan Zhou; Yuxuan Xia,,,strl2022.txt
+1,2022,session,Organizers,,,,strl2022.txt
+1,2022,talk,Organizing committee,Michael Sioutis (organizer); Zhiguo Long (organizer); John G. Stell (organizer); Jochen Renz (organizer),Organizers,,strl2022.txt
+2,2023,paper,Listening Style-Aware Dyadic Facial Motion Generation,Gourav Datta; Boshi Huang; Nitesh Sekhar; Vivek Yadav; Shih-Yao Lin; Ayush Jaiswal; Prateek Singhal,,,strl2023.txt
+2,2023,paper,An Evolutionary Geospatial Regression Tree,Margot Geerts; Seppe vanden Broucke; Jochen De Weerdt,,,strl2023.txt
+2,2023,paper,Geospatial Prediction Using Road Topology: A Graph-based Perspective,Yameng Guo; Seppe vanden Broucke,,,strl2023.txt
+2,2023,paper,Advancing Efficient Large-Scale Constraint Optimization Problem Solving by Integrating Machine Learning and Automated Reasoning,Shufeng Kong,,,strl2023.txt
+2,2023,paper,IPGPT: Solving Integer Programming Problems with Sequence to Contrastive Multi-Label Learning,Shufeng Kong; Caihua Liu; Carla P. Gomes,,,strl2023.txt
+2,2023,paper,Spatial and Temporal Reasoning with LLMs for Natural Language Comprehension and Grounding,Parisa Kordjamshidi,,,strl2023.txt
+2,2023,paper,Geographical Cellular Traffic Prediction with Multivariate Spatio-Temporal Modeling,ChungYi Lin; Shen-Lung Tung; Winston H. Hsu,,,strl2023.txt
+2,2023,paper,Dual-Phase Models for Extracting Information and Symbolic Reasoning: A Case-Study in Spatial Reasoning,Roshanak Mirzaee; Parisa Kordjamshidi,,,strl2023.txt
+2,2023,paper,On Neuro-Symbolic Challenges in Directional Relation Prediction,Junjie Peng; Michael Sioutis; Zhiguo Long,,,strl2023.txt
+2,2023,session,Organizers,,,,strl2023.txt
+2,2023,talk,Organizing committee,Michael Sioutis (organizer); Zhiguo Long (organizer); Jae Hee Lee (organizer); Mehul Bhatt (organizer),Organizers,,strl2023.txt
+3,2024,paper,Applications of Spatial and Temporal Reasoning in Cognitive Robotics,Esra Erdem,,,strl2024.txt
+3,2024,paper,ConvLSTM Neural Network based on Hexagonal Inputs for Spatio-Temporal Forecasting of Traffic Velocities,Francisco Bahamondes; Billy Peralta; Orietta Nicolis; Andrés Bronfman; Alvaro Soto,,,strl2024.txt
+3,2024,paper,Neurosymbolic Visual Commonsense: On Integrated Reasoning and Learning about Space and Motion in Embodied Multimodal Interaction,Mehul Bhatt,,,strl2024.txt
+3,2024,paper,SpoT-Mamba: Learning Long-Range Dependency on Spatio-Temporal Graphs with Selective State Spaces,Jinhyeok Choi; Heehyeon Kim; Minhyeong An; Joyce Jiyoung Whang,,,strl2024.txt
+3,2024,paper,Encoding Temporal Statistical-space Priors via Augmented Representation under Data Scarcity,Insu Choi; Woosung Koh; Gimin Kang; Yuntae Jang; Woo Chang Kim,,,strl2024.txt
+3,2024,paper,Some Connections between Qualitative Spatial Reasoning and Machine Learning,Anthony G. Cohn,,,strl2024.txt
+3,2024,paper,A Spatial Loss Function for Gradient Boosted Trees,Margot Geerts; Seppe vanden Broucke; Jochen De Weerdt,,,strl2024.txt
+3,2024,paper,GESA: A GEneral Scenario-Agnostic Reinforcement Learning for Traffic Signal Control,Haoyuan Jiang; Ziyue Li; Zhishuai Li; Lei Bai; Hangyu Mao; Wolfgang Ketter; Rui Zhao,,,strl2024.txt
+3,2024,paper,Improving Accuracy of Anomaly Detection in Spatial-Temporal Population Data through SHAP Values of Reconstruction Errors,Ryo Koyama; Tomohiro Mimura; Shin Ishiguro; Keisuke Kiritoshi; Takashi Suzuki; Akira Yamada,,,strl2024.txt
+3,2024,paper,A spatiotemporal graph neural network with multi granularity for air quality prediction,Haibin Liao; Li Yuan; Mou Wu,,,strl2024.txt
+3,2024,paper,Neuro-symbolic Tuning for Multi-hop Reasoning over Spatial Language,Tanawan Premsri; Parisa Kordjamshidi,,,strl2024.txt
+3,2024,session,Organizers,,,,strl2024.txt
+3,2024,talk,Organizing committee,Parisa Kordjamshidi (organizer); Jae Hee Lee (organizer); Mehul Bhatt (organizer); Michael Sioutis (organizer); Zhiguo Long (organizer),Organizers,,strl2024.txt
+4,2025,paper,Multi-Level Pose-Guidance with Cross-Modality Fusion for Long-Term Spatio-Temporal Person Re-Identification,Qingyuan Deng; Keyu Zhu; Jindan Wu; Xiaoning Li; Xinxin Li; Shihai He; Lin Feng,,,strl2025.txt
+4,2025,paper,HexaClus: Interpretable Hexagonal Supervised Spatial Clustering,Yameng Guo; Seppe vanden Broucke,,,strl2025.txt
+4,2025,paper,LoGo: Local-Global Context Modeling and Cross-Level Regression for Temporal Action Localization,Xinxin Li; Zhe Yang,,,strl2025.txt
+4,2025,paper,"Building the Foundations of Temporal Graph Learning: Visualization, Evaluation, and Applications",Reihaneh Rabbany,,,strl2025.txt
+4,2025,paper,"Multimodal Spatio-Temporal Vehicle Speed Prediction Using Hexagonal Grids in Santiago, Chile",Diego Silva; Billy Peralta; Orietta Nicolis; Andrés Bronfman; Luis Caro; Hans Lobel,,,strl2025.txt
+4,2025,paper,Exploring Spatial Language Grounding Through Referring Expressions,Akshar Tumu; Parisa Kordjamshidi,,,strl2025.txt
+4,2025,paper,Rule-Based Error Detection and Correction to Operationalize Movement Trajectory Classification,Bowen Xi; Kevin Scaria; Divyagna Bavikadi; Paulo Shakarian,,,strl2025.txt
+4,2025,paper,Spectral-spatial-temporal Modelling for Hyperspectral Object Tracking,Jun Zhou,,,strl2025.txt
+4,2025,session,Organizers,,,,strl2025.txt
+4,2025,talk,Organizing committee,Parisa Kordjamshidi (organizer); Jae Hee Lee (organizer); Mehul Bhatt (organizer); Michael Sioutis (organizer); Xun Gong (organizer); Zhiguo Long (organizer),Organizers,,strl2025.txt

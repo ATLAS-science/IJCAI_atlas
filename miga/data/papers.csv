@@ -1,0 +1,33 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Micro-gesture Online Recognition with Graph-convolution and Multiscale Transformers for Long Sequence,Xupeng Guo; Wei Peng; Hexiang Huang; Zhaoqiang Xia,,,miga2023.txt
+1,2023,paper,Micro-gesture Classification Based on Ensemble Hypergraph-convolution Transformer,Hexiang Huang; Xupeng Guo; Wei Peng; Zhaoqiang Xia,,,miga2023.txt
+1,2023,paper,Behavior-based Feedback Loop for Attentive E-reading (BFLAe): A Real-Time Computer Vision Approach,Yoon Lee; Gosia Migut; Marcus Specht,,,miga2023.txt
+1,2023,paper,Joint Skeletal and Semantic Embedding Loss for Micro-gesture Classification,Kun Li; Dan Guo; Guoliang Chen; Xinge Peng; Meng Wang,,,miga2023.txt
+1,2023,paper,Multi-modality Fusion for Emotion Recognition in Videos,Xinge Peng; Kun Li; Jiaxiu Li; Guoliang Chen; Dan Guo,,,miga2023.txt
+1,2023,paper,Representation Learning for Topology-adaptive Micro-gesture Recognition and Analysis,Atif Shah; Haoyu Chen; Guoying Zhao,,,miga2023.txt
+1,2023,paper,MSTCN-VAE: An Unsupervised Learning Method for Micro-gesture Recognition Based on Skeleton Modality,Wenxuan Yuan; Shanchuan He; Jianwen Dou,,,miga2023.txt
+1,2023,session,Organizers,,,,miga2023.txt
+1,2023,talk,Organizing committee,Guoying Zhao (organizer); Björn W. Schuller (organizer); Ehsan Adeli (organizer); Tingshao Zhu (organizer); Haoyu Chen (organizer),Organizers,,miga2023.txt
+2,2024,paper,The 2nd Challenge on Micro-gesture Analysis for Hidden Emotion Understanding (MiGA) 2024: Dataset and Results,Haoyu Chen; Björn W. Schuller; Ehsan Adeli; Guoying Zhao,,,miga2024.txt
+2,2024,paper,Prototype Learning for Micro-gesture Classification,Guoliang Chen; Fei Wang; Kun Li; Zhiliang Wu; Hehe Fan; Yi Yang; Meng Wang; Dan Guo,,,miga2024.txt
+2,2024,paper,Multi-modal Micro-gesture Classification via Multi-scale Heterogeneous Ensemble Network,Hexiang Huang; Yuhan Wang; Kerui Linghu; Zhaoqiang Xia,,,miga2024.txt
+2,2024,paper,Micro-gesture Online Recognition using Learnable Query Points,Pengyu Liu; Fei Wang; Kun Li; Guoliang Chen; Yanyan Wei; Shengeng Tang; Zhiliang Wu; Dan Guo,,,miga2024.txt
+2,2024,paper,A Multimodal Micro-gesture Classification Model Based on CLIP,Yiwen Wang; Zhenyang Dong; Pengxia Li; Yuejie Liu,,,miga2024.txt
+2,2024,paper,Micro-gesture Online Recognition with Dual-stream Multi-scale Transformer in Long Videos,Yuhan Wang; Kerui Linghu; Hexiang Huang; Zhaoqiang Xia,,,miga2024.txt
+2,2024,paper,A Spatio-temporal Event Transformer on Versatile Tasks for Human Behavior Analysis,Kejing Xia; Lixuan Wei; Lei Yu,,,miga2024.txt
+2,2024,session,Organizers,,,,miga2024.txt
+2,2024,talk,Organizing committee,Haoyu Chen (organizer); Björn W. Schuller (organizer); Ehsan Adeli (organizer); Guoying Zhao (organizer),Organizers,,miga2024.txt
+3,2025,paper,Behavior-Based Tennis Match Outcome Prediction via Fusion of Class Balancing Strategy and Emotional Priors,Haozhe Bu; Yang Ma; Yunan Li; Qiguang Miao,,,miga2025.txt
+3,2025,paper,The 3rd Challenge on Human Behavior Analysis for Emotion Understanding (MiGA) 2025: From Recognition to Emotion Understanding,Haoyu Chen; Björn W. Schuller; Ehsan Adeli; Guoying Zhao,,,miga2025.txt
+3,2025,paper,MM-Gesture: Towards Precise Micro-Gesture Recognition through Multimodal Fusion,Jihao Gu; Fei Wang; Kun Li; Yanyan Wei; Zhiliang Wu; Dan Guo,,,miga2025.txt
+3,2025,paper,Enhancing Micro-gesture Classification via Global-Aware Importance Estimation in Vision Transformer,Xin Hu; Chenyang Pu; Yunan Li; Yulang Xu; Kun Xie; Qiguang Miao,,,miga2025.txt
+3,2025,paper,Online Micro-gesture Recognition Using Data Augmentation and Spatial-Temporal Attention,Pengyu Liu; Kun Li; Fei Wang; Yanyan Wei; Junhui She; Dan Guo,,,miga2025.txt
+3,2025,paper,Multi-Track Multimodal Learning on iMiGUE: Micro-Gesture and Emotion Recognition,Arman Martirosyan; Shahane Tigranyan; Maria Razzhivina; Artak Aslanyan; Nazgul Salikhova; Ilya Makarov; Andrey V. Savchenko; Aram Avetisyan,,,miga2025.txt
+3,2025,paper,Online Micro-Gesture Recognition in Long Videos via Spatiotemporal Feature Encoding and Query-Based Temporal Detection,Chutian Meng; Fan Ma; Chi Zhang; Jiaxu Miao; Yi Yang; Yueting Zhuang,,,miga2025.txt
+3,2025,paper,CLIP-MG: Guiding Semantic Attention with Skeletal Pose Features and RGB Data for Micro-Gesture Recognition on the iMiGUE Dataset,Santosh V. Patapati; Trisanth Srinivasan; Amit Adiraju,,,miga2025.txt
+3,2025,paper,GraphAU-Pain: Graph-based Action Unit Representation for Pain Intensity Estimation,Zhiyu Wang; Yang Liu; Hatice Gunes,,,miga2025.txt
+3,2025,paper,Weak to Strong: VLM-Based Pseudo-Labeling as a Weakly Supervised Training Strategy in Multimodal Video-based Hidden Emotion Understanding Tasks,Yufei Wang; Haixu Liu; Tianxiang Xu; Chuancheng Shi; Hongsheng Xing,,,miga2025.txt
+3,2025,paper,Towards Fine-Grained Emotion Understanding via Skeleton-Based Micro-Gesture Recognition,Hao Xu; Lechao Cheng; Yaxiong Wang; Shengeng Tang; Zhun Zhong,,,miga2025.txt
+3,2025,paper,Unreal Engine-based Data Augmentation to Improve Real-world Human Activity Recognition with Wearable Devices,Xingyu Zhou; Keisuke Mizutani; Kento Tokuyama,,,miga2025.txt
+3,2025,session,Organizers,,,,miga2025.txt
+3,2025,talk,Organizing committee,Haoyu Chen (organizer); Guoying Zhao (organizer); Björn W. Schuller (organizer); Ehsan Adeli (organizer),Organizers,,miga2025.txt

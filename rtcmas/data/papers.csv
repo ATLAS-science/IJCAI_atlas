@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,Timing Reliability for Local Schedulers in Multi-Agent Systems,Davide Calvaresi; Giuseppe Albanese; Mauro Marinoni; Fabien Dubosson; Paolo Sernani; Aldo Franco Dragoni; Michael Schumacher,,,rtcmas2018.txt
+1,2018,paper,Time Aware Task Delegation in Agent Interactions for Video-Surveillance,Paolo Sernani; Matteo Biagiola; Nicola Falcionelli; Dagmawi Neway Mekuria; Stefano Cremonini; Aldo Franco Dragoni,,,rtcmas2018.txt
+1,2018,paper,A Task-sets Generator for Supporting the Analysis of Multi-Agent Systems under General Purpose and Real-Time Conditions,Davide Calvaresi; Giuseppe Albanese; Mauro Marinoni; Fabien Dubosson; Michael Schumacher,,,rtcmas2018.txt
+1,2018,paper,An Agent Based WCET Analysis for Top-View Person Re-Identification,Marina Paolanti; Valerio Placidi; Michele Bernardini; Andrea Felicetti; Rocco Pietrini; Emanuele Frontoni,,,rtcmas2018.txt
+1,2018,paper,An Event Calculus Formalization of Timed Automata,Nicola Falcionelli; Paolo Sernani; Dagmawi Neway Mekuria; Aldo Franco Dragoni,,,rtcmas2018.txt
+1,2018,paper,Towards a Real-time Mitigation of High Temperature while Drilling using a Multi-agent System,Yazan Mualla; Amro Najjar; Robin Vanet; Olivier Boissier; Stéphane Galland,,,rtcmas2018.txt
+1,2018,session,Organizers,,,,rtcmas2018.txt
+1,2018,talk,Organizing committee,Davide Calvaresi (organizer); Aldo Franco Dragoni (organizer); Giorgio C. Buttazzo (organizer),Organizers,,rtcmas2018.txt

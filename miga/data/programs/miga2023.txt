@@ -1,0 +1,12 @@
+# MiGA 2023, held with IJCAI 2023
+# source: https://ceur-ws.org/Vol-3522 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Micro-gesture Online Recognition with Graph-convolution and Multiscale Transformers for Long Sequence | Xupeng Guo {Xupeng Guo Dblpdeexjfch}; Wei Peng {Wei Peng Dblpbgxffgayj}; Hexiang Huang {Hexiang Huang Dblpdddxbajb}; Zhaoqiang Xia {Zhaoqiang Xia Dblpbccxcgbe}
+Micro-gesture Classification Based on Ensemble Hypergraph-convolution Transformer | Hexiang Huang {Hexiang Huang Dblpdddxbajb}; Xupeng Guo {Xupeng Guo Dblpdeexjfch}; Wei Peng {Wei Peng Dblpbgxffgayj}; Zhaoqiang Xia {Zhaoqiang Xia Dblpbccxcgbe}
+Behavior-based Feedback Loop for Attentive E-reading (BFLAe): A Real-Time Computer Vision Approach | Yoon Lee {Yoon Lee Dblpfcxfjd}; Gosia Migut {Gosia Migut Dblpbcdxjhad}; Marcus Specht {Marcus Specht Dblpsxmarcusspecht}
+Joint Skeletal and Semantic Embedding Loss for Micro-gesture Classification | Kun Li {Kun Li Dblphfxbefiyi}; Dan Guo {Dan Guo Dblpeexgfhayb}; Guoliang Chen {Guoliang Chen Dblpcihxjihg}; Xinge Peng {Xinge Peng Dblpdfcxfidh}; Meng Wang {Meng Wang Dblpjdxghgfyb}
+Multi-modality Fusion for Emotion Recognition in Videos | Xinge Peng {Xinge Peng Dblpdfcxfidh}; Kun Li {Kun Li Dblphfxbefiyi}; Jiaxiu Li {Jiaxiu Li Dblpdddxagfe}; Guoliang Chen {Guoliang Chen Dblpcihxjihg}; Dan Guo {Dan Guo Dblpeexgfhayb}
+Representation Learning for Topology-adaptive Micro-gesture Recognition and Analysis | Atif Shah {Atif Shah Dblphjxbbdjf}; Haoyu Chen {Haoyu Chen Dblpbegxibhayb}; Guoying Zhao {Guoying Zhao Dblpdfxibe}
+MSTCN-VAE: An Unsupervised Learning Method for Micro-gesture Recognition Based on Skeleton Modality | Wenxuan Yuan {Wenxuan Yuan Dblpdgdxbfdi}; Shanchuan He {Shanchuan He Dblpdgdxbfdj}; Jianwen Dou {Jianwen Dou Dblpdgdxbffd}
+@session Organizers |
+@talk Organizing committee | Guoying Zhao {Guoying Zhao Dblpdfxibe} [organizer]; Björn W. Schuller {Björn W. Schuller Dblpfexejde} [organizer]; Ehsan Adeli {Ehsan Adeli Dblpjdxcjeb} [organizer]; Tingshao Zhu {Tingshao Zhu Dblphgxejah} [organizer]; Haoyu Chen {Haoyu Chen Dblpbegxibhayb} [organizer]

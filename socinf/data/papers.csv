@@ -1,0 +1,26 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,paper,Influence Maximization Based on the Least Influential Spreaders,Didier Augusto Vega-Oliveros; Lilian Berton; Alneu de Andrade Lopes; Francisco Aparecido Rodrigues,,,socinf2015.txt
+1,2015,paper,Influence Maximization in Human-Intervened Social Networks,Qiang You; Weiming Hu; Ou Wu,,,socinf2015.txt
+1,2015,paper,A Novel Metric for Assessing User Influence based on User Behaviour,Antonela Tommasel; Daniela Godoy,,,socinf2015.txt
+1,2015,paper,Influential Analysis in Micro Scholar Social Networks,Li Weigang; Icaro Araújo Dantas; Ahmed Abdelfattah Saleh; Daniel LeZhi Li,,,socinf2015.txt
+1,2015,paper,A Constrained Multi-view Clustering Approach to Influence Role Detection,Chengyao Chen; Dehong Gao; Wenjie Li; Yuexian Hou,,,socinf2015.txt
+1,2015,paper,Collective Learning in Games through Social Networks,Sanne Kosterman; Nina Gierasimczuk,,,socinf2015.txt
+1,2015,session,Organizers,,,,socinf2015.txt
+1,2015,talk,Organizing committee,Marcelo Gabriel Armentano (organizer); Ariel Monteserin (organizer); Jie Tang (organizer); Virginia Yannibelli (organizer),Organizers,,socinf2015.txt
+2,2016,paper,Mining Twitter for an Explanatory Model of Social Influence,Jan Hauffa; Benjamin Koster; Florian Hartl; Valeria Köllhofer; Georg Groh,,,socinf2016.txt
+2,2016,paper,Social Influence Analysis based on Facial Emotions,Pankaj Mishra; Rafik Hadfi; Takayuki Ito,,,socinf2016.txt
+2,2016,paper,Pinpointing Influence in Pinterest,Panagiotis Liakos; Katia Papakonstantinopoulou; Michael Sioutis; Konstantinos Tsakalozos; Alex Delis,,,socinf2016.txt
+2,2016,paper,HEMI: Hyperedge Majority Influence Maximization,Varun Gangal; Balaraman Ravindran; Ramasuri Narayanam,,,socinf2016.txt
+2,2016,paper,Location Based Services Recommendation with Budget Constraints,Bei Shi; Hao Wei,,,socinf2016.txt
+2,2016,paper,Cold-Start Solution for Entity Shop Recommender Systems using Online Sales Records,Yichen Yao; Zhongjie Li,,,socinf2016.txt
+2,2016,paper,Cold Start Purchase Prediction with Budgets Constraints,Ke Hu; Xiangyang Li; Chaotian Wu,,,socinf2016.txt
+2,2016,session,Organizers,,,,socinf2016.txt
+2,2016,talk,Organizing committee,Marcelo Gabriel Armentano (organizer); Ariel Monteserin (organizer); Jie Tang (organizer); Virginia Yannibelli (organizer),Organizers,,socinf2016.txt
+3,2017,paper,Influence Maximization with an Unknown Network by Exploiting Community Structure,Bryan Wilder; Nicole Immorlica; Eric Rice; Milind Tambe,,,socinf2017.txt
+3,2017,paper,Explanation Systems for Influence Maximization Algorithms,Amulya Yadav; Aida Rahmattalabi; Ece Kamar; Phebe Vayanos; Milind Tambe; Venil Loyd Noronha,,,socinf2017.txt
+3,2017,paper,Heuristic Algorithms for Influence Maximization in Partially Observable Social Networks,Sebastian Stein; Soheil Eshghi; Setareh Maghsudi; Leandros Tassiulas; Rachel K. E. Bellamy; Nicholas R. Jennings,,,socinf2017.txt
+3,2017,paper,Identifying Influential Users' Professions via the Microblogs They Forward,Yuan Wang; Hangyu Mao; Zhen Xiao,,,socinf2017.txt
+3,2017,paper,A Distributed Approach for the Analysis of Discussions in Twitter,Teresa Alsinet; Josep Argelich; Ramón Béjar; Jordi Planes; Joel Cemeli; Cristian Sanahuja,,,socinf2017.txt
+3,2017,paper,A Preliminary Approach for Modeling the Energy Efficiency for K-Means Clustering Applications in Data Centers,Da Qi Ren; Jianhuan Wen; Zhenya Li,,,socinf2017.txt
+3,2017,session,Organizers,,,,socinf2017.txt
+3,2017,talk,Organizing committee,Marcelo Gabriel Armentano (organizer); Jie Tang (organizer); Virginia Yannibelli (organizer),Organizers,,socinf2017.txt

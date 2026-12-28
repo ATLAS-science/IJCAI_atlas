@@ -1,0 +1,11 @@
+# SocInf 2015, held with IJCAI 2015
+# source: https://ceur-ws.org/Vol-1398 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Influence Maximization Based on the Least Influential Spreaders | Didier Augusto Vega-Oliveros {Didier Augusto Vega-Oliveros Dblpadxifhd}; Lilian Berton {Lilian Berton Dblpeixifhc}; Alneu de Andrade Lopes {Alneu de Andrade Lopes Dblpgaxfjeg}; Francisco Aparecido Rodrigues {Francisco Aparecido Rodrigues Dblpcfxbbbeb}
+Influence Maximization in Human-Intervened Social Networks | Qiang You {Qiang You Dblpbfexffie}; Weiming Hu {Weiming Hu Dblpebxgiceye}; Ou Wu {Ou Wu Dblpgexbcfiyb}
+A Novel Metric for Assessing User Influence based on User Behaviour | Antonela Tommasel {Antonela Tommasel Dblpbgcxeech}; Daniela Godoy {Daniela Godoy Dblpgjxebii}
+Influential Analysis in Micro Scholar Social Networks | Li Weigang {Li Weigang Dblplxweigangli}; Icaro Araújo Dantas {Icaro Araújo Dantas Dblpbghxegea}; Ahmed Abdelfattah Saleh {Ahmed Abdelfattah Saleh Dblpbghxehcd}; Daniel LeZhi Li {Daniel LeZhi Li Dblpbixbacea}
+A Constrained Multi-view Clustering Approach to Influence Role Detection | Chengyao Chen {Chengyao Chen Dblpbehxjbcd}; Dehong Gao {Dehong Gao Dblpfjxjjbb}; Wenjie Li {Wenjie Li Dblpddxdjjjyc}; Yuexian Hou {Yuexian Hou Dblphdxehjh}
+Collective Learning in Games through Social Networks | Sanne Kosterman {Sanne Kosterman Dblpbghxeggi}; Nina Gierasimczuk {Nina Gierasimczuk Dblpchxeigg}
+@session Organizers |
+@talk Organizing committee | Marcelo Gabriel Armentano {Marcelo Gabriel Armentano Dblpiixdab} [organizer]; Ariel Monteserin {Ariel Monteserin Dblpebxhidg} [organizer]; Jie Tang {Jie Tang Dblptxjietang} [organizer]; Virginia Yannibelli {Virginia Yannibelli Dblpfixjdee} [organizer]

@@ -1,0 +1,35 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:agostino-dovier-dblpdxadovier, dblp: "d/ADovier"}
+  - {id: name:alberto-camacho-dblpbiaxjbgi, dblp: "180/9168"}
+  - {id: name:brent-mombourquette-dblpbejxbdbb, dblp: "149/1311"}
+  - {id: name:christian-j-muise-dblphaxbigc, dblp: "70/1862"}
+  - {id: name:eleni-triantafillou-dblpbidxieda, dblp: "183/8430"}
+  - {id: name:enrico-pontelli-dblppxenricopontelli, dblp: "p/EnricoPontelli"}
+  - {id: name:fabio-fassetti-dblpjaxdjhh, dblp: "90/3977"}
+  - {id: name:fabrizio-angiulli-dblpaxfabrizioangiulli, dblp: "a/FabrizioAngiulli"}
+  - {id: name:franz-wotawa-dblpwxfranzwotawa, dblp: "w/FranzWotawa"}
+  - {id: name:ife-adebara-dblpbghxjjci, dblp: "167/9928"}
+  - {id: name:jorge-a-baier-dblpifxfigg, dblp: "85/5866"}
+  - {id: name:leon-illanes-dblpbddxbjbi, dblp: "133/1918"}
+  - {id: name:luigi-palopoli-dblppxluigipalopoli, dblp: "p/LuigiPalopoli"}
+  - {id: name:michael-gelfond-dblpcdxdag, dblp: "23/306"}
+  - {id: name:mohan-sridharan-dblpdcxgbjh, dblp: "32/6197"}
+  - {id: name:neng-fa-zhou-dblpzxnengfazhou, dblp: "z/NengFaZhou"}
+  - {id: name:pamela-calvo-dblpbidxifcd, dblp: "183/8523"}
+  - {id: name:rachel-ben-eliyahu-zohary-dblpbxrachelbeneliyahuzohary, dblp: "b/RachelBenEliyahuZohary"}
+  - {id: name:roman-bartak-dblpaexfdee, dblp: "04/5344"}
+  - {id: name:roxane-koitz-dblpbfgxjggc, dblp: "156/9662"}
+  - {id: name:sheila-a-mcilraith-dblpggxdccb, dblp: "66/3221"}
+  - {id: name:thomas-leo-mccluskey-dblpmxtlmccluskey, dblp: "m/TLMcCluskey"}
+  - {id: name:veronica-dahl-dblpdxvdahl, dblp: "d/VDahl"}

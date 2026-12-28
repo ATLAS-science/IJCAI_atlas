@@ -1,0 +1,12 @@
+# LKM 2024, held with IJCAI 2024
+# source: https://ceur-ws.org/Vol-3818 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Augmenting Patent Summarization using Large Language Model with Knowledge Graph | Shoon Lei Phyu {Shoon Lei Phyu Dblpdjbxaabf}; Murataly Uchkempirov {Murataly Uchkempirov Dblpdjbxachb}; Mayesha Maliha Proma {Mayesha Maliha Proma Dblpdjbxahcj}; Parag Kulkarni {Parag Kulkarni Dblpahxcdge}
+Cognitive Mirage: A Review of Hallucinations in Large Language Models | Hongbin Ye {Hongbin Ye Dblpchexdbdc}; Tong Liu {Tong Liu Dblpdgxfffi}; Aijia Zhang {Aijia Zhang Dblpcefxhibh}; Wei Hua {Wei Hua Dblpaexcfbe}; Weiqiang Jia {Weiqiang Jia Dblpbbgxghid}
+InLegalLLaMA: Indian Legal Knowledge Enhanced Large Language Model | Sudipto Ghosh {Sudipto Ghosh Dblpceexgacbyd}; Devanshu Verma {Devanshu Verma Dblpdgexbfcb}; Balaji Ganesan {Balaji Ganesan Dblpcafxadhh}; Purnima Bindal {Purnima Bindal Dblpdhcxdbda}; Vikas Kumar {Vikas Kumar Dblpcbxbfihyd}; Vasudha Bhatnagar {Vasudha Bhatnagar Dblphexhcd}
+Knowledge Base-enhanced Multilingual Relation Extraction with Large Language Models | Tong Chen {Tong Chen Dblpccxbfbcyf}; Procheta Sen {Procheta Sen Dblpbifxgcej}; Zimu Wang {Zimu Wang Dblpdbdxcfhb}; Zhengyong Jiang {Zhengyong Jiang Dblpcffxacch}; Jionglong Su {Jionglong Su Dblpbhfxafif}
+Designing a Language-Model-Based Chatbot that Considers User's Personality Profile and Emotions To Support Caregivers of People With Dementia | Yeganeh Nasiri {Yeganeh Nasiri Dblpdcexbece}; Nancy Fulda {Nancy Fulda Dblpabxefef}
+LLM-Driven Knowledge Enhancement for Securities Index Prediction | Zaiyuan Di {Zaiyuan Di Dblpdhcxbecd}; Jianting Chen {Jianting Chen Dblpbjfxiheh}; Yunxiao Yang {Yunxiao Yang Dblpdajxeecf}; Ling Ding {Ling Ding Dblpbjxfbehyd}; Yang Xiang {Yang Xiang Dblpfaxcbjcyg}
+Leveraging LLM-Constructed Graphs for Effective Goal-Driven Storytelling | Taewoo Yoo {Taewoo Yoo Dblpcaaxghgi}; Yun-Gyung Cheong {Yun-Gyung Cheong Dblphdxfgha}
+@session Organizers |
+@talk Organizing committee | Ningyu Zhang {Ningyu Zhang Dblpbdjxebibyb} [organizer]; Tianxing Wu {Tianxing Wu Dblpbfcxcehdyb} [organizer]; Meng Wang {Meng Wang Dblpjdxghgfyj} [organizer]; Guilin Qi {Guilin Qi Dblphbxfjdf} [organizer]; Haofen Wang {Haofen Wang Dblpgdxedbh} [organizer]; Huajun Chen {Huajun Chen Dblpjexfaij} [organizer]

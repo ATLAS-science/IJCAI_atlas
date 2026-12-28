@@ -1,0 +1,105 @@
+# IJCAI 1973
+# source: https://dblp.org/db/conf/ijcai/ (dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# source: https://www.ijcai.org/proceedings/1973 (the contents page with the sections, read 2026-12-28)
+# GAP: no session chairs.
+@session Theory of Heuristic Search |
+Additive AND/OR Graphs | Alberto Martelli {Alberto Martelli Dblpmxalbertomartelli}; Ugo Montanari {Ugo Montanari Dblpmxugomontanari}
+The Avoidance of (Relative) Catastrophe, Heuristic Competence, Genuine Dynamic Weighting and Computational Issues in Heuristic Problem Solving | Ira Pohl {Ira Pohl Dblpdhxehg}
+Some Theoretical Results Concerning Automated Game-Playing | T. Brian Boffey {T. Brian Boffey Dblpghxdbfg}
+The Bandwidth Heuristic Search | Larry R. Harris {Larry R. Harris Dblpcaxgdif}
+@session Theorem Proving and Logic: 1 |
+The Q* Algorithm - A Search Strategy for a Deductive Question-Answering System | Jack Minker {Jack Minker Dblpmxjackminker}; Daniel H. Fishman {Daniel H. Fishman Dblpfjxfajj}; James R. McSkimin {James R. McSkimin Dblpfixbecg}
+A Semantically Guided Deductive System for Automatic Theorem-Proving | Raymond Reiter {Raymond Reiter Dblprxraymondreiter}
+Deletion-Directed Search in Resolution-Based Proof Procedures | David Gelperin {David Gelperin Dblphaxdcac}
+A Definition-Driven Theorem Prover | George W. Ernst {George W. Ernst Dblpcexdfii}
+A Man-Machine Theorem-Proving System | W. W. Bledsoe {W. W. Bledsoe Dblpwxwwbledsoe}; Peter Bruell {Peter Bruell Dblpicxbbgd}
+@session Applications and Implications of A. I. |
+Analysis of Behavior of Chemical Molecules: Rule Formation on Non-Homogeneous Classes of Objects | Bruce G. Buchanan {Bruce G. Buchanan Dblpbxbgbuchanan}; N. S. Sridharan {N. S. Sridharan Dblpafxefjc}
+Some Necessary Conditions for a Master Chess Program | Hans J. Berliner {Hans J. Berliner Dblpgcxbjcj}
+Artificial Intelligence and Automatic Programming in CAI | Elliot B. Koffman {Elliot B. Koffman Dblpiaxgbeh}; Sumner E. Blount {Sumner E. Blount Dblpebxdbd}
+Search Strategies for the Task of Organic Chemical Synthesis | N. S. Sridharan {N. S. Sridharan Dblpafxefjc}
+Forecasting and Assessing the Impact of Artificial Intelligence on Society | Oscar Firschein {Oscar Firschein Dblpiexdeaf}; Martin A. Fischler {Martin A. Fischler Dblpabxjji}; L. Stephen Coles {L. Stephen Coles Dblpfdxbjfh}; Jay M. Tenenbaum {Jay M. Tenenbaum Dblpibxghd}
+@session Theorem Proving and Logic: 2 |
+Steps Toward Automatic Theory Formation | John Seely Brown {John Seely Brown Dblpbxjsbrown}
+Doing Arithmetic with Diagrams | Alan Bundy {Alan Bundy Dblpbxalanbundy}
+A Mechanization of Type Theory | Gérard P. Huet {Gérard P. Huet Dblphxgphuet}
+On the Mechanization of Abductive Logic | Harry E. Pople {Harry E. Pople Dblpfbxcjfb}
+A Hole in Goal Trees: Some Guidance from Resolution Theory | Donald W. Loveland {Donald W. Loveland Dblpcdxbhgh}; Mark E. Stickel {Mark E. Stickel Dblpeexdehc}
+Discovering Classification Rules Using variable-Valued Logic System VL1 | Ryszard S. Michalski {Ryszard S. Michalski Dblphcxghba}
+@session Natural Language: Speech |
+A Procedure for Adaptive Control of the Interaction Between Acoustic Classification and Linguistic Decoding in Automatic Recognition of Continuous Speech | Charles C. Tappert {Charles C. Tappert Dblpaixdajg}; N. R. Dixon {N. R. Dixon Dblpejxegac}
+The Hearsay Speech Understanding System: An Example of the Recognition Process | Dabbala Rajagopal Reddy {Raj Reddy Dblprxrajreddy}; Lee D. Erman {Lee D. Erman Dblpggxbgij}; R. D. Fenneli {R. D. Fenneli Dblpgbxgcha}; Richard B. Neely {Richard B. Neely Dblpafxeaff}
+System Organizations for Speech Understanding: Implications of Network and Multiprocessor Computer Architecture for AI | Lee D. Erman {Lee D. Erman Dblpggxbgij}; R. D. Fenneli {R. D. Fenneli Dblpgbxgcha}; Victor R. Lesser {Victor R. Lesser Dblplxvrlesser}; Dabbala Rajagopal Reddy {Raj Reddy Dblprxrajreddy}
+Mechanical Inference Problems in Continuous Speech Understanding | William A. Woods {William A. Woods Dblpbjxbaei}; John Makhoul {John Makhoul Dblpcgxfbid}
+Speech Understanding Through Syntactic and Semantic Analysis | Donald E. Walker {Donald E. Walker Dblpccxgaeg}
+A Parser for a Speech Understanding System | William H. Paxton {William H. Paxton Dblpecxfeab}; Ann E. Robinson {Ann E. Robinson Dblpdaxeai}
+@session Formalisms for A.I. |
+D-SCRlPT: A Computational Theory of Descriptions | Robert C. Moore {Robert C. Moore Dblpdbxjhj}
+Conversion of Predicate-Calculus Axioms, Viewed as Non-Deterministic Programs, to Corresponding Deterministic Programs | Erik Sandewall {Erik Sandewall Dblpsxeriksandewall}
+A Universal Modular ACTOR Formalism for Artificial Intelligence | Carl Hewitt {Carl Hewitt Dblphxcarlhewitt}; Peter Boehler Bishop {Peter Boehler Bishop Dblpbjixdffe}; Richard Steiger {Richard Steiger Dblpfcxbdcb}
+A Model for Control Structures for Artificial Intelligence Programming Languages | Daniel G. Bobrow {Daniel G. Bobrow Dblpbxdgbobrow}
+@session Natural Language: Systems |
+MARGIE: Memory Analysis Response Generation, and Inference on English | Roger C. Schank {Roger C. Schank Dblphexgaef}; Neil M. Goldman {Neil M. Goldman Dblpegxfg}; Charles J. Rieger III {Charles J. Rieger III Dblpajxbahc}; Christopher Riesbeck {Christopher Riesbeck Dblpagxegib}
+Language Processing Via Canonical Verbs and Semantic Models | Gary G. Hendrix {Gary G. Hendrix Dblphjxfjbd}; Craig W. Thompson {Craig W. Thompson Dblpaaxedeh}; Jonathan Slocum {Jonathan Slocum Dblpacxfbdh}
+Understanding Without Proofs | Yorick Wilks {Yorick Wilks Dblpwxyorickwilks}
+Idiolectic Language-Analysis for Understanding Doctor-Patient Dialogues | Horace J. Enea {Horace J. Enea Dblpbaxgage}; Kenneth Mark Colby {Kenneth Mark Colby Dblpjhxcdih}
+Mechanism of Deduction in a Question-Answering System with Natural Language Input | Makoto Nagao {Makoto Nagao Dblpefxcbhc}; Jun'ichi Tsujii {Jun'ichi Tsujii Dblptxjunichitsujii}
+@session Robot Implementations |
+Design of a Computer Controlled Manipulator for Robot Research | Boris M. Dobrotin {Boris M. Dobrotin Dblpfaxbch}; Victor Scheinman {Victor Scheinman Dblpejxcebe}
+A Versatile Computer-Controlled Assembly System | A. Patricia Ambler {A. Patricia Ambler Dblphexdag}; Harry G. Barrow {Harry G. Barrow Dblpgaxbgij}; Christopher M. Brown {Christopher M. Brown Dblpjfxbfeb}; Rod M. Burstall {Rod M. Burstall Dblphaxghgb}; Robin J. Popplestone {Robin J. Popplestone Dblpbgxgcjf}
+Planning Considerations for a Roving Robot with Arm | Richard A. Lewis {Richard A. Lewis Dblphixbeeb}; Antal K. Bejczy {Antal K. Bejczy Dblpbfxcaaf}
+Control Algorithm of the Walker Climbing Over Obstacles | D. E. Okhotsimsky {D. E. Okhotsimsky Dblpefxhfd}; Alexander K. Platonov {Alexander K. Platonov Dblpbeexifih}
+Design of a Low Cost, General Purpose Robot | Michael H. Smith {Michael H. Smith Dblpgexddfc}; L. Stephen Coles {L. Stephen Coles Dblpfdxbjfh}
+@session Natural Language: Semantics and Parsing |
+Jack and Janet in Search of a Theory of Knowledge | Eugene Charniak {Eugene Charniak Dblpcxecharniak}
+Natural Semantics in Artificial Intelligence | James R. Carbonell {James R. Carbonell Dblpbjxgeih}; Allan M. Collins {Allan M. Collins Dblpfgxgdjc}
+Some Frills for the Modal Tic-Tac-Toe of Davies and Isard: Semantics of Predicate Complement Constructions | Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}; Ralph M. Weischedel {Ralph M. Weischedel Dblpbfxehbe}
+Semantic Modeling for Deductive Question-Answering | Kenneth Biss {Kenneth Biss Dblpgaxfhca}; Robert T. Chien {Robert T. Chien Dblpggxfhbf}; Fred A. Stahl {Fred A. Stahl Dblphdxbehj}; Steven J. Weissman {Steven J. Weissman Dblpdfxgfff}
+Case Structure Systems | Bertram C. Bruce {Bertram C. Bruce Dblpjgxffcg}
+A Linguistics Oriented Programming Language | Vaughan R. Pratt {Vaughan R. Pratt Dblppxvrpratt}
+@session Robot Problem Solving |
+Proving the Impossible is Impossible is Possible: Disproofs Based on Hereditary Partitions | Laurent Siklóssy {Laurent Siklóssy Dblpjbxgdea}; John W. Roach {John W. Roach Dblpeixehbg}
+Robot Planning System Based on Problem Solvers | Tadashi Nagata {Tadashi Nagata Dblpibxcjii}; Masato Yamazaki {Masato Yamazaki Dblpifxgf}; Michiharu Tsukamoto {Michiharu Tsukamoto Dblpbgxchgf}
+DECIDER-l: A System that Chooses Among Different Types of Acts | Leonard Uhr {Leonard Uhr Dblpjaxfcia}
+Robot Decisions Based on Maximizing Utility | Walter Jacobs {Walter Jacobs Dblpgdxeeff}; Maxine Kiefer {Maxine Kiefer Dblpcgxfbdf}
+Planning in a Hierarchy of Abstraction Spaces | Earl D. Sacerdoti {Earl D. Sacerdoti Dblpbjxbehe}
+An Efficient Robot Planner which Generates Its Own Procedures | Laurent Siklóssy {Laurent Siklóssy Dblpjbxgdea}; J. Dreussi {J. Dreussi Dblpfaxdfab}
+@session Psychology and A.I. |
+PAS-II: An Interactive Task-Free Version of an Automatic Protocol Analysis System | Donald A. Waterman {Donald A. Waterman Dblpcjxgeii}; Allen Newell {Allen Newell Dblpabxejeg}
+Outlines of a Computer Model of Motivation | George R. Kiss {George R. Kiss Dblpfdxfgaa}
+Active Semantic Networks as a Model of Human Memory | David E. Rumelhart {David E. Rumelhart Dblpgdxceia}; Donald A. Norman {Donald A. Norman Dblpfaxhie}
+Toward a Model of Human Game Playing | Marc Eisenstadt {Marc Eisenstadt Dblpgdxcegh}; Yaakov Kareev {Yaakov Kareev Dblpacxgdjc}
+A Model of the Common-Sense Theory of Intention and Personal Causation | Charles F. Schmidt {Charles F. Schmidt Dblpbdxehgc}; John D'Addamio {John D'Addamio Dblpiaxeag}
+The Symbolic Nature of Visual Imagery | Thomas P. Moran {Thomas P. Moran Dblpdaxddhh}
+@session Automatic Programming |
+A System which Automatically Improves Programs | John Darlington {John Darlington Dblphbxfccb}; Rod M. Burstall {Rod M. Burstall Dblphaxghgb}
+Proving Theorems about LISP Functions | Robert S. Boyer {Robert S. Boyer Dblpbxrobertsboyer}; J Strother Moore {J Strother Moore Dblpmxjstrothermoore}
+A Gobal View of Automatic Programming | Robert Balzer {Robert Balzer Dblpjjxeae}
+A Heuristic Approach to Program Verification | Shmuel Katz {Shmuel Katz Dblpkxshmuelkatz}; Zohar Manna {Zohar Manna Dblpmxzoharmanna}
+Iterated Limiting Recursion and the Program Minimization Problem | Lenhart K. Schubert {Lenhart K. Schubert Dblpsxlenhartkschubert}
+Heuristic Methods for Mechanically Deriving Inductive Assertions | Ben Wegbreit {Ben Wegbreit Dblpdbxffca}
+Automatic Program Synthesis in Second-Order Logic | Jared L. Darlington {Jared L. Darlington Dblpddxbhdf}
+@session Computer Vision |
+Finding Picture Edges through Collinearity of Feature Points | Frank O'Gorman {Frank O'Gorman Dblpcfxcebd}; M. B. Clowes {M. B. Clowes Dblpbbxfebc}
+Interpreting Pictures of Polyhedral Scenes | Alan K. Mackworth {Alan K. Mackworth Dblpmxalankmackworth}
+Detection of Homogeneous Regions by Structural Analysis | Fumiaki Tomita {Fumiaki Tomita Dblpcfxdfbe}; Masahiko Yachida {Masahiko Yachida Dblpcdxfddc}; Saburo Tsuji {Saburo Tsuji Dblpffxgbgc}
+Computer Description of Textured Surfaces | Ruzena Bajcsy {Ruzena Bajcsy Dblpbxruzenabajcsy}
+A Semantics-Based Decision Theory Region Analyser | Yoram Yakimovsky {Yoram Yakimovsky Dblpccxggej}; Jerome A. Feldman {Jerome A. Feldman Dblpfxjeromeafeldman}
+@session General Problem Solving |
+POPS: An Application of Heuristic Search Methods to the Processing of a Nondeterministic Programming Language | Gregory Dean Gibbons {Gregory Dean Gibbons Dblpadxbdae}
+CASAP: A Testbed for Program Flexibility | Robert Balzer {Robert Balzer Dblpjjxeae}
+A Number Theory Approach to Problem Representation and Solution | Stewart N. T. Shen {Stewart N. T. Shen Dblpjexgidb}; Edward R. Jones {Edward R. Jones Dblpjjxjcc}
+On a Local Approach to Representation in Problem Solving | Vadim L. Stefanuk {Vadim L. Stefanuk Dblpcgxgjh}
+The Architecture of Coherent Information System: A General Problem Solving System | Chitoor V. Srinivasan {Chitoor V. Srinivasan Dblpedxeihg}
+@session Perception for Robots |
+Computer Description of Curved Objects | Gerald J. Agin {Gerald J. Agin Dblpddxji}; Thomas O. Binford {Thomas O. Binford Dblpehxcajf}
+Structured Descriptions of Complex Objects | Ramakant Nevatia {Ramakant Nevatia Dblpnxramakantnevatia}; Thomas O. Binford {Thomas O. Binford Dblpehxcajf}
+On Calibrating Computer Controlled Cameras for Perceiving 3-D Scenes | Irwin Sobel {Irwin Sobel Dblpjaxcjgj}
+Thoughts About a Visually Guided Grasp Reflex | Richard L. Didday {Richard L. Didday Dblpdgxgihf}
+Pattern Classification of the Grasped Object by the Artificial Hand | Gen-ichiro Kinoshita {Gen-ichiro Kinoshita Dblpabxbgje}; Shuhei Aida {Shuhei Aida Dblpgjxfib}; Masahiro Mori {Masahiro Mori Dblphixfafi}
+@session Hardware and Software for A.I. |
+The LISP7O Pattern Matching System | Lawrence G. Tesler {Lawrence G. Tesler Dblpcexfdf}; Horace J. Enea {Horace J. Enea Dblpbaxgage}; David Canfield Smith {David Canfield Smith Dblpfcxcicg}
+Backtracking in MLISP2: an efficient backtracking method for LISP | David Canfield Smith {David Canfield Smith Dblpfcxcicg}; Horace J. Enea {Horace J. Enea Dblpbaxgage}
+CLISP - Conversational LISP | Warren Teitelman {Warren Teitelman Dblpadxefif}
+l.Pak: A SNOBOL-Based Programming Language for Artificial Intelligence Applications | John Mylopoulos {John Mylopoulos Dblpmxjohnmylopoulos}; Norman I. Badler {Norman I. Badler Dblpbxnibadler}; L. Melli {L. Melli Dblpbexggbe}; Nick Roussopoulos {Nick Roussopoulos Dblprxnickroussopoulos}
+A LISP Machine with Very Compact Programs | L. Peter Deutsch {L. Peter Deutsch Dblpdxlpeterdeutsch}

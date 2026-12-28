@@ -1,0 +1,15 @@
+# KnowProS 2016, held with IJCAI 2016
+# source: https://ceur-ws.org/Vol-1648 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Grammar Induction as Automated Transformation between Constraint Solving Models of Language | Ife Adebara {Ife Adebara Dblpbghxjjci}; Verónica Dahl {Verónica Dahl Dblpdxvdahl}
+Multiple-Origin-Multiple-Destination Path Finding with Minimal Arc Usage: Complexity and Models | Roman Barták {Roman Barták Dblpaexfdee}; Neng-Fa Zhou {Neng-Fa Zhou Dblpzxnengfazhou}; Agostino Dovier {Agostino Dovier Dblpdxadovier}
+Decomposing Minimal Models | Rachel Ben-Eliyahu-Zohary {Rachel Ben-Eliyahu-Zohary Dblpbxrachelbeneliyahuzohary}; Fabrizio Angiulli {Fabrizio Angiulli Dblpaxfabrizioangiulli}; Fabio Fassetti {Fabio Fassetti Dblpjaxdjhh}; Luigi Palopoli {Luigi Palopoli Dblppxluigipalopoli}
+Assumption-Based Planning with Sensing via Contingent Planning | Pamela Calvo {Pamela Calvo Dblpbidxifcd}; Jorge A. Baier {Jorge A. Baier Dblpifxfigg}
+Strong-Cyclic Planning when Fairness is Not a Valid Assumption | Alberto Camacho {Alberto Camacho Dblpbiaxjbgi}; Sheila A. McIlraith {Sheila A. McIlraith Dblpggxdccb}
+Non-Deterministic Planning with Temporally Extended Goals: Completing the Story for Finite and Infinite LTL (Amended Version) | Alberto Camacho {Alberto Camacho Dblpbiaxjbgi}; Eleni Triantafillou {Eleni Triantafillou Dblpbidxieda}; Christian J. Muise {Christian J. Muise Dblphaxbigc}; Jorge A. Baier {Jorge A. Baier Dblpifxfigg}; Sheila A. McIlraith {Sheila A. McIlraith Dblpggxdccb}
+Numeric Planning via Search Space Abstraction | Leon Illanes {Leon Illanes Dblpbddxbjbi}; Sheila A. McIlraith {Sheila A. McIlraith Dblpggxdccb}
+On Structural Properties to Improve FMEA-Based Abductive Diagnosis | Roxane Koitz {Roxane Koitz Dblpbfgxjggc}; Franz Wotawa {Franz Wotawa Dblpwxfranzwotawa}
+Belief State Estimation for Planning via Approximate Logical Filtering and Smoothing | Brent Mombourquette {Brent Mombourquette Dblpbejxbdbb}; Christian J. Muise {Christian J. Muise Dblphaxbigc}; Sheila A. McIlraith {Sheila A. McIlraith Dblpggxdccb}
+Using Knowledge Representation and Reasoning Tools in the Design of Robots | Mohan Sridharan {Mohan Sridharan Dblpdcxgbjh}; Michael Gelfond {Michael Gelfond Dblpcdxdag}
+@session Organizers |
+@talk Organizing committee | Roman Barták {Roman Barták Dblpaexfdee} [organizer]; Thomas Leo McCluskey {Thomas Leo McCluskey Dblpmxtlmccluskey} [organizer]; Enrico Pontelli {Enrico Pontelli Dblppxenricopontelli} [organizer]

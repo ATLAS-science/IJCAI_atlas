@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,track,programme
+1,2003,paper,On Ontology-based Querying,Troels Andreasen; Henrik Bulskov; Rasmus Knappe,,,ods032003.txt
+1,2003,paper,Context Matching for Electronic Marketplaces - A Case Study,Matteo Bonifacio; Antonia Donà; Alessandra Molani; Luciano Serafini,,,ods032003.txt
+1,2003,paper,"Statistics Gathering for Learning from Distributed, Heterogeneous and Autonomous Data Sources",Doina Caragea; Jaime Reinoso; Adrian Silvescu; Vasant G. Honavar,,,ods032003.txt
+1,2003,paper,An Ontology for Context-Aware Pervasive Computing Environments,Harry Chen; Tim Finin; Anupam Joshi,,,ods032003.txt
+1,2003,paper,An Environment for Development of Semantic Web Services,Óscar Corcho; Mariano Fernández-López; Asunción Gómez-Pérez; Manuel Lama,,,ods032003.txt
+1,2003,paper,OntoVote: A Scalable Distributed Votes Collecting Mechanism for Ontology Drift of P2P Platforms,Yanfeng Ge; Yong Yu; Xing Zhu; Shen Huang; Min Xu,,,ods032003.txt
+1,2003,paper,Semantic Matching,Fausto Giunchiglia; Pavel Shvaiko,,,ods032003.txt
+1,2003,paper,A Component-Based Framework for Ontology Evolution,Michel C. A. Klein; Natalya Fridman Noy,,,ods032003.txt
+1,2003,paper,Human Centred Ontology Management with HCONE,Konstantinos Kotis; George A. Vouros,,,ods032003.txt
+1,2003,paper,Engaging Prolog with RDF,Borys Omelayenko,,,ods032003.txt
+1,2003,paper,The Sigma Ontology Development Environment,Adam Pease,,,ods032003.txt
+1,2003,paper,A Target-Centric Ontology for Intrusion Detection,John Pinkston; Jeffrey Undercoffer; Anupam Joshi; Tim Finin,,,ods032003.txt
+1,2003,paper,Ontologies in a Pervasive Computing Environment,Anand Ranganathan; Robert E. McGrath; Roy H. Campbell; M. Dennis Mickunas,,,ods032003.txt
+1,2003,paper,Engineering a Complex Ontology with Time,Jorge Santos; Steffen Staab,,,ods032003.txt
+1,2003,paper,"Ontologies for Learning Agents: Problems, Solutions and Directions",Bogdan Stanescu; Cristina Boicu; Gabriel Balan; Marcel Barbulescu; Mihai Boicu; Gheorghe Tecuci,,,ods032003.txt
+1,2003,paper,Compiling Complex Terminologies for Query Processing,Heiner Stuckenschmidt,,,ods032003.txt
+1,2003,paper,Ontologies for World Modeling in Autonomous Vehicles,Michael Uschold; Ron Provine; Scott Smith; Craig Schlenoff; Stephen B. Balakirsky,,,ods032003.txt
+1,2003,session,Organizers,,,,ods032003.txt
+1,2003,talk,Organizing committee,Fausto Giunchiglia (organizer); Asunción Gómez-Pérez (organizer); Adam Pease (organizer); Heiner Stuckenschmidt (organizer); York Sure (organizer); Steven Willmott (organizer),Organizers,,ods032003.txt

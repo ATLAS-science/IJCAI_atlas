@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:akira-tsumaya-dblpafxgehg, dblp: "05/6476"}
+  - {id: name:andre-valente-dblphcxbajj, dblp: "72/1099"}
+  - {id: name:annette-ten-teije-dblpjgxdbde, dblp: "96/3134"}
+  - {id: name:asuncion-gomez-perez-dblpidxfdbc, dblp: "83/5312"}
+  - {id: name:atsuyuki-suzuki-dblpbdxdace, dblp: "13/3024"}
+  - {id: name:b-chandrasekaran-dblpcxbchandrasekaran, dblp: "c/BChandrasekaran"}
+  - {id: name:david-robertson-dblprxdsrobertson, dblp: "r/DSRobertson"}
+  - {id: name:frank-van-harmelen-dblphxfrankvanharmelen, dblp: "h/FrankvanHarmelen"}
+  - {id: name:gilles-kassel-dblphdxgifa, dblp: "73/6850"}
+  - {id: name:helena-sofia-pinto-dblppxhelenasofiapinto, dblp: "p/HelenaSofiaPinto"}
+  - {id: name:hermann-kaindl-dblpkxhermannkaindl, dblp: "k/HermannKaindl"}
+  - {id: name:hideaki-takeda-dblpchxeadeyb, dblp: "27/4034-1"}
+  - {id: name:joao-p-martins-dblpiexfijc, dblp: "84/5892"}
+  - {id: name:mariano-fernandez-lopez-dblpcfxgidb, dblp: "25/6831"}
+  - {id: name:michael-uschold-dblpijxgibh, dblp: "89/6817"}
+  - {id: name:nicola-guarino-dblpgfxghhi, dblp: "65/6778"}
+  - {id: name:noriaki-izumi-dblpeaxecca, dblp: "40/4220"}
+  - {id: name:pepijn-r-s-visser-dblpbfxgbii, dblp: "15/6188"}
+  - {id: name:robert-jasper-dblphhxcjif, dblp: "77/2985"}
+  - {id: name:takahira-yamaguchi-dblpdfxcadf, dblp: "35/2035"}
+  - {id: name:tetsuo-tomiyama-dblpcgxgada, dblp: "26/6030"}
+  - {id: name:v-richard-benjamins-dblpbcxggbc, dblp: "12/6612"}
+  - {id: name:valentina-a-m-tamma-dblpegxehdf, dblp: "46/4735"}
+  - {id: name:william-r-swartout-dblpjhxdiic, dblp: "97/3882"}
+  - {id: name:yannis-kalfoglou-dblpdexgeah, dblp: "34/6407"}
+  - {id: name:yolanda-gil-dblpiixcgig, dblp: "88/2686"}

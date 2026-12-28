@@ -1,0 +1,19 @@
+# TAFA 2017, held with IJCAI 2017
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+An Investigation of Argumentation Framework Characteristics | Josh Murphy {Josh Murphy Dblpbhdxihgb}; Isabel Sassoon {Isabel Sassoon Dblpbfbxdiec}; Michael Luck {Michael Luck Dblpajxggeb}; Elizabeth Black {Elizabeth Black Dblpcbxgbdh}
+Hypersequent-Based Argumentation: An Instantiation in the Relevance Logic RM | Annemarie Borg {Annemarie Borg Dblpbghxicei}; Ofer Arieli {Ofer Arieli Dblpggxecga}; Christian Straßer {Christian Straßer Dblpdcxjebe}
+On the Interaction Between Logic and Preference in Structured Argumentation | Anthony P. Young {Anthony P. Young Dblpbgexfgib}; Sanjay Modgil {Sanjay Modgil Dblpaixbgij}; Odinaldo Rodrigues {Odinaldo Rodrigues Dblphhxfbdc}
+ASPIC-END: Structured Argumentation with Explanations and Natural Deduction | Jérémie Dauphin {Jérémie Dauphin Dblpbffxiaea}; Marcos Cramer {Marcos Cramer Dblpfaxiddg}
+On the Links Between Argumentation-Based Reasoning and Nonmonotonic Reasoning | Zimi Li {Zimi Li Dblpbdbxfccb}; Nir Oren {Nir Oren Dblpjdxcjdd}; Simon Parsons {Simon Parsons Dblpgfxbebg}
+Extended Explanatory Argumentation Frameworks | Jérémie Dauphin {Jérémie Dauphin Dblpbffxiaea}; Marcos Cramer {Marcos Cramer Dblpfaxiddg}
+Probabilities on Extensions in Abstract Argumentation | Matthias Thimm {Matthias Thimm Dblpahxbdbh}; Pietro Baroni {Pietro Baroni Dblpccxdicg}; Massimiliano Giacomin {Massimiliano Giacomin Dblphhxbbcb}; Paolo Vicig {Paolo Vicig Dblpgbxegef}
+A Forward Propagation Algorithm for the Computation of the Semantics of Argumentation Frameworks | Odinaldo Rodrigues {Odinaldo Rodrigues Dblphhxfbdc}
+The Formal Argumentation Libraries of Tweety | Matthias Thimm {Matthias Thimm Dblpahxbdbh}
+Heureka: A General Heuristic Backtracking Solver for Abstract Argumentation | Nils Geilen {Nils Geilen Dblpcbfxgeac}; Matthias Thimm {Matthias Thimm Dblpahxbdbh}
+EqArgSolver - System Description | Odinaldo Rodrigues {Odinaldo Rodrigues Dblphhxfbdc}
+Team Persuasion | David Kohan Marzagão {David Kohan Marzagão Dblpbjjxgigd}; Josh Murphy {Josh Murphy Dblpbhdxihgb}; Anthony P. Young {Anthony P. Young Dblpbgexfgib}; Marcelo Matheus Gauy {Marcelo Matheus Gauy Dblpbjixaebg}; Michael Luck {Michael Luck Dblpajxggeb}; Peter McBurney {Peter McBurney Dblpmxpetermcburney}; Elizabeth Black {Elizabeth Black Dblpcbxgbdh}
+Towards a General Framework for Dialogues That Accommodate Reasoning About Preferences | Sanjay Modgil {Sanjay Modgil Dblpaixbgij}
+Enumerating Preferred Extensions: A Case Study of Human Reasoning | Alice Toniolo {Alice Toniolo Dblpadxbaega}; Timothy J. Norman {Timothy J. Norman Dblpcdxbabi}; Nir Oren {Nir Oren Dblpjdxcjdd}
+A Dynamic Model of Trust in Dialogues | Gideon Ogunniye {Gideon Ogunniye Dblpcbfxgfdj}; Alice Toniolo {Alice Toniolo Dblpadxbaega}; Nir Oren {Nir Oren Dblpjdxcjdd}
+@session Organizers |
+@talk Organizing committee | Elizabeth Black {Elizabeth Black Dblpcbxgbdh} [organizer]; Sanjay Modgil {Sanjay Modgil Dblpaixbgij} [organizer]; Nir Oren {Nir Oren Dblpjdxcjdd} [organizer]

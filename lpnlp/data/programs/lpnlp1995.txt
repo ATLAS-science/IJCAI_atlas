@@ -1,0 +1,37 @@
+# Learning for NLP 1995, held with IJCAI 1995
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Learning approaches for natural language processing | Stefan Wermter {Stefan Wermter Dblpadxdjbe}; Ellen Riloff {Ellen Riloff Dblprxeriloff}; Gabriele Scheler {Gabriele Scheler Dblpfjxdjcd}
+Separating learning and representation | Noel E. Sharkey {Noel E. Sharkey Dblphbxbche}; Amanda J. C. Sharkey {Amanda J. C. Sharkey Dblpiaxbdie}
+Natural language grammatical inference: a comparison of recurrent neural networks and machine learning methods | Steve Lawrence {Steve Lawrence Dblpjgxgged}; Sandiway Fong {Sandiway Fong Dblpdfxbeei}; C. Lee Giles {C. Lee Giles Dblpgxcleegiles}
+Extracting rules for grammar recognition from Cascade-2 networks | Ross Hayward {Ross Hayward Dblphdxgidf}; Alan B. Tickle {Alan B. Tickle Dblpjexec}; Joachim Diederich {Joachim Diederich Dblpcbxfibh}
+Generating English plural determiners from semantic representations: a neural network learning approach | Gabriele Scheler {Gabriele Scheler Dblpfjxdjcd}
+Knowledge acquisition in concept and document spaces by using self-organizing neural networks | Werner Winiwarter {Werner Winiwarter Dblpwxwernerwiniwarter}; Erich Schweighofer {Erich Schweighofer Dblpggxhc}; Dieter Merkl {Dieter Merkl Dblpmxdietermerkl}
+Using hybrid connectionist learning for speech/language analysis | Volker Weber {Volker Weber Dblpgaxdjcd}; Stefan Wermter {Stefan Wermter Dblpadxdjbe}
+SKOPE: A connectionist/symbolic architecture of spoken Korean processing | Gary Geunbae Lee {Gary Geunbae Lee Dblplxgglee}; Jong-Hyeok Lee {Jong-Hyeok Lee Dblpefxid}
+Integrating different learning approaches into a multilingual spoken language translation system | Petra Geutner {Petra Geutner Dblpcdxgcgf}; Bernhard Suhm {Bernhard Suhm Dblpcjxdhgd}; Finn Dag Buø {Finn Dag Buø Dblpadxcbfj}; Thomas Kemp {Thomas Kemp Dblphcxfada}; Laura Mayfield {Laura Mayfield Dblphixbgfb}; Arthur E. McNair {Arthur E. McNair Dblpcdxhai}; Ivica Rogina {Ivica Rogina Dblpgcxgfia}; Tanja Schultz {Tanja Schultz Dblpsxtanjaschultz}; Tilo Sloboda {Tilo Sloboda Dblpfexedh}; Wayne H. Ward {Wayne H. Ward Dblpjgxbjef}; Monika Woszczyna {Monika Woszczyna Dblpaaxgbgc}; Alex Waibel {Alex Waibel Dblpaixcefg}
+Learning language using genetic algorithms | Tony C. Smith {Tony C. Smith Dblpefxbdcj}; Ian H. Witten {Ian H. Witten Dblpwxianhwitten}
+A statistical syntactic disambiguation program and what it learns | Murat Ersan {Murat Ersan Dblpfhxchbj}; Eugene Charniak {Eugene Charniak Dblpcxecharniak}
+Training stochastic grammars on semantical categories | Wide R. Hogenhout {Wide R. Hogenhout Dblpjjxgibg}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
+Learning restricted probabilistic link grammars | Eva Wai-man Fong {Eva Wai-man Fong Dblpejxdhcf}; Dekai Wu {Dekai Wu Dblpgixdeif}
+Learning PP attachment from corpus statistics | Alexander Franz {Alexander Franz Dblpiexedji}
+A minimum description length approach to grammar inference | Peter Grünwald {Peter Grünwald Dblpgxpgrunwald}
+Automatic classification of dialog acts with semantic classification trees and polygrams | Marion Mast {Marion Mast Dblpbdxeiie}; Heinrich Niemann {Heinrich Niemann Dblpnxheinrichniemann}; Elmar Nöth {Elmar Nöth Dblpdaxbcii}; Ernst Günter Schukat-Talamazzini {Ernst Günter Schukat-Talamazzini Dblpsxegschukatt}
+Sample selection in natural language learning | Sean P. Engelson {Sean P. Engelson Dblpaxshlomoargamon}; Ido Dagan {Ido Dagan Dblpjfxcie}
+Learning information extraction patterns from examples | Scott B. Huffman {Scott B. Huffman Dblpaixcghi}
+Implications of an automatic lexical acquisition system | Peter M. Hastings {Peter M. Hastings Dblpiexfgcc}
+Using learned extraction patterns for text classification | Ellen Riloff {Ellen Riloff Dblprxeriloff}
+Issues in inductive learning of domain-specific text extraction rules | Stephen Soderland {Stephen Soderland Dblpjfxdeja}; David Fisher {David Fisher Dblpjfxbdgb}; Jonathan Aseltine {Jonathan Aseltine Dblpccxjda}; Wendy G. Lehnert {Wendy G. Lehnert Dblplxwendyglehnert}
+Applying machine learning to anaphora resolution | Chinatsu Aone {Chinatsu Aone Dblphgxfjff}; Scott W. Bennett {Scott W. Bennett Dblphexbieh}
+Embedded machine learning systems for natural language processing: a general framework | Claire Cardie {Claire Cardie Dblpcxclairecardie}
+Acquiring and updating hierarchical knowledge for machine translation based on a clustering technique | Takefumi Yamazaki {Takefumi Yamazaki Dblpcfxfgf}; Michael J. Pazzani {Michael J. Pazzani Dblppxmjpazzani}; Christopher J. Merz {Christopher J. Merz Dblpaaxedii}
+Applying an existing machine learning algorithm to text categorization | Isabelle Moulinier {Isabelle Moulinier Dblpgcxgjcf}; Jean-Gabriel Ganascia {Jean-Gabriel Ganascia Dblpgxjgganascia}
+Comparative results on using inductive logic programming for corpus-based parser construction | John M. Zelle {John M. Zelle Dblpafxgacb}; Raymond J. Mooney {Raymond J. Mooney Dblpmxraymondjmooney}
+Learning the past tense of English verbs using inductive logic programming | Raymond J. Mooney {Raymond J. Mooney Dblpmxraymondjmooney}; Mary Elaine Califf {Mary Elaine Califf Dblpdhxgbib}
+A dynamic approach to paradigm-driven analogy | Stefano Federici {Stefano Federici Dblpgexgfjg}; Vito Pirrelli {Vito Pirrelli Dblpccxjcj}; François Yvon {François Yvon Dblpafxchab}
+Can punctuation help learning? | Miles Osborne {Miles Osborne Dblpjaxcfje}
+Using parsed corpora for circumventing parsing | Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}; Srinivas Bangalore {Srinivas Bangalore Dblpjexdfga}
+A symbolic and surgical acquisition of terms through variation | Christian Jacquemin {Christian Jacquemin Dblphdxdgii}
+A revision learner to acquire verb selection rules from human-made rules and examples | Shigeo Kaneda {Shigeo Kaneda Dblphcxccfa}; Hussein Almuallim {Hussein Almuallim Dblpgjxdaec}; Yasuhiro Akiba {Yasuhiro Akiba Dblpbgxebf}; Megumi Ishii {Megumi Ishii Dblpejxhacd}; Tsukasa Kawaoka {Tsukasa Kawaoka Dblpbixdfi}
+Learning from texts - a terminological metareasoning perspective | Udo Hahn {Udo Hahn Dblphxudohahn}; Manfred Klenner {Manfred Klenner Dblphhxbfbf}; Klemens Schnattinger {Klemens Schnattinger Dblpsxklemensschnattinger}
+@session Organizers |
+@talk Organizing committee | Stefan Wermter {Stefan Wermter Dblpadxdjbe} [organizer]; Ellen Riloff {Ellen Riloff Dblprxeriloff} [organizer]; Gabriele Scheler {Gabriele Scheler Dblpfjxdjcd} [organizer]

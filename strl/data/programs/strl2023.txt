@@ -1,0 +1,14 @@
+# STRL 2023, held with IJCAI 2023
+# source: https://ceur-ws.org/Vol-3475 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Listening Style-Aware Dyadic Facial Motion Generation | Gourav Datta {Gourav Datta Dblpcfaxjgah}; Boshi Huang {Boshi Huang Dblpdffxgfdb}; Nitesh Sekhar {Nitesh Sekhar Dblpddfxbiif}; Vivek Yadav {Vivek Yadav Dblpfgxchhe}; Shih-Yao Lin {Shih-Yao Lin Dblpgcxbafayb}; Ayush Jaiswal {Ayush Jaiswal Dblpbgaxgaca}; Prateek Singhal {Prateek Singhal Dblpbdjxbabd}
+An Evolutionary Geospatial Regression Tree | Margot Geerts {Margot Geerts Dblpdcaxddei}; Seppe vanden Broucke {Seppe vanden Broucke Dblpbbhxbfih}; Jochen De Weerdt {Jochen De Weerdt Dblpebxjbbj}
+Geospatial Prediction Using Road Topology: A Graph-based Perspective | Yameng Guo {Yameng Guo Dblpcabxeccg}; Seppe vanden Broucke {Seppe vanden Broucke Dblpbbhxbfih}
+Advancing Efficient Large-Scale Constraint Optimization Problem Solving by Integrating Machine Learning and Automated Reasoning | Shufeng Kong {Shufeng Kong Dblpbggxheeg}
+IPGPT: Solving Integer Programming Problems with Sequence to Contrastive Multi-Label Learning | Shufeng Kong {Shufeng Kong Dblpbggxheeg}; Caihua Liu {Caihua Liu Dblpbdhxifgd}; Carla P. Gomes {Carla P. Gomes Dblpgxcarlapgomes}
+Spatial and Temporal Reasoning with LLMs for Natural Language Comprehension and Grounding | Parisa Kordjamshidi {Parisa Kordjamshidi Dblphdxdecd}
+Geographical Cellular Traffic Prediction with Multivariate Spatio-Temporal Modeling | ChungYi Lin {ChungYi Lin Dblpjaxjdd}; Shen-Lung Tung {Shen-Lung Tung Dblphjxbihd}; Winston H. Hsu {Winston H. Hsu Dblpbgxfggi}
+Dual-Phase Models for Extracting Information and Symbolic Reasoning: A Case-Study in Spatial Reasoning | Roshanak Mirzaee {Roshanak Mirzaee Dblpcidxfdhj}; Parisa Kordjamshidi {Parisa Kordjamshidi Dblphdxdecd}
+On Neuro-Symbolic Challenges in Directional Relation Prediction | Junjie Peng {Junjie Peng Dblpiexhjdi}; Michael Sioutis {Michael Sioutis Dblpbbhxfjha}; Zhiguo Long {Zhiguo Long Dblpbdfxhdjh}
+@session Organizers |
+@talk Organizing committee | Michael Sioutis {Michael Sioutis Dblpbbhxfjha} [organizer]; Zhiguo Long {Zhiguo Long Dblpbdfxhdjh} [organizer]; Jae Hee Lee {Jae Hee Lee Dblpjexhghg} [organizer]; Mehul Bhatt {Mehul Bhatt Dblpdixgicj} [organizer]

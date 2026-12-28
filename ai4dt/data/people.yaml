@@ -1,0 +1,43 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:achim-guldner-dblpbdexeegb, dblp: "134/4461"}
+  - {id: name:ana-roxin-dblpfcxjjic, dblp: "52/9982"}
+  - {id: name:anthony-dumas-dblpdhbxhahf, dblp: "371/7075"}
+  - {id: name:bruno-giunta-dblpdijxfdaa, dblp: "389/5300"}
+  - {id: name:christopher-j-seebregts-dblpfixfdfi, dblp: "58/5358"}
+  - {id: name:deshendran-moodley-dblpiaxdbb, dblp: "80/311"}
+  - {id: name:diego-reforgiato-recupero-dblprxdiegoreforgiatorecupero, dblp: "r/DiegoReforgiatoRecupero"}
+  - {id: name:do-van-nguyen-dblpbdgxidib, dblp: "136/8381"}
+  - {id: name:felix-theusch-dblpdffxcbbh, dblp: "355/2117"}
+  - {id: name:gayo-diallo-dblpchxceih, dblp: "27/2487"}
+  - {id: name:gianfranco-lombardo-dblpcbfxidfg, dblp: "215/8356"}
+  - {id: name:gianni-bagni-dblpdbxeiee, dblp: "31/4844"}
+  - {id: name:giovanni-tonno-dblpdijxfcjc, dblp: "389/5292"}
+  - {id: name:giuseppe-vizzari-dblpbjxbgfa, dblp: "19/1650"}
+  - {id: name:hangdong-bu-dblpdijxfdad, dblp: "389/5303"}
+  - {id: name:kanika-goyal-dblpdbjxcjbb, dblp: "319/2911"}
+  - {id: name:koji-zettsu-dblpegxbie, dblp: "46/184"}
+  - {id: name:krishna-sai-sudhir-aripirala-dblpdgdxbjic, dblp: "363/1982"}
+  - {id: name:lukas-seemann-dblpdeaxeede, dblp: "340/4434"}
+  - {id: name:marco-picone-dblpgcxhefhyb, dblp: "62/7457-1"}
+  - {id: name:minh-son-dao-dblpbcxgdca, dblp: "12/6320"}
+  - {id: name:ralph-bergmann-dblpbxralphbergmann, dblp: "b/RalphBergmann"}
+  - {id: name:riccardo-carta-dblpbfhxhgbe, dblp: "157/7614"}
+  - {id: name:sakhinana-sagar-srinivas-dblpdacxahdbyb, dblp: "302/0731-1"}
+  - {id: name:sheng-bao-dblpjcxdaej, dblp: "92/3049"}
+  - {id: name:shivam-gupta-dblpcjxiida, dblp: "29/8830"}
+  - {id: name:stefan-naumann-dblpaixbdbd, dblp: "08/1313"}
+  - {id: name:stephane-reynaud-dblpahxiaeg, dblp: "07/8046"}
+  - {id: name:tiziano-roma-dblpdijxfdac, dblp: "389/5302"}
+  - {id: name:valentina-gori-dblpdbbxdhie, dblp: "311/3784"}
+  - {id: name:venkataramana-runkana-dblpahxiiad, dblp: "07/8803"}

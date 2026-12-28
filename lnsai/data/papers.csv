@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Neuro-Symbolic AI in 2024: A Systematic Review,Brandon Curtis Colelough; William Regli,,,lnsai2024.txt
+1,2024,paper,Investigating Symbolic Capabilities of Large Language Models,Neisarg Dave; Daniel Kifer; C. Lee Giles; Ankur Mali,,,lnsai2024.txt
+1,2024,paper,On The Expressivity of Recurrent Neural Cascades (Extended Abstract),Nadezda A. Knorozova; Alessandro Ronca,,,lnsai2024.txt
+1,2024,paper,Formal Verification of Parameterised Neural-symbolic Multi-agent Systems (Extended Abstract),Panagiotis Kouvaros; Elena Botoeva; Cosmo De Bonis-Campbell,,,lnsai2024.txt
+1,2024,paper,Abductive Symbolic Solver on Abstraction and Reasoning Corpus,Mintaek Lim; Seokki Lee; Liyew Woletemaryam Abitew; Sundong Kim,,,lnsai2024.txt
+1,2024,paper,What makes Models Compositional? A Neuro-Symbolic Theoretical View (Extended Abstract),Parikshit Ram; Tim Klinger; Alexander G. Gray,,,lnsai2024.txt
+1,2024,session,Organizers,,,,lnsai2024.txt
+1,2024,talk,Organizing committee,Gianluca Cima (organizer); Marco Console (organizer); Víctor Gutiérrez-Basulto (organizer); Pascal Hitzler (organizer); Maurizio Lenzerini (organizer),Organizers,,lnsai2024.txt

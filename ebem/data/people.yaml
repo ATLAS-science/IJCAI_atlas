@@ -1,0 +1,51 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:anthony-g-cohn-dblpcxanthonygcohn, dblp: "c/AnthonyGCohn"}
+  - {id: name:barbara-mawhin-dblpbejxdjia, dblp: "149/3980"}
+  - {id: name:cesar-ferri-dblpfxcesarferri, dblp: "f/CesarFerri"}
+  - {id: name:chaina-santos-oliveira-dblpchdxjgjb, dblp: "273/9691"}
+  - {id: name:danaja-rutar-dblpdcfxbefa, dblp: "325/1450"}
+  - {id: name:fernando-martinez-plumed-dblphgxihhb, dblp: "76/8771"}
+  - {id: name:jan-van-haaren-dblpbbhxejcd, dblp: "117/4923"}
+  - {id: name:jesse-davis-dblpdxjessedavis, dblp: "d/JesseDavis"}
+  - {id: name:jo-plested-dblpcdbxbaci, dblp: "231/1028"}
+  - {id: name:john-burden-dblpcfjxfhah, dblp: "259/5707"}
+  - {id: name:jose-hernandez-orallo-dblphxjosehernandezorallo, dblp: "h/JoseHernandezOrallo"}
+  - {id: name:joshua-b-tenebaum-dblpdeaxdjbi, dblp: "340/3918"}
+  - {id: name:julius-sechang-mboli-dblpbigxhhhe, dblp: "186/7774"}
+  - {id: name:konstantinos-voudouris-dblpafxjahd, dblp: "05/9073"}
+  - {id: name:laurens-devos-dblpcfhxfaeg, dblp: "257/5046"}
+  - {id: name:lexin-zhou-dblpcabxeceh, dblp: "201/4247"}
+  - {id: name:lotte-bransen-dblpccixjcji, dblp: "228/9298"}
+  - {id: name:lucy-cheke-dblpceixeddg, dblp: "248/4336"}
+  - {id: name:luis-merino-dblpicxdgae, dblp: "82/3604"}
+  - {id: name:maaike-van-roy-dblpcigxecea, dblp: "286/4240"}
+  - {id: name:maria-jose-ramirez-quintana-dblprxmjoseramirezquintana, dblp: "r/MJoseRamirezQuintana"}
+  - {id: name:marina-estevez-almenzar-dblpdcfxjiab, dblp: "325/9801"}
+  - {id: name:melanie-mitchell-dblpgjxbafd, dblp: "69/1053"}
+  - {id: name:natalia-diaz-rodriguez-dblpbaxjjga, dblp: "10/9960"}
+  - {id: name:niall-donnelly-dblpfjxjhbj, dblp: "59/9719"}
+  - {id: name:pieter-robberechts-dblpcdixgdgh, dblp: "238/6367"}
+  - {id: name:raul-fabra-boluda-dblpcchxifaa, dblp: "227/8500"}
+  - {id: name:ricardo-b-c-prudencio-dblphgxbbce, dblp: "76/1124"}
+  - {id: name:ricardo-baeza-yates-dblpbxrabaezayates, dblp: "b/RABaezaYates"}
+  - {id: name:ryan-burnell-dblpdcfxbdfd, dblp: "325/1353"}
+  - {id: name:tomer-d-ullman-dblpgexbaedc, dblp: "64/10432"}
+  - {id: name:vicky-charisi-dblpbhdxgead, dblp: "173/6403"}
+  - {id: name:victor-vikram-odouard-dblpdajxibgd, dblp: "309/8163"}
+  - {id: name:wannes-meert-dblpicxdde, dblp: "82/334"}
+  - {id: name:wenbo-ge-dblpdbbxbdfd, dblp: "311/1353"}
+  - {id: name:wout-schellaert-dblpdcexbhai, dblp: "324/1708"}
+  - {id: name:yael-moros-daval-dblpdcfxjiac, dblp: "325/9802"}
+  - {id: name:yeu-shin-fu-dblpchjxagcj, dblp: "279/0629"}
+  - {id: name:zhiliang-xiang-dblpdbjxfggf, dblp: "319/5665"}

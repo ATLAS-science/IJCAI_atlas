@@ -1,0 +1,14 @@
+# STRL 2022, held with IJCAI 2022
+# source: https://ceur-ws.org/Vol-3190 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Knowing Earlier What Right Means to You: A Comprehensive VQA Dataset for Grounding Relative Directions via Multi-task Learning | Kyra Ahrens {Kyra Ahrens Dblpcjdxhaji}; Matthias Kerzel {Matthias Kerzel Dblphaxbbaed}; Jae Hee Lee {Jae Hee Lee Dblpjexhghg}; Cornelius Weber {Cornelius Weber Dblpfhxgcji}; Stefan Wermter {Stefan Wermter Dblpadxdjbe}
+Visuospatial Commonsense: On Neurosymbolic Reasoning and Learning about Space and Motion (Abstract) | Mehul Bhatt {Mehul Bhatt Dblpdixgicj}
+Learning and Reasoning with Conceptual Space Representations (Abstract) | Zied Bouraoui {Zied Bouraoui Dblpbdexegag}
+Learning Binary Classification Rules for Sequential Data | Marine Collery {Marine Collery Dblpcaixaiga}; Remy Kusters {Remy Kusters Dblpbcfxhjii}
+Neat and Scruffy: On Computational Generation and Interpretation of Spatial Descriptions (Abstract) | Simon Dobnik {Simon Dobnik Dblpjjxiede}
+Uncertainty-aware Evaluation of Time-series Classification for Online Handwriting Recognition with Domain Shift | Andreas Klaß {Andreas Klaß Dblpdccxeiad}; Sven M. Lorenz {Sven M. Lorenz Dblpdccxfiba}; Martin W. Lauer-Schmaltz {Martin W. Lauer-Schmaltz Dblpdccxfgee}; David Rügamer {David Rügamer Dblpccaxffga}; Bernd Bischl {Bernd Bischl Dblpeixfdcg}; Christopher Mutschler {Christopher Mutschler Dblpbbixhhei}; Felix Ott {Felix Ott Dblpccdxhjceyb}
+Equivariant Graph Neural Network for Crystalline Materials (Invited Paper) | Astrid Klipfel {Astrid Klipfel Dblpdcgxijig}; Zied Bouraoui {Zied Bouraoui Dblpbdexegag}; Yaël Frégier {Yaël Frégier Dblpcedxhach}; Adlane Sayede {Adlane Sayede Dblpijxdgbj}
+Spatial-temporal Transformer Network with Self-supervised Learning for Traffic Flow Prediction | Zhangzhi Peng {Zhangzhi Peng Dblpdcdxiacf}; Xiaohui Huang {Xiaohui Huang Dblpccxgjfi}
+Scene Separation & Data Selection: Temporal Segmentation Algorithm for Real-time Video Stream Analysis | Yuelin Xin {Yuelin Xin Dblpdcgxibja}; Zihan Zhou {Zihan Zhou Dblpdcgxijhd}; Yuxuan Xia {Yuxuan Xia Dblpcaexfejb}
+@session Organizers |
+@talk Organizing committee | Michael Sioutis {Michael Sioutis Dblpbbhxfjha} [organizer]; Zhiguo Long {Zhiguo Long Dblpbdfxhdjh} [organizer]; John G. Stell {John G. Stell Dblpebxecic} [organizer]; Jochen Renz {Jochen Renz Dblpcbxbhbi} [organizer]

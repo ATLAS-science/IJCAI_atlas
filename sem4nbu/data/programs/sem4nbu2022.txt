@@ -1,0 +1,14 @@
+# SEM4NBU 2022, held with IJCAI 2022
+# source: https://ceur-ws.org/Vol-3322 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Building a French Revolution Narrative from Wikidata | Inès Blin {Inès Blin Dblpdcexgeef}
+Narrative Objects | Mihai Pomarlan {Mihai Pomarlan Dblpdfxhheg}; Robert Porzel {Robert Porzel Dblppxrobertporzel}
+On Design Principles for Narrative Information Systems | Hermann Kroll {Hermann Kroll Dblpccixidbc}; Wolf-Tilo Balke {Wolf-Tilo Balke Dblpbxwtbalke}
+Towards Conflictual Narrative Mechanics | Laura Spillner {Laura Spillner Dblpbifxcaec}; Carlo Santagiustina {Carlo Santagiustina Dblpcijxbfei}; Thomas Mildner {Thomas Mildner Dblpbjjxchdi}; Robert Porzel {Robert Porzel Dblppxrobertporzel}
+Detecting Traces of Narrative Evolution on Telegram: Inductive Methods from Corpus-Based Discourse Analysis | Tom Willaert {Tom Willaert Dblpcffxfcdc}
+An Experiment in Measuring Understanding | Luc Steels {Luc Steels Dblpffxfdfh}; Lara Verheyen {Lara Verheyen Dblpddaxifgb}; Remi van Trijp {Remi van Trijp Dblpidxhcd}
+Transient Narrative Networks and Information Landscapes for Enhancing Human Understanding | Remi van Trijp {Remi van Trijp Dblpidxhcd}
+Hybrid Procedural Semantics for Visual Dialogue: An Interactive Web Demonstration | Lara Verheyen {Lara Verheyen Dblpddaxifgb}; Jérôme Botoko Ekila {Jérôme Botoko Ekila Dblpddixaddd}; Jens Nevens {Jens Nevens Dblpcadxicjb}; Paul Van Eecke {Paul Van Eecke Dblpbgixbgid}; Katrien Beuls {Katrien Beuls Dblpbexjjcf}
+Explain Your Clusters with Words. The Role of Metadata in Interactive Clustering | Maciej Mozolewski {Maciej Mozolewski Dblpcjexhcfd}; Samaneh Jamshidi {Samaneh Jamshidi Dblpcjbxfcec}; Szymon Bobek {Szymon Bobek Dblpdgxjjdf}; Grzegorz J. Nalepa {Grzegorz J. Nalepa Dblpdhxihd}
+@session Organizers |
+@talk Organizing committee | Lise Stork {Lise Stork Dblpcbjxhfad} [organizer]; Katrien Beuls {Katrien Beuls Dblpbexjjcf} [organizer]; Luc Steels {Luc Steels Dblpffxfdfh} [organizer]

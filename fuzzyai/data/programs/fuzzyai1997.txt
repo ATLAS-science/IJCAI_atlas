@@ -1,0 +1,20 @@
+# Fuzzy Logic in AI 1997, held with IJCAI 1997
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Some Reflections on the Relationship between AI and Fuzzy Logic (FL) - A Heretical View | Lotfi A. Zadeh {Lotfi A. Zadeh Dblpzxlazadeh}
+The Place of Fuzzy Logic in AI | Didier Dubois {Didier Dubois Dblpdxdidierdubois}; Henri Prade {Henri Prade Dblppxhenriprade}
+Mass Assignment Fundamentals for Computing with Words | James F. Baldwin {James F. Baldwin Dblpgfxgafi}
+A Method to Use Uncertain Domain Knowledge in the Induction of Classification Knowledge Based on ID3 | Hiroshi Narazaki {Hiroshi Narazaki Dblpigxfjee}; Ichiro Shigaki {Ichiro Shigaki Dblpjgxgcfj}
+FRIL++ a Language for Object-Oriented Programming with Uncertainty | James F. Baldwin {James F. Baldwin Dblpgfxgafi}; Trevor P. Martin {Trevor P. Martin Dblpmxtrevorpmartin}; Maria Vargas-Vera {Maria Vargas-Vera Dblpfbxebfb}
+Case-Based Reasoning: A Fuzzy Approach | Didier Dubois {Didier Dubois Dblpdxdidierdubois}; Francesc Esteva {Francesc Esteva Dblpeaxdfid}; Pere Garcia {Pere Garcia Dblphdxdjj}; Lluís Godo {Lluís Godo Dblpbfxiab}; Ramón López de Mántaras {Ramón López de Mántaras Dblpmxrldmantaras}; Henri Prade {Henri Prade Dblppxhenriprade}
+System Identification of Fuzzy Cartesian Granules Feature Models Using Genetic Programming | James F. Baldwin {James F. Baldwin Dblpgfxgafi}; Trevor P. Martin {Trevor P. Martin Dblpmxtrevorpmartin}; James G. Shanahan {James G. Shanahan Dblpiixfgcc}
+Deep Fusion of Symbolic and Computational Processing for Next Generation User Interface | Shun'ichi Tano {Shun'ichi Tano Dblpdcxedgi}
+Reasoning with Words about Geographic Information | Hans W. Guesgen {Hans W. Guesgen Dblpjbxfbga}
+Fuzzy Morphology and Fuzzy Distances: New Definitions and Links in both Euclidean and Geodesic Cases | Isabelle Bloch {Isabelle Bloch Dblpddxbggi}
+An Application of Possibility Theory Information Fusion to Satellite Image Classification | Ludovic Roux {Ludovic Roux Dblpehxfjhc}
+Pattern Recognition of Strong Graphs Based on Possibilistic c-means and k-formulae Matching | Laurent Wendling {Laurent Wendling Dblpgfxeiff}; Jacky Desachy {Jacky Desachy Dblpedxgigj}
+A Fuzzy-Neural Model for Co-ordination in Air Traffic Flow Management | Leïla Zerrouki {Leïla Zerrouki Dblpgixgbbd}; Bernadette Bouchon-Meunier {Bernadette Bouchon-Meunier Dblpbxbernadettebouchonmeunier}; Rémy Fondacci {Rémy Fondacci Dblpbexehfb}
+From Numerical Interpolation to Constructing Intelligent Behaviors | Jianwei Zhang {Jianwei Zhang Dblpzxjianweizhangb}; Alois C. Knoll {Alois C. Knoll Dblpkxaloisknoll}
+A Brief Logopedics for the Data Used in a Neuro-Fuzzy Milieu | Vesa A. Niskanen {Vesa A. Niskanen Dblphjxdjje}
+Evaluation of Fuzzy Quantified Expressions | Anca L. Ralescu {Anca L. Ralescu Dblpacxbfea}; Dan A. Ralescu {Dan A. Ralescu Dblpghxdjfc}; Kaoru Hirota {Kaoru Hirota Dblpcaxgfaj}
+@session Organizers |
+@talk Organizing committee | Anca L. Ralescu {Anca L. Ralescu Dblpacxbfea} [organizer]; James G. Shanahan {James G. Shanahan Dblpiixfgcc} [organizer]

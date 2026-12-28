@@ -1,0 +1,43 @@
+# The workshops, one a line: id, short name, full name, what it is about.
+# id	short	name	about
+fuzzyai	Fuzzy Logic in AI	IJCAI Workshop on Fuzzy Logic in Artificial Intelligence	rules with words such as "warm" or "rather far", which are true only to some degree
+nextis91	Next Generation of IS	IJCAI Workshops on the Next Generation of Information Systems	from plain data bases to systems that know something about their data
+execlogic	Executable Logics	IJCAI Workshop on Executable Modal and Temporal Logics	formulas about time and possibility that run like a program
+lpnlp	Learning for NLP	IJCAI Workshop on New Approaches to Learning for Natural Language Processing	programs that learn a language from examples
+almas	Learning in MAS	IJCAI Workshop on Adaption and Learning in Multi-Agent Systems	many small programs that learn to work together
+krr5	KRR5	IJCAI Workshop on Ontologies and Problem-Solving Methods	building blocks of knowledge that can be used again in another program
+ois01	Ontologies & Information Sharing	IJCAI Workshop on Ontologies and Information Sharing	a common dictionary of notions, so that two data bases understand each other
+ods03	ODS	IJCAI Workshop on Ontologies and Distributed Systems	computers in different places that agree on what their words mean
+mamus	MAMUS	International Workshop on Multi-Agent for Mass User Support	many small programs that help a crowd, for example visitors of a big exhibition
+tafa	TAFA	International Workshop on Theory and Applications of Formal Argumentation	a computer that weighs arguments for and against, as people do in a dispute
+aiip	AIIP	IJCAI Workshop on AI Problems and Approaches for Intelligent Environments	houses and rooms that notice what people do and help them
+ainf	AInF	International Workshop on AI and Feedback	programs that give a pupil or a player useful remarks
+socinf	SocInf	International Workshop on Social Influence Analysis	who follows whose opinion in a social network
+bioai	BAI	Workshop on Advances in Bioinformatics and Artificial Intelligence: Bridging the Gap	learning from genes and proteins
+knowpros	KnowProS	Workshop on Knowledge-based Techniques for Problem Solving and Reasoning	solving puzzles and making plans with the help of written knowledge
+affcomp	AffComp	IJCAI Workshop on Artificial Intelligence in Affective Computing	a computer that notices the feelings of a person
+semml	SML	IJCAI Workshop on Semantic Machine Learning	joining what a machine has learned with knowledge written down by people
+caid	CAID	International Workshop on Cognition and Artificial Intelligence for Human-Centred Design	what the study of the mind can give to designers of buildings and things
+linkdem	Linked Democracy	Workshop on Linked Democracy: Artificial Intelligence for Democratic Innovation	computers that help citizens to decide together
+rtcmas	RTcMAS	International Workshop on Real-Time Compliant Multi-Agent Systems	small programs that must answer in time, for example in a car
+aisafety	AISafety	IJCAI Workshop on Artificial Intelligence Safety	how to be sure that a thinking machine does no harm
+hbai	HBAI	International Workshop on Human Brain and Artificial Intelligence	what the brain can teach machines, and how machines help to study the brain
+ai4function	AI4Function	Workshop on Artificial Intelligence for Function, Disability, and Health	what a person with an illness can still do in daily life, read from medical notes
+ai4narratives	AI4Narratives	Workshop on Artificial Intelligence for Narratives	programs that find the story in a text: who did what, and when
+sem4nbu	SEM4NBU	Workshop on Semantic Techniques for Narrative-Based Understanding	understanding the world by telling a story about it
+mcsearch	Monte Carlo Search	Workshop on Monte Carlo Search	choosing a move by playing many random games in the head, as in computer Go
+aiofai	AIofAI	Workshop on Adverse Impacts and Collateral Effects of Artificial Intelligence Technologies	harm that artificial intelligence can do, for example false news
+ebem	EBeM	Workshop on AI Evaluation Beyond Metrics	how to find out what a program really can do, not only its marks in a test
+iarml	IARML	Workshop on the Interactions between Analogical Reasoning and Machine Learning	learning by likeness: "a wing is to a bird as a fin is to a fish"
+strl	STRL	International Workshop on Spatio-Temporal Reasoning and Learning	thinking about space and time: left of, inside, before, during
+ai4dt	AI4DT&CP	Workshop on AI for Digital Twins and Cyber-Physical Applications	a copy of a machine inside the computer, on which one can try things safely
+dadaws	DADA	IJCAI Workshop on Deepfake Audio Detection and Analysis	telling a false voice from a real one
+ethaics	ETHAICS	Workshop on Ethics and Trust in Human-AI Collaboration: Socio-Technical Approaches	when people may rely on a machine and when not
+miga	MiGA	IJCAI Workshop and Challenge on Micro-gesture Analysis for Hidden Emotion Understanding	tiny movements of the body that betray a feeling
+fdmr4	4DMR	Challenge and Workshop for 4D Micro-Expression Recognition for Mind Reading	very short changes of a face, seen in three dimensions and in time
+lkm	LKM	International OpenKG Workshop: Large Knowledge-Enhanced Models	joining big language models with written facts
+lnsai	LNSAI	International Workshop on Logical Foundations of Neuro-Symbolic AI	the logic under machines that both learn and follow rules
+ai4research	AI4Research	International Workshop on AI for Research	programs that help scientists, for example read many papers at once
+democrai	DemocrAI	International Workshop on Democracy and AI	computers in the talks and decisions of citizens
+gaamal	GAAMAL	Workshop on Game AI Algorithms and Multi-Agent Learning	programs that learn to play together and against each other
+stai	STAI	Workshop on Sustainable Transition with AI	artificial intelligence on the way to clean energy and clean money

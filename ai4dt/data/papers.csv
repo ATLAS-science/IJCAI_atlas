@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Towards Machine Learning-Based Digital Twins in Cyber-Physical Systems,Felix Theusch; Lukas Seemann; Achim Guldner; Stefan Naumann; Ralph Bergmann,,,ai4dt2023.txt
+1,2023,paper,Neuro-Symbolic Digital Twins for Precision and Predictive Public Health,Gayo Diallo,,,ai4dt2023.txt
+1,2023,paper,Re-imagining Health and Well-being in Low Resource African Settings using an Augmented AI System and a 3D Digital Twin,Deshendran Moodley; Christopher J. Seebregts,,,ai4dt2023.txt
+1,2023,paper,Joint Hypergraph Rewiring and Memory-Augmented Forecasting Techniques in Digital Twin Technolog,Sakhinana Sagar Srinivas; Shivam Gupta; Krishna Sai Sudhir Aripirala; Venkataramana Runkana,,,ai4dt2023.txt
+1,2023,session,Organizers,,,,ai4dt2023.txt
+1,2023,talk,Organizing committee,Gianfranco Lombardo (organizer); Marco Picone (organizer); Diego Reforgiato Recupero (organizer); Giuseppe Vizzari (organizer),Organizers,,ai4dt2023.txt
+2,2024,paper,Towards Digital Twin-based Operation and Maintenance: A Virtual Assistant Framework for Creating Guidelines According to Managers' Requirements,Sheng Bao; Hangdong Bu,,,ai4dt2024.txt
+2,2024,paper,Digital Twin Orchestration: Framework and Smart City Applications,Do-Van Nguyen; Minh-Son Dao; Koji Zettsu,,,ai4dt2024.txt
+2,2024,paper,On-Edge Implemented Machine-Learning Based Synthetic Flame Detector For Gas Turbine Operation (short paper),Valentina Gori; Kanika Goyal; Tiziano Roma; Gianni Bagni; Riccardo Carta; Bruno Giunta; Giovanni Tonno,,,ai4dt2024.txt
+2,2024,paper,Knowledge representation for neuro-symbolic digital building twin querying,Stéphane Reynaud; Anthony Dumas; Ana Roxin,,,ai4dt2024.txt
+2,2024,session,Organizers,,,,ai4dt2024.txt
+2,2024,talk,Organizing committee,Gianfranco Lombardo (organizer); Felix Theusch (organizer); Marco Picone (organizer); Diego Reforgiato Recupero (organizer); Giuseppe Vizzari (organizer),Organizers,,ai4dt2024.txt
